@@ -1,0 +1,12 @@
+{
+  "name": "sls-classroom-offline",
+  "version": "2026.12.15",
+  "private": true,
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node 06-本地复现/launch.mjs",
+    "test": "node 06-本地复现/launch.mjs --check",
+    "build": "node 06-本地复现/launch.mjs --build",
+    "verify": "node 06-本地复现/media-local.mjs --all"
+  }
+}
