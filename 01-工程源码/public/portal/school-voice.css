@@ -1,0 +1,46 @@
+sls-encouragement {
+  box-sizing:border-box;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+  padding:11px max(20px, calc((100% - 1120px) / 2));
+  background:#eaf0e4;
+  color:#234b3c;
+  border-block-end:1px solid #cbdac7;
+}
+.sls-quotation { min-width:0; margin:0; max-width:70ch; }
+.sls-training-line { display:grid; margin:0; padding:0; border:0; gap:3px; }
+.sls-quotation figcaption { margin-top:4px; color:#405b49; font:500 12px/1.45 'PingFang SC','Microsoft YaHei',sans-serif; }
+.sls-attribution { color:inherit; text-decoration:underline; text-decoration-color:currentColor; text-underline-offset:3px; overflow-wrap:anywhere; }
+.sls-attribution cite { font-style:normal; }
+.sls-line-en { font:500 clamp(16px,1.35vw,20px)/1.32 Georgia,'Times New Roman',serif; color:#244735; }
+.sls-line-zh { font:500 13px/1.5 'Songti SC','Noto Serif CJK SC','STSong',serif; color:#475e4a; }
+.sls-training-motto { color:#516649; font:600 12px/1.6 'PingFang SC','Microsoft YaHei',sans-serif; letter-spacing:.12em; white-space:nowrap; }
+sls-encouragement[inline] { display:block; padding:0; border:0; background:transparent; }
+.school-hero sls-encouragement { margin-top:12px; }
+.school-hero .sls-line-en { font-size:clamp(19px,1.55vw,25px); }
+.school-hero .sls-line-zh { font-size:15px; }
+.school-hero .sls-quotation figcaption { margin-top:8px; }
+.cover .login-quotation { padding-top:14px; border-top:1px solid #ffffff38; }
+.login-quotation .sls-line-en { color:#fbf5df; }
+.login-quotation .sls-line-zh { color:#e8ead9; }
+.login-quotation .sls-quotation figcaption { color:#d5dece; }
+.exam-shell sls-encouragement { flex:0 0 auto; padding:5px 24px; }
+.exam-shell .sls-line-en { font-size:15px; }
+.exam-shell .sls-line-zh { font-size:12px; }
+@media(max-width:700px) {
+  sls-encouragement { padding:8px 16px; }
+  .sls-training-motto { display:none; }
+  .sls-line-en { font-size:16px; }
+  .sls-line-zh { font-size:12px; }
+  .exam-shell sls-encouragement { padding:5px 14px; }
+  .exam-shell .sls-training-line { gap:1px; }
+}
+@media(max-height:520px) and (orientation:landscape) {
+  .exam-shell sls-encouragement { padding:3px 14px; }
+  .exam-shell .sls-training-motto { display:none; }
+  .exam-shell .sls-training-line { gap:0; }
+  .exam-shell .sls-line-en { font-size:14px; }
+}
+@media print { sls-encouragement { display:none; } }

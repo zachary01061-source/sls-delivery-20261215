@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 530" role="img" aria-labelledby="title desc">
+  <title id="title">City Bookshop</title>
+  <desc id="desc">Study plan. The entrance is on the bottom edge. A occupies the front left. On the right wall, I, Home and H form a single section. Behind the cashier are C, D and Biographies. Two sections, F and G, lie beyond them. E spans the back of the shop.</desc>
+  <style>text{fill:#1c232a;font:16px Arial,sans-serif;text-anchor:middle;dominant-baseline:middle}.letter{font-size:19px;font-weight:bold}.fixture{fill:#f3f4f4;stroke:#4c5258;stroke-width:1.6}.shelf{fill:#fff;stroke:#353a3e;stroke-width:1.8}.label{font-size:14px}</style>
+  <rect width="600" height="530" fill="#fff"/>
+  <text x="300" y="23" style="font-size:23px;font-weight:bold">City Bookshop</text>
+  <path d="M268 487H17V47H583V487H329" fill="none" stroke="#262b30" stroke-width="4"/>
+  <rect x="47" y="62" width="507" height="57" rx="25" class="shelf"/><text x="300" y="90" class="letter">E</text>
+  <path d="M35 132Q136 126 192 177Q151 221 36 211Z" class="fixture"/><text x="97" y="174">Coffee shop</text>
+  <rect x="36" y="228" width="131" height="41" rx="19" class="fixture"/><text x="101" y="249">Cookery</text>
+  <rect x="58" y="283" width="108" height="38" rx="18" class="shelf"/><text x="109" y="302" class="letter">B</text>
+  <rect x="36" y="335" width="130" height="45" rx="20" class="fixture"/><text x="101" y="358">Hobbies</text>
+  <path d="M36 454Q64 426 124 405Q165 395 178 467H49Q36 467 36 454Z" class="shelf"/><text x="109" y="443" class="letter">A</text>
+  <rect x="241" y="390" width="112" height="67" rx="4" class="fixture"/><text x="297" y="424">Cashier</text>
+  <rect x="244" y="301" width="114" height="44" rx="22" class="shelf"/><text x="301" y="325" class="letter">C</text>
+  <rect x="222" y="223" width="155" height="51" rx="22" class="shelf"/><path d="M294 224V273" stroke="#353a3e"/><text x="259" y="249" class="letter">D</text><text x="335" y="249" class="label">Biographies</text>
+  <circle cx="300" cy="172" r="33" class="shelf"/><text x="300" y="173" class="letter">F</text>
+  <path d="M391 140Q377 148 388 201Q391 215 406 210L487 153Q501 140 482 140Z" class="shelf"/><text x="427" y="170" class="letter">G</text>
+  <path d="M404 341Q374 291 503 168Q544 126 558 148Q598 257 503 314Q422 367 404 341Z" class="shelf"/>
+  <path d="M503 168Q526 195 565 207M412 277Q437 304 489 323" fill="none" stroke="#353a3e" stroke-width="1.5"/>
+  <text x="538" y="172" class="letter">H</text><text x="492" y="254">Home</text><text x="430" y="319" class="letter">I</text>
+  <rect x="413" y="368" width="137" height="89" rx="28" fill="none" stroke="#73787b" stroke-dasharray="5 4"/>
+  <text x="482" y="405" class="label">Comfortable</text><text x="482" y="424" class="label">seats</text>
+  <path d="M298 501V482m-5 7 5-7 5 7" fill="none" stroke="#262b30" stroke-width="2"/><text x="297" y="516">Entrance</text>
+</svg>

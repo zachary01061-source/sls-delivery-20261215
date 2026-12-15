@@ -1,0 +1,30 @@
+.published-rubric .rubric-score{display:flex;flex-wrap:wrap;align-items:baseline;gap:.65rem;margin:.4rem 0}
+.rubric-score strong{font:600 2.5rem/1.1 Georgia,serif;color:#234e40}
+.rubric-score b{font:600 1.4rem/1.2 Georgia,serif;color:#234e40}
+.rubric-score span,.rubric-card small{color:#53675c;font-size:.85rem}
+.published-rubric .rubric-comment{margin:.6rem 0;line-height:1.75;white-space:pre-line;overflow-wrap:anywhere}
+.published-rubric .criterion{border:0;border-top:1px solid #d5dfd6;border-radius:0;padding:1rem 0 .65rem}
+.published-rubric .criterion h3{font-size:1.02rem;margin:0 0 .35rem}
+.rubric-charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.rubric-charts .panel{margin:0;min-width:0}
+.rubric-filters,.rubric-stats{display:flex;flex-wrap:wrap;align-items:end;gap:.65rem 1.5rem}
+.rubric-filters label{min-width:10rem}.rubric-filters select{display:block;width:100%}
+.rubric-stats{align-items:baseline;margin:.45rem 0}
+.rubric-stats small{display:block}
+.rubric-stats b{color:#214e40;font:600 1.25rem Georgia,serif}
+.rubric-card h3{margin:0 0 .6rem;font-size:1.15rem}
+@media(max-width:1000px){.rubric-charts{grid-template-columns:1fr}}
+.rubric-receipt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.65rem;padding:.7rem 0;border-top:1px solid #d5dfd6}
+.rubric-receipt small{display:block;color:#586b60;margin-top:.2rem}
+sls-rubric-overview{display:block;min-width:0}
+.rubric-overview{min-width:0}
+.rubric-overview-head,.rubric-assignment label,.rubric-overview-head label,.rubric-legend{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+.rubric-overview-head{justify-content:space-between;gap:.75rem}.rubric-overview-head h2{margin:0}.rubric-overview-head label,.rubric-assignment label{font-size:.88rem}.rubric-overview select{max-width:100%;min-width:0}
+.rubric-legend{gap:.5rem 1.3rem;margin:1rem 0 .15rem;color:#3f554c;font-size:.86rem}
+.rubric-legend i{display:inline-block;width:1.6rem;border-width:0 0 0;border-top-width:3px;vertical-align:middle;margin-right:.4rem}.rubric-legend i.goal{border-top:2px dotted #865271}
+.rubric-plot{overflow-x:auto;width:100%;min-width:0}.rubric-plot svg{display:block;max-width:none;font:13px system-ui}
+.rubric-grid{stroke:#d9e2db}.rubric-axis{fill:#4c6259}.rubric-goal{stroke:#865271;stroke-width:2;stroke-dasharray:2 5}
+.rubric-point{cursor:pointer}.rubric-point:focus .rubric-hit{stroke:#285b9a;stroke-width:2}.rubric-point-value{font-weight:700;fill:#193f36;paint-order:stroke;stroke:#fff;stroke-width:3;stroke-linejoin:round}
+.rubric-assignment{margin-top:.85rem}.rubric-inspect{margin:.65rem 0;background:#f2f5f0;padding:1rem 1.15rem;border-radius:9px}.rubric-inspect h3,.rubric-inspect p{margin:0}.rubric-inspect header small,.rubric-inspect dt{color:#4a6056}.rubric-inspect dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.6rem;margin:.85rem 0}.rubric-inspect dd{margin:0;font-size:1.4rem;font-weight:650;font-variant-numeric:tabular-nums}.rubric-inspect dd.rubric-change{font-size:1.05rem}.rubric-inspect p{padding-top:.55rem;border-top:1px solid #d9e2da}
+.rubric-all-scores table{min-width:600px}.rubric-all-scores td{font-variant-numeric:tabular-nums}.rubric-all-scores th button{color:#1c5748;border:0;background:none;padding:0;text-align:left;font:inherit;text-decoration:underline;text-underline-offset:3px}.rubric-all-scores th small{display:block;font-weight:normal}.rubric-span{margin:.5rem 0;color:#38544a;font-variant-numeric:tabular-nums}.rubric-optional>summary{cursor:pointer;margin:.8rem 0;color:#254d3f;font-weight:600}
+@media(max-width:560px){.rubric-inspect{padding:.75rem}.rubric-inspect dl{grid-template-columns:repeat(2,minmax(0,1fr))}.rubric-assignment select{width:100%}.rubric-assignment label{display:block}}

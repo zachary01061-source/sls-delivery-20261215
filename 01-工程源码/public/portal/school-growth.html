@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>班级教学报告 · 林国荣学校</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/portal/school-growth.css?v=20261208-student-records">
+</head>
+<body><a class="skip" href="#summary">跳到班级统计</a>
+<header class="mast"><a href="/portal/#home"><img src="/portal/sls-mark.svg" alt="林国荣 SLS"><span>林国荣学校<small>育木成林　爱国荣校</small></span></a><a href="/portal/#home">返回班级首页 </a></header>
+<main>
+<div class="head"><div><p class="eyebrow">25 级 · 学生培养档案</p><h1>班级教学报告</h1></div><div class="tools"><button type="button" id="privacy" aria-pressed="false">显示姓名 · 点击隐藏</button><button type="button" id="refresh" disabled>刷新数据</button><button type="button" class="primary" id="print" disabled>打印汇报</button></div></div>
+<p id="access" role="status">正在确认教师账号…</p>
+<div id="report" hidden>
+<div class="report-intro"><p>学习目标、训练记录、教师评分和阶段成绩。</p><span class="archive-seal">一人一档</span></div>
+<div class="filters" aria-label="报告筛选">
+<label>统计日期<select id="period"><option value="30">近 30 天</option><option value="7">近 7 天</option><option value="90">近 90 天</option><option value="all">全部记录</option><option value="custom">自选日期</option></select></label>
+<label class="date-filter" hidden>开始日期<input type="date" id="from"></label><label class="date-filter" hidden>结束日期<input type="date" id="to"></label>
+<label>班级<select id="class"><option value="">25 级各班</option></select></label><label>科目<select id="subject"><option value="all">全部五科</option><option value="vocabulary">词汇</option><option value="listening">听力</option><option value="reading">阅读</option><option value="writing">写作</option><option value="speaking">口语</option></select></label>
+<p id="privacy-note" class="filter-note">姓名已显示；档案与打印同步显示姓名。</p>
+</div>
+<div class="context"><span id="period-label"></span><span id="fresh" role="status"></span></div>
+<div id="warnings" role="status"></div>
+<section id="summary" aria-label="班级统计摘要"></section>
+<nav class="report-nav" aria-label="报告内容"><a href="#cases-section">学生培养档案</a><a href="#subject-section">各科成绩变化</a><a href="#pathway-section">教学安排与资料</a><a href="#class-section">班级对照</a><a href="#students-section">学生名单</a></nav>
+<section id="cases-section" class="panel"><div class="section-heading"><div><p class="eyebrow">01 · 个人培养</p><h2>学生培养档案</h2><div id="goals-summary" class="goals-summary"></div></div><p class="section-note">按班级名单顺序查看每名学生的目标、训练与评分。<br>评分关注项来自最近一次口写评分，具体评语在原作业中查看。</p></div><div id="cases"></div></section>
+<section id="subject-section" class="panel"><div class="section-heading"><div><p class="eyebrow">02 · 阶段成绩</p><h2>各科成绩变化</h2></div><p class="section-note">按同类练习比较首末成绩。<br>不同试卷难度可能不同，请结合原始记录查看。</p></div><div id="subject-evidence"></div></section>
+<section id="pathway-section" class="panel"><div class="section-heading"><div><p class="eyebrow">03 · 教学安排</p><h2>教学安排与资料</h2></div><p class="section-note">课程资料、作业、批改和升学档案的日常入口。</p></div><div class="teaching-path">
+<article><span class="path-number">01</span><h3>资源准备</h3><p>课程资料、专项练习与题库，供课堂教学和课后训练使用。</p><a href="/portal/#materials">打开课程资料</a><div class="path-proof"><small>本期记录</small><p>资料使用次数未纳入本页统计。</p></div></article>
+<article><span class="path-number">02</span><h3>日常训练</h3><p>作业与练习进入个人记录，线下训练也可登记。</p><a href="/portal/#homework">查看每日作业</a><div class="path-proof"><small>本期记录</small><div id="path-practice"></div></div></article>
+<article><span class="path-number">03</span><h3>逐项反馈</h3><p>口语与写作按四项评分，教师可查看作业并发布批改。</p><a href="/reviews/index.html">打开批改与发布</a><div class="path-proof"><small>本期记录</small><div id="path-feedback"></div></div></article>
+<article><span class="path-number">04</span><h3>个人成长</h3><p>同类练习分组对照，保留首末成绩、变化与历次记录。</p><a href="/portal/#profiles">打开学生档案</a><div class="path-proof"><small>本期记录</small><div id="path-growth"></div></div></article>
+<article><span class="path-number">05</span><h3>升学规划</h3><p>查看学生选择的升学项目、阶段要求与准备进度。</p><a href="/portal/#pathways">查看升学项目</a><div class="path-proof"><small>本期记录</small><p>升学进度请在项目档案中查看。</p></div></article>
+</div></section>
+
+<section id="record-evidence" class="panel record-evidence" hidden aria-labelledby="record-title"><div class="section-heading"><div><p class="eyebrow">记录核对</p><h2 id="record-title"></h2></div><button type="button" id="close-records">收起记录</button></div><p id="record-note" class="muted"></p><div id="record-rows"></div></section>
+<section id="class-section" class="panel"><div class="section-heading"><div><p class="eyebrow">04 · 班级对照</p><h2>班级训练统计</h2></div><p class="section-note">点击人数可核对学生；“有升有降”单独计数。</p></div><div id="classes"></div></section>
+<section id="students-section" class="panel"><div class="section-heading"><div><p class="eyebrow">05 · 学生名单</p><h2>学生档案明细</h2><p class="muted">点开学生卡片，查看历次成绩、四项评分与练习记录。</p></div>
+<div class="roster-filters"><label>筛选学生<select id="status"><option value="">全部学生</option><option value="scored">有有效成绩</option><option value="targeted">已登记学习目标</option><option value="paired">有同类对照</option><option value="improved">有进步</option><option value="support">有回落</option><option value="mixed">有升有降</option><option value="stable">持平</option><option value="unpaired">还不能比较</option></select></label><label class="search-label">查找学生<input type="search" id="search" placeholder="学生姓名或班级" autocomplete="off"></label></div></div>
+<div id="students"></div><div id="student-detail"></div></section>
+<details class="method"><summary>数据来源与统计口径</summary><div id="sources"></div></details><div id="print-note"></div>
+</div>
+</main><footer><span>林国荣学校 · 班级教学报告</span><span>Created By Zac</span></footer><script type="module" src="/portal/school-growth.mjs?v=20261208-show-names"></script></body></html>

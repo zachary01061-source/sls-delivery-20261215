@@ -1,0 +1,31 @@
+.return-to-class {margin-bottom:10px;border-bottom:1px solid #d9e1dc}
+.topbar-right .local-status{color:#0b6456;text-decoration:none;font-weight:700}
+#article-body mark{background:#fbe38d;color:#1e2a29;border-radius:2px}
+@media(max-width:650px){.topbar-right .local-status{font-size:11px}.brand-sub{display:none}}
+
+.checking-account #app,.checking-account #dialog{visibility:hidden}
+.brand .crest{display:grid;place-items:center;width:92px;height:40px;flex:none;background:transparent;overflow:visible}
+.brand .crest img,.exam-brand .brand .crest img,.mobile-school-brand .brand .crest img{display:block;width:100%;height:100%;max-width:100%;transform:none;object-fit:contain}
+.sidebar .brand{align-items:center;gap:13px;padding:8px 0 6px}
+.brand .brand-name{letter-spacing:.03em;font-size:21px;line-height:1.05}
+.brand .brand-sub{color:#657378;letter-spacing:.12em;font-size:11px;margin-top:5px}
+.exam-brand .brand .crest{width:76px;height:32px}
+.share-recording{display:flex;align-items:center;gap:8px;margin:14px 0;color:#284f45;font-weight:600}
+@media(max-width:950px){.sidebar .brand .crest{width:73px;height:31px}}
+@media(max-width:700px){
+  .mobile-school-brand .brand .crest{width:72px;height:30px}
+  .exam-brand .brand .crest{display:block;width:56px;height:23px}
+  .exam-brand .brand>.brand-wordmark,.exam-brand .brand>div{display:none}
+  .topbar .local-status{display:inline-flex}
+  .brand .brand-name{font-size:17px}
+  .mobile-school-brand .brand .brand-sub{display:block;font-size:10px}
+}
+
+.boot-school-crest {display:block; width:76px; height:36px; object-fit:contain; margin:0 auto 12px}
+
+.reading-band-summary { margin-block:16px; }
+.reading-band-summary h2 { margin:0; }
+.reading-band-summary summary { cursor:pointer; font-weight:600; }
+.reading-band-summary table { border-collapse:collapse; width:min(100%,28rem); }
+.reading-band-summary th,.reading-band-summary td { text-align:left; padding:.35rem .65rem; border-bottom:1px solid #ddd; }
+.reading-band-summary a { text-decoration:underline; }

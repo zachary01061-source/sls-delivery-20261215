@@ -1,0 +1,23 @@
+/* The answer box sits at its reading position, including inside a printed cell. */
+.paper-exam .gap-summary .gap-source {line-height:2.05}
+.paper-exam .gap-summary .gap-source p {margin:.35em 0 .65em}
+.paper-exam .gap-summary .gap-source :is(h1,h2,h3,h4):first-child,
+.paper-exam .gap-notes .gap-source :is(h1,h2,h3,h4):first-child {
+  font:700 1em/1.45 var(--paper-font); text-align:center; margin:0 0 .8rem; color:inherit
+}
+.paper-exam .question-pane .gap-summary:not(.gap-with-bank),
+.reading-exam .question-pane .gap-notes:not(.gap-with-bank):not(:has(table)) {
+  background:var(--paper-blue,#e0eafd); padding:14px 12px
+}
+.paper-exam .gap-notes .gap-source {line-height:1.8}
+.reading-exam .gap-notes .gap-source:has(>h3):has(ul) {padding:0;background:transparent}
+.paper-exam .gap-document .gap-slot:not(.diagram-gap) {vertical-align:middle}
+.paper-exam .gap-document .inline-match-slot:not(.diagram-gap) {display:inline-flex;width:min(12em,100%);max-width:100%;border:none;background:transparent}
+.paper-exam .gap-document .inline-match-slot .match-slot {
+  width:100%;min-width:0;max-width:100%;min-height:34px;line-height:1.4;
+  vertical-align:middle;text-align:center;padding:2px .6em;white-space:normal
+}
+.paper-exam .gap-document .inline-match-slot:focus-within {outline:none}
+.paper-exam .gap-document .inline-match-slot .match-slot:focus-visible {outline:2px solid #306fc0;outline-offset:1px}
+.paper-exam .gap-summary .gap-source p:last-child {margin-bottom:0}
+.paper-exam .gap-summary .gap-slot input::placeholder {font-weight:650}

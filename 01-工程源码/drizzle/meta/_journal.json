@@ -1,0 +1,104 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795503231897,
+      "tag": "0000_daffy_starbolt",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1795503604837,
+      "tag": "0001_private_records",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1795504115379,
+      "tag": "0002_graduation_targets",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1795504986204,
+      "tag": "0003_marking_queue",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1795505016293,
+      "tag": "0004_mock_exam_batch",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1795505279800,
+      "tag": "0005_teacher_publication",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1795506574244,
+      "tag": "0006_common_login",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1796624051219,
+      "tag": "0007_scoped_bank_enrollment",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1796625023540,
+      "tag": "0008_bank_sso_tickets",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1796625023541,
+      "tag": "0009_vocabulary_assignments",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1796635637716,
+      "tag": "0010_class_daily_homework",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1796690525122,
+      "tag": "0011_dot_heard_parts",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1796791141072,
+      "tag": "0012_weekly_mistake_notebooks",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1797041881782,
+      "tag": "0013_class_homework_weekends",
+      "breakpoints": true
+    }
+  ]
+}

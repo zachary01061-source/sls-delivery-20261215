@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1158 830" width="1158" height="830" role="img" aria-labelledby="title">
+  <title id="title">Karrara Sports and Leisure Centre, plan with locations A to I</title>
+  <rect width="1158" height="830" fill="white"/>
+  <text x="579" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="39" font-weight="bold">Karrara Sports &amp; Leisure Centre</text>
+  <g fill="none" stroke="#252525" stroke-width="3" stroke-linejoin="round">
+    <rect x="56" y="128" width="1048" height="680"/>
+    <path d="M408 128v92h320v-92 M56 279h134v111H56 M248 267h159v118H248z M458 272h290v113H458z"/>
+    <path d="M868 237h170v114H868z M1038 198h66v69h-66z M816 337h54v54h-54z"/>
+    <path d="M56 481h160v81H56 M291 454h208v230H291z M291 574h208 M566 477h254v118H566z"/>
+    <path d="M1104 480H938v126h166 M96 608h153v109H96z M533 808V642h571 M915 642v166"/>
+    <path d="M288 734c-46 7-71 22-55 39 12 11 32 16 55 17-51 9-118 9-162-11-18-8-23-21-4-31 40-20 105-26 166-14z"/>
+  </g>
+  <g fill="#141414" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g font-size="56">
+      <text x="1072" y="251">A</text>
+      <text x="1021" y="562">B</text>
+      <text x="721" y="752">C</text>
+      <text x="397" y="545">D</text>
+      <text x="195" y="781">E</text>
+      <text x="173" y="692">F</text>
+      <text x="123" y="354">G</text>
+      <text x="603" y="354">H</text>
+      <text x="843" y="384">I</text>
+    </g>
+    <text x="568" y="188" font-size="44">ENTRANCE</text>
+    <text x="328" y="350" font-size="42">CAFE</text>
+    <text x="953" y="292" font-size="26">SWIMMING<tspan x="953" dy="31">POOL</tspan></text>
+    <text x="135" y="531" font-size="23">CHILD CARE</text>
+    <text x="395" y="642" font-size="20">ADMINISTRATION</text>
+    <text x="692" y="529" font-size="34">changing<tspan x="692" dy="34">rooms</tspan></text>
+    <text x="1009" y="749" font-size="37">SEATING</text>
+  </g>
+</svg>

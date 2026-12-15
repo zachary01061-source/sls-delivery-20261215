@@ -1,0 +1,6 @@
+.sls-site-credit,.exam-creator-credit{font:italic 12px/1.5 Georgia,serif;letter-spacing:.025em}
+.sls-site-credit{display:block;box-sizing:border-box;clear:both;margin:0;text-align:center;padding:1rem;color:#53675d;background:#fbfcf8}
+body:has([data-creator-credit])>.sls-site-credit{display:none}
+.exam-creator-credit{color:inherit;white-space:nowrap}
+@media screen{[data-print-credit]{display:none}}
+@media print{body:has([data-print-credit])>.sls-site-credit{display:none}}

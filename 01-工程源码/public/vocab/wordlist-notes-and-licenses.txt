@@ -1,0 +1,135 @@
+一万词计划
+
+10000 个不同英文词目，中文释义摘编自 ECDICT，按词典考试标签及 BNC、现代语料词频选词排序。选词序号仅用于安排练习。原作者与 MIT 许可见下文。
+
+每周 B2–C2 打卡的词汇分级
+
+B2 参照东京外国语大学投野由纪夫研究室编制的 The CEFR-J Wordlist, Version 1.5，通过英文词目和词性匹配。
+https://github.com/openlanguageprofiles/olp-en-cefrj/blob/master/cefrj-vocabulary-profile-1.5.csv
+
+C1、C2 参照 Octanove Labs 的 Octanove Vocabulary Profile C1/C2, Version 1.0。本练习从中选取词目、词性和等级，所用 C1/C2 分级数据按原许可 CC BY-SA 4.0 提供。
+https://github.com/openlanguageprofiles/olp-en-cefrj/blob/master/octanove-vocabulary-profile-c1c2-1.0.csv
+https://creativecommons.org/licenses/by-sa/4.0/
+
+分级对应词目和词性。练习中的中文释义和填空语境按题目用法编写。
+
+使用与统计
+
+共 3,175 条，分为 64 章。听力 2,148 条，阅读 1,027 条。每章 50 条，各科最后一章按余数收录。
+
+先读左栏，再读右栏；表内顺序与同章音频一致。每词读两遍，两遍间隔约 0.8 秒，随后留 5 秒书写。较长短语的书写时间适当延长。
+
+英文开场为 Shanghai Legloro School. Dictation practice. Chapter …；全套英文使用同一英式女声。
+
+单复数和英美拼写按同一词条合并，优先采用英式拼写。两科共有的词只列在听力部分。地名、命名场所、所有格结构、数字、金额、编号及时间类答案已去除。保留有独立意思的短语。
+
+次数按本词在所在科目的完整答案词或短语计算。同一题中重复的可接受写法只记一次；顺序可互换的多空题组，同一答案在整组记一次。频次从高到低排列，同频按字母排列。
+
+n. 名词；v. 动词；adj. 形容词；adv. 副词；prep. 介词；pron. 代词；conj. 连词；prop.n. 专名；phr. 短语。词性和中文按题目中的主要用法标注。
+
+音标采用常见英式读音；短语按组成词组合。未找到可靠资料的读音标为“读音待核”。实际连读和弱读可能与单独读音不同。
+
+来源
+
+答案来自 SLS 阅读与听力题库，含剑桥雅思 5-20。数据抓取于 2026 年 11 月 23 日。音标参考 ipa-dict、ECDICT 及词典资料；中文按题目中的常见含义简记。
+
+https://sls-reading-zac.b-cdn.net/
+
+https://github.com/open-dict-data/ipa-dict
+
+https://github.com/skywind3000/ECDICT
+
+ipa-dict · MIT License
+
+The MIT License (MIT)
+
+Copyright (c) 2016 dohliam
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+ECDICT · MIT License
+
+MIT License
+
+Copyright (c) 2025 Linwei
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+核验读音的补充来源
+
+essenes  /ˈesiːnz/
+Cambridge Dictionary, Essene UK /ˈesiːn/; regular voiced plural -z; also Routledge BR Essene -z
+https://dictionary.cambridge.org/pronunciation/english/essene
+
+mercator  /mɜːˈkeɪtə/
+Collins English Dictionary, British English; corroborated by Oxford Advanced Learner’s Dictionary Mercator projection
+https://www.collinsdictionary.com/dictionary/english/mercator
+
+younger dryas event  /ˈjʌŋɡə ˈdraɪəs ɪˈvent/
+Routledge Dictionary of Pronunciation for Current English, dryas BR /ˈdraɪəs/; younger/event from UK dictionary components
+https://ebis.waterboard.lk/documentation/agmdoc/Nilmini/Data_I/Desktop%20Data/Prounounciation%20Dic%202.pdf
+
+jamieson  /ˈdʒeɪmisən/
+Routledge Dictionary of Pronunciation for Current English, Jamieson BR; optional schwa retained
+https://ebis.waterboard.lk/documentation/agmdoc/Nilmini/Data_I/Desktop%20Data/Prounounciation%20Dic%202.pdf
+
+keogh  /ˈkiːəʊ/
+Routledge Dictionary of Pronunciation for Current English, Keogh BR
+https://ebis.waterboard.lk/documentation/agmdoc/Nilmini/Data_I/Desktop%20Data/Prounounciation%20Dic%202.pdf
+
+mathieson  /ˈmæθɪsən/
+Routledge Dictionary of Pronunciation for Current English, Mathieson BR; optional schwa retained
+https://ebis.waterboard.lk/documentation/agmdoc/Nilmini/Data_I/Desktop%20Data/Prounounciation%20Dic%202.pdf
+
+sutcliffe  /ˈsʌtklɪf/
+Routledge Dictionary of Pronunciation for Current English, Sutcliffe BR
+https://ebis.waterboard.lk/documentation/agmdoc/Nilmini/Data_I/Desktop%20Data/Prounounciation%20Dic%202.pdf
+
+cawley  /ˈkɔːli/
+Routledge Dictionary of Pronunciation for Current English, Cawley BR
+https://ebis.waterboard.lk/documentation/agmdoc/Nilmini/Data_I/Desktop%20Data/Prounounciation%20Dic%202.pdf
+
+hillman  /ˈhɪlmən/
+Routledge Dictionary of Pronunciation for Current English, Hillman BR; OCR vowel notation restored to KIT
+https://ebis.waterboard.lk/documentation/agmdoc/Nilmini/Data_I/Desktop%20Data/Prounounciation%20Dic%202.pdf
+
+gormley  /ˈɡɔːmli/
+Routledge Dictionary of Pronunciation for Current English, Gormley BR; g rendered IPA ɡ
+https://ebis.waterboard.lk/documentation/agmdoc/Nilmini/Data_I/Desktop%20Data/Prounounciation%20Dic%202.pdf
+
+meehan  /ˈmiːən/
+Routledge Dictionary of Pronunciation for Current English, Meehan BR
+https://ebis.waterboard.lk/documentation/agmdoc/Nilmini/Data_I/Desktop%20Data/Prounounciation%20Dic%202.pdf

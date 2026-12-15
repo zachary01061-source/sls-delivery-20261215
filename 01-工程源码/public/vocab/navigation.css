@@ -1,0 +1,5 @@
+.vocabulary-nav {display:flex;justify-content:center;flex-wrap:wrap;gap:4px 10px;margin:0;padding:8px 16px;background:#fff;border-bottom:1px solid #d8e3db;font:600 14px/1.4 "Inter","PingFang SC","Microsoft YaHei",sans-serif}
+.vocabulary-nav a {display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:6px 13px;border-radius:7px;text-decoration:none;color:#46635a}
+.vocabulary-nav a:hover,.vocabulary-nav a:focus-visible {background:#f1f5ef;color:#183f35}
+.vocabulary-nav a[aria-current=page] {background:#e4efe6;color:#184e3e}
+@media(max-width:560px) {.vocabulary-nav {display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:5px 10px}.vocabulary-nav a {padding:5px;min-height:36px;font-size:13px}}

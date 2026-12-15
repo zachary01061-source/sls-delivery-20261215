@@ -1,0 +1,5 @@
+#screen h2{margin-top:0}#screen audio{display:block;width:min(100%,38rem);margin:.4rem 0 1.1rem}
+#screen textarea{display:block;width:100%;min-height:15rem;padding:.75rem;font:inherit;border:1px solid #a5b7ad;border-radius:.4rem;margin:.4rem 0 1rem}
+#screen summary{cursor:pointer;min-height:2rem}#screen figure{margin:1rem 0}#screen img{max-width:100%;height:auto;display:block;border:1px solid #ddd}
+#screen .metrics{display:flex;gap:2rem;flex-wrap:wrap;align-items:baseline;margin:.5rem 0 1rem}
+#screen .metrics strong{font-size:1.65rem;color:#24513e}#screen td,#screen th{padding:.4rem .6rem;border-bottom:1px solid #d9e1db;text-align:left;overflow-wrap:anywhere}#screen table{width:100%;border-collapse:collapse}#screen td:first-child{width:4rem}#screen .miss{color:#8a411c}

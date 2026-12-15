@@ -1,0 +1,27 @@
+.paper-exam .question-card.exam-choice {margin:0 0 .8rem;padding:.25rem 0 .8rem;min-width:0}
+.paper-exam .exam-choice .question-top {display:flex;align-items:baseline;gap:.4em}
+.paper-exam .exam-choice .question-prompt {flex:1;min-width:0}
+.paper-exam .exam-choice .flag-button {flex:0 0 auto}
+.paper-exam .exam-choice .answer-options {align-items:stretch;gap:.15em;margin:.65em 0}
+.paper-exam .exam-choice .answer-option {
+  display:grid;grid-template-columns:1.15em minmax(0,1fr);align-items:start;gap:.5em;
+  padding:.24em .35em .24em 0;width:fit-content;max-width:100%;box-sizing:border-box
+}
+.paper-exam .exam-choice .answer-option input {align-self:start;margin:.4em 0 0;cursor:pointer}
+.paper-exam .exam-choice .choice-label {min-width:0;overflow-wrap:anywhere}
+.paper-exam .exam-choice .choice-label strong {font-weight:inherit}
+.paper-exam .exam-choice .choice-label>p {margin:.15em 0}
+.paper-exam .exam-choice .choice-label img {max-width:min(100%,24em);height:auto}
+.paper-exam .exam-choice .choice-letter::after {content:". "}
+.paper-exam .multi-heading {display:flex;align-items:baseline;gap:.5em;background:#f2f2f2}
+.paper-exam .multi-heading .flag-button {margin-inline-end:.25em}
+.paper-exam .multi-toggle {display:flex;align-items:baseline;gap:.45em;flex:1;min-width:0;text-align:start;font:inherit;color:inherit;border:0;background:transparent;padding:.55em .65em;cursor:pointer;line-height:1.48}
+.paper-exam .multi-toggle .question-number {white-space:nowrap;flex-shrink:0;font-weight:600}
+.paper-exam .multi-toggle .question-prompt {flex:1}
+.paper-exam .multi-toggle::after {content:"";display:block;flex:0 0 .46em;width:.46em;height:.46em;align-self:center;border:solid #596477;border-width:0 2px 2px 0;transform:rotate(225deg);margin:0 .2em}
+.paper-exam .multi-toggle[aria-expanded="false"]::after {transform:rotate(45deg)}
+.paper-exam .exam-choice .multi-answers[hidden] {display:none}
+@media(pointer:coarse){
+  .paper-exam .exam-choice .answer-option {min-height:44px;align-content:center}
+  .paper-exam .multi-toggle {min-height:44px}
+}

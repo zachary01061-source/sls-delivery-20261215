@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow"><title>每日作业 · SLS</title>
+  <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="./daily.css">
+<link rel="stylesheet" href="/portal/creator-credit.css"></head>
+<body>
+  <header><img src="/portal/sls-mark.svg" alt="SLS 林国荣学校"><nav id="account" aria-label="账号"></nav></header>
+  <main>
+    <p id="load-error" role="alert" hidden></p>
+    <nav class="practice-nav" aria-label="我的学习" hidden>
+      <a href="#daily">每日作业</a><a href="#bank">自选题库</a>
+    </nav>
+    <section id="daily" hidden>
+      <div class="heading"><div><h1>每日作业</h1><p id="who"></p></div><label>作业日期 <input id="day" type="date" disabled></label></div>
+      <div id="work" aria-live="polite"><p>正在打开作业…</p></div>
+    </section>
+    <section id="bank" hidden>
+      <div class="heading"><div><h1>自选题库</h1><p>这里可以自己选题加练。每日四项作业请在「每日作业」里提交。</p></div>
+        <a href="/reading/index.html#records">我的练习记录 →</a>
+      </div>
+      <section id="bank-plan" class="p1-spotlight" aria-label="Passage 1 每日任务" hidden></section>
+      <ul class="bank-subjects">
+        <li><a href="/reading/index.html#listening"><strong>听力题库</strong><span>按 Part 选题，听录音作答</span></a></li>
+        <li><a href="/reading/index.html#speaking"><strong>口语题库</strong><span>选一个话题，录下自己的回答</span></a></li>
+        <li><a href="/reading/index.html#library"><strong>阅读题库</strong><span>按篇目或题型练习</span></a></li>
+        <li><a href="/reading/index.html#writing"><strong>写作题库</strong><span>选题、看范文，动笔写一篇</span></a></li>
+      </ul>
+      <div class="bank-resources"><h2>词汇与写作素材</h2>
+        <ul><li><a href="/vocab/index.html">词汇与听写</a></li><li><a href="/paraphrases/#all">同义替换</a></li><li><a href="/reading/index.html#writing/ideas">写作观点库</a></li></ul>
+      </div>
+    </section>
+  </main>
+  <footer data-creator-credit>Created By Zac</footer><script type="module" src="./daily.mjs?v=20261213-p1-bank"></script>
+</body>
+</html>

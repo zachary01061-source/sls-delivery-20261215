@@ -1,0 +1,36 @@
+header img.sls-wordmark {
+  display: block;
+  flex: none;
+  width: 110px;
+  height: auto;
+  max-width: none;
+  object-fit: contain;
+}
+header .school-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #20493a;
+  text-decoration: none;
+  white-space: nowrap;
+}
+header .school-home:hover span { text-decoration: underline; text-underline-offset: .2em; }
+header.idea-top, header.ev-top { align-items: center; gap: 14px; padding-block: 10px; }
+.mast img.sls-wordmark { width: 103px; }
+.review-mast > div { height:auto; padding-block: 10px; }
+.exam-shell .mast img.sls-wordmark { width: 90px; }
+@media (max-width: 740px) {
+  header img.sls-wordmark, .mast img.sls-wordmark { width: 77px; }
+  .exam-shell .mast img.sls-wordmark { width: 69px; }
+  header .school-home { gap: 8px; }
+}
+@media (max-width: 380px) {
+  header img.sls-wordmark { width: 69px; }
+  header .brand { gap: 6px; }
+  header .home { font-size: 12px; }
+  header .brand .school-class-name { display: block; margin-top: 2px; font-size: 12px; }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  header img.sls-wordmark, .mast img.sls-wordmark { width: 77px; }
+  .exam-shell .mast img.sls-wordmark { width: 61px; }
+}

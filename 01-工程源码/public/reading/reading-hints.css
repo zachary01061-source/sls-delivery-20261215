@@ -1,0 +1,18 @@
+.paper-exam .reading-question-hint{display:inline-flex;align-items:center;justify-content:center;margin:.18rem .24rem;min-height:28px;padding:2px 9px;border:1px solid #a5c1b7;border-radius:6px;background:#f1f7f4;color:#285646;font:600 12px/1.35 system-ui,sans-serif;vertical-align:middle;cursor:pointer}
+.reading-question-hint:focus-visible,.reading-hint-dialog button:focus-visible{outline:3px solid #417aab;outline-offset:2px}
+.reading-hint-dialog{position:fixed;inset:0;margin:auto;width:min(27rem,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);overflow:auto;box-sizing:border-box;padding:1.4rem;border:1px solid #c4d2ca;border-radius:14px;background:#fffefa;color:#20362e;box-shadow:0 15px 55px #182c2630;text-align:left}
+.reading-hint-dialog::backdrop{background:rgb(14 28 25 / .38)}
+.reading-hint-dialog h2{font-size:1.18rem;margin:0 0 1rem}.reading-hint-dialog h3{font-size:.95rem;color:#3e6657;margin:.8rem 0 .35rem}.reading-hint-dialog p{font-size:1rem;line-height:1.65;margin:0}
+.reading-hint-dialog .hint-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.15rem}.reading-hint-dialog button{min-height:40px;padding:.4rem .85rem;border-radius:6px;border:1px solid #a5c1b7;background:#fff;color:#284d3f;cursor:pointer}.reading-hint-dialog [data-use-hint]{background:#2d5649;color:white;border-color:#2d5649}
+@media (pointer:coarse){.paper-exam .reading-question-hint{min-height:36px;min-width:44px}}
+
+.paper-exam .reading-question-hint::before{content:attr(data-label)}
+
+.hint-dialog-head,.reading-pinned-hint>div{display:flex;align-items:center;justify-content:space-between;gap:.8rem}
+.hint-dialog-head h2{margin:0}
+.reading-hint-dialog [data-close-hint]{border:0;background:transparent;padding:0;width:40px;line-height:1;font-size:1.4rem}
+.reading-pinned-hint{position:sticky;top:0;z-index:2;box-sizing:border-box;margin:0 0 1rem;border:1px solid #c4d2ca;border-inline-start:3px solid #396e5a;border-radius:5px;background:#f3f8f5;padding:.55rem .85rem;color:#243e32;font:400 .92rem/1.55 system-ui,sans-serif}
+.reading-pinned-hint strong{font-size:.85rem;color:#315c4c}
+.reading-pinned-hint p{margin:.22rem 0 0}
+.reading-pinned-hint button{background:transparent;border:0;color:#245d48;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;padding:.2rem}
+.reading-pinned-hint button:focus-visible{outline:2px solid #417aab;outline-offset:2px}

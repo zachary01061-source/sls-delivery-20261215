@@ -1,0 +1,1705 @@
+{
+  "tasks": [
+    {
+      "test": 1,
+      "part": 1,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "Elsinore"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "077896245"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "waiter"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "baseball"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "beach"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "diving"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "October"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "Saturday"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "6",
+            "six"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "radio"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 1,
+      "part": 2,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "E"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "F"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "I"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "A"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 1,
+      "part": 3,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "E"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "G"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "F"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "C"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 1,
+      "part": 4,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "nets"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "smile"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "rats"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "aware"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "instinctive"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "walking"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "newspaper"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "social"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "whistle"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "fight"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 2,
+      "part": 1,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "northeast"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "peak season"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "weekend"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "quiet"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "beach"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "restaurant"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "garden"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "Cheffins"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "0192477285"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "Countryside Living"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 2,
+      "part": 2,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "D"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "F"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 2,
+      "part": 3,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "F"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "D"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "E"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "A"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 2,
+      "part": 4,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "smooth"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "protection"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "half"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "still"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "salt"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "mud"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "smell"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "pump"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "pest"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "antibiotic"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 3,
+      "part": 1,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "125"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "certificate"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "online"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "1800"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "night"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "autumn"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "thunderstorm"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "helmet"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "age"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "stand"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 3,
+      "part": 2,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "lake"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "picnic"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "flowers"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "20"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "Motor"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "art gallery"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "concert hall"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "2.30",
+            "2:30"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "B"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 3,
+      "part": 3,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "E"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "G"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "A"
+          ]
+        }
+      ],
+      "answerGroups": [
+        {
+          "questionIds": [
+            "1",
+            "2"
+          ],
+          "accepted": [
+            [
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ]
+        },
+        {
+          "questionIds": [
+            "3",
+            "4"
+          ],
+          "accepted": [
+            [
+              "C"
+            ],
+            [
+              "E"
+            ]
+          ]
+        },
+        {
+          "questionIds": [
+            "5",
+            "6"
+          ],
+          "accepted": [
+            [
+              "A"
+            ],
+            [
+              "C"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "test": 3,
+      "part": 4,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "leak"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "conference centre",
+            "conference center"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "balcony"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "car park"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "exercise"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "Transport Museum"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 4,
+      "part": 1,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "3834"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "holidays",
+            "holiday"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Home Welcome"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "flexible"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "studio"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "48"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "water"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "transportation"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "deposit"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "references"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 4,
+      "part": 2,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "E"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "G"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "D"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 4,
+      "part": 3,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "F"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "D"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 4,
+      "part": 4,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "mountains"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "story"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "tunnel"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "roof"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "outside"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "noise"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "fire"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "space"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "basement"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "flooding"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 5,
+      "part": 1,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "reporter"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "housing"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "40",
+            "forty"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "7000"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "researcher"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "website"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "B"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 5,
+      "part": 2,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "C"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 5,
+      "part": 3,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "Economic History"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "last September"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Politics"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "Philosophy"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "lectures difficult",
+            "lectures are difficult"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "discussion group"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "aren't enough tutorials",
+            "not enough tutorials"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "visit student services"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "17 February",
+            "17th February"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "senior adviser",
+            "senior advisor"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 5,
+      "part": 4,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "low impact"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "alternative"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "lifespan"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "traffic"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "ventilation",
+            "ventilation systems"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "conservation"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "A"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 6,
+      "part": 1,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "37.50"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "20"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "programmes",
+            "programs"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "primary school"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "report"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "September"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "aprons"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "family photo"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "certificate"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "Calliope"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 6,
+      "part": 2,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "B",
+            "E"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "B",
+            "E"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "C",
+            "E"
+          ]
+        }
+      ],
+      "answerGroups": [
+        {
+          "questionIds": [
+            "7",
+            "8"
+          ],
+          "accepted": [
+            [
+              "B"
+            ],
+            [
+              "E"
+            ]
+          ]
+        },
+        {
+          "questionIds": [
+            "9",
+            "10"
+          ],
+          "accepted": [
+            [
+              "C"
+            ],
+            [
+              "E"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "test": 6,
+      "part": 3,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "classical history"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "compulsory"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Object Matters"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "classification"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "coursework"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "Towns and Cities"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "origins"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "oral"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "seminars"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "location"
+          ]
+        }
+      ],
+      "answerGroups": []
+    },
+    {
+      "test": 6,
+      "part": 4,
+      "questions": [
+        {
+          "id": "1",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "6",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "7",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "8",
+          "accepted": [
+            "A"
+          ]
+        },
+        {
+          "id": "9",
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "10",
+          "accepted": [
+            "C"
+          ]
+        }
+      ],
+      "answerGroups": []
+    }
+  ]
+}
