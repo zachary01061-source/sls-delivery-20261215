@@ -1,0 +1,175 @@
+{
+  "id": "d95c7c64-96ff-51ef-8045-ea8748484367",
+  "title": "九分达人听力7 · Test 1 · Part 4 · Dolphin Intelligence",
+  "titleCn": "九分达人听力7 · Test 1 · Part 4",
+  "subject": "listening",
+  "part": 4,
+  "duration": 650,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 1,
+    "part": 4
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    17
+  ],
+  "sourcePrintedPages": [
+    6
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part4_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 31–40\n\nComplete the notes below.\n\nWrite ONE WORD ONLY for each answer.",
+      "contextHtml": "<h3>Dolphin Intelligence</h3><h4>Point 1: Not highly intelligent — Research on the size of dolphin brains</h4><ul><li>Dolphins cannot find a way of escaping barriers such as fishing [31] ______ for catching tuna.</li><li>People wrongly thought dolphins to be smart and happy as they often have a [32] ______.</li><li>Small-brained animals such as pigeons and [33] ______ can perform various complex tasks.</li><li>Pigeons are [34] ______ of themselves.</li><li>Pigeons are trained to conditional responses and [35] ______ reactions.</li></ul><h4>Counter argument</h4><ul><li>Fatty cells in dolphin brains are linked to protective function and problem-solving skills.</li></ul><h4>Point 2: Highly intelligent — Research on dolphin behaviour</h4><ul><li>Billy can imitate the keepers’ [36] ______ through other dolphins.</li><li>Karen hides a [37] ______ for more food.</li><li>For the past century, dolphins have been seen as [38] ______ animals.</li><li>Each dolphin produces a unique sound, like the [39] ______.</li><li>They touch each other to make up after a [40] ______.</li></ul>",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 31,
+          "sourceNumber": "31",
+          "sourceSlotNumber": "31",
+          "prompt": "Dolphins cannot find a way of escaping barriers such as fishing [31] ______ for catching tuna.",
+          "answers": [
+            "nets"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 2,
+          "sourceSlot": 32,
+          "sourceNumber": "32",
+          "sourceSlotNumber": "32",
+          "prompt": "People wrongly thought dolphins to be smart and happy as they often have a [32] ______.",
+          "answers": [
+            "smile"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 3,
+          "sourceSlot": 33,
+          "sourceNumber": "33",
+          "sourceSlotNumber": "33",
+          "prompt": "Small-brained animals such as pigeons and [33] ______ can perform various complex tasks.",
+          "answers": [
+            "rats"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 4,
+          "sourceSlot": 34,
+          "sourceNumber": "34",
+          "sourceSlotNumber": "34",
+          "prompt": "Pigeons are [34] ______ of themselves.",
+          "answers": [
+            "aware"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 5,
+          "sourceSlot": 35,
+          "sourceNumber": "35",
+          "sourceSlotNumber": "35",
+          "prompt": "Pigeons are trained to conditional responses and [35] ______ reactions.",
+          "answers": [
+            "instinctive"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceSlot": 36,
+          "sourceNumber": "36",
+          "sourceSlotNumber": "36",
+          "prompt": "Billy can imitate the keepers’ [36] ______ through other dolphins.",
+          "answers": [
+            "walking"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceSlot": 37,
+          "sourceNumber": "37",
+          "sourceSlotNumber": "37",
+          "prompt": "Karen hides a [37] ______ for more food.",
+          "answers": [
+            "newspaper"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 8,
+          "sourceSlot": 38,
+          "sourceNumber": "38",
+          "sourceSlotNumber": "38",
+          "prompt": "For the past century, dolphins have been seen as [38] ______ animals.",
+          "answers": [
+            "social"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 9,
+          "sourceSlot": 39,
+          "sourceNumber": "39",
+          "sourceSlotNumber": "39",
+          "prompt": "Each dolphin produces a unique sound, like the [39] ______.",
+          "answers": [
+            "whistle"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 10,
+          "sourceSlot": 40,
+          "sourceNumber": "40",
+          "sourceSlotNumber": "40",
+          "prompt": "They touch each other to make up after a [40] ______.",
+          "answers": [
+            "fight"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        }
+      ],
+      "id": "g1"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-1-part-4.mp3",
+    "durationSeconds": 529.737143,
+    "sizeBytes": 8476255,
+    "sha256": "c0822ad43f3168fe48a1e428c756cf116bac33a31d54710290ddedcde0ea8485",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 529.737143,
+  "types": [
+    "笔记填空题"
+  ]
+}

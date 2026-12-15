@@ -1,0 +1,4090 @@
+{
+  "materials/w01-01.pdf": {
+    "bytes": 313997,
+    "mime": "application/pdf",
+    "sha256": "c02b93d3582215ad38995ee8b6c50092a8f9ce4bb5cb6f0971b69215a346aa76",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w01-03.pdf": {
+    "bytes": 1213552,
+    "mime": "application/pdf",
+    "sha256": "89757fb8aad6d97038416b961323426c1cb4161726cbbfcb60ba78dad6b0bb93",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w01-04.pdf": {
+    "bytes": 1247939,
+    "mime": "application/pdf",
+    "sha256": "dea18836d59cafdd78c86b4eeb9acbe394fc73dd2566b86ae31c6b049df489b0",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w01-05.pdf": {
+    "bytes": 928111,
+    "mime": "application/pdf",
+    "sha256": "193c2b5444982fa70d09162c37226bd11e203bdeb15bdf28210b17249c651c71",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w01-06.pdf": {
+    "bytes": 912446,
+    "mime": "application/pdf",
+    "sha256": "562cafe99f397f644ce671c34733b8dc5f674e0073e13554dff2e6b1fdd59865",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w01-07.pdf": {
+    "bytes": 678193,
+    "mime": "application/pdf",
+    "sha256": "cd694f45ee228796ba5357323b49abd4ff158ed5a867ba969c01ba38b46771b2",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w01-08.pdf": {
+    "bytes": 979278,
+    "mime": "application/pdf",
+    "sha256": "17ae12cb37cea0467ba5332a16e72d78a5edfeb0f73a20cea0e1eaa88844716c",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w01-09.pdf": {
+    "bytes": 394143,
+    "mime": "application/pdf",
+    "sha256": "46f9d3fa30abc8d856b15137c7d8ac3bfb3cafdadf13835ffa8b5fe327217bb7",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w01-10.pdf": {
+    "bytes": 782821,
+    "mime": "application/pdf",
+    "sha256": "21a5bab78cc6d25826b28f22e6a107e726c691c1fe861c25ec4511beb64e1353",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w01-11.pdf": {
+    "bytes": 416240,
+    "mime": "application/pdf",
+    "sha256": "8855213696587f105a056bb63fdc3f2dc7c05a35a40cef6d81bfae9851b605c2",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w01-12.pdf": {
+    "bytes": 328497,
+    "mime": "application/pdf",
+    "sha256": "e3ab5a2c4ab102dcafd0ae7c3e999754313f2f69fc4a801c0b3311b7a33f9121",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w02-02.pdf": {
+    "bytes": 556419,
+    "mime": "application/pdf",
+    "sha256": "9a51de0956f2275c7f779b1bcac02e97bf7228115aec760b67554b7e7f5984f6",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w02-03.pdf": {
+    "bytes": 525342,
+    "mime": "application/pdf",
+    "sha256": "0a5242191e60c79ea0d11c07212a40213676f13de714667a375f5860f3b556c9",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w02-04.pdf": {
+    "bytes": 900523,
+    "mime": "application/pdf",
+    "sha256": "3c68cae06756dd282a7dcfc9642b171fb7934f14b26e89714394f89100e381e2",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w02-05.pdf": {
+    "bytes": 98726,
+    "mime": "application/pdf",
+    "sha256": "c00053046f3da09ba477eb66b691612923aaf4caa7c90b34a5b8267123aea1f7",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w02-06.pdf": {
+    "bytes": 40138,
+    "mime": "application/pdf",
+    "sha256": "959a6dd61155dd2d93d4a4ccf7cff519e9ca50620769e8c2515f1e2e9e56ce6b",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w02-07.pdf": {
+    "bytes": 147688,
+    "mime": "application/pdf",
+    "sha256": "82c1fca09a202f60e3bf9f30d5d580d3c312dfabd0266d230179a2326b45d4c1",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w02-08.pdf": {
+    "bytes": 1282137,
+    "mime": "application/pdf",
+    "sha256": "d057149686d4261eb5af421ec6e10f9684c549030adc1fb6c7431f63d1d7e37d",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w02-09.pdf": {
+    "bytes": 2010900,
+    "mime": "application/pdf",
+    "sha256": "bf3d364afb6b041f7e001f343a8d4b4ad504c6d94c2f6a8dc53cfaa0cef2f26c",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w02-10.pdf": {
+    "bytes": 893232,
+    "mime": "application/pdf",
+    "sha256": "335232820ac4096d095a5b825f11aedeb4f9a67630134621a6ccfb8c51141e61",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w02-11.pdf": {
+    "bytes": 426938,
+    "mime": "application/pdf",
+    "sha256": "15eb051dcf853829f368e41ec32a07ce409f54c298a029c30d86373cdcc031ef",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w02-12.pdf": {
+    "bytes": 112311,
+    "mime": "application/pdf",
+    "sha256": "d552a8e1de69f929de7c9d4f98ae5650084568091bdee2918ba2550ccc952641",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w02-13.pdf": {
+    "bytes": 493174,
+    "mime": "application/pdf",
+    "sha256": "1f04eba53b2874209ff0ef95ef1279aec8c63bc7467d9b04a71d2e48279a253b",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w02-14.pdf": {
+    "bytes": 118593,
+    "mime": "application/pdf",
+    "sha256": "8e5261df5f3cfb00159662d2b0911b5184de62c7fb515e02fa028864ad3e16c3",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w03-02.pdf": {
+    "bytes": 528458,
+    "mime": "application/pdf",
+    "sha256": "cfadab7cb96e32e8db7df9fed60e88912eeaa0781af2625425d045f44e4c3679",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w03-03.pdf": {
+    "bytes": 9912365,
+    "mime": "application/pdf",
+    "sha256": "f243f953d6863c0bdffe88d68e260adc4cd28fc75b7b543b861f54d68117bfda",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w03-04.pdf": {
+    "bytes": 759788,
+    "mime": "application/pdf",
+    "sha256": "b2ed0b37aa590abbb608e177ed131161918df66a6330dddb893c0ac4b3dbbbc0",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w03-05.pdf": {
+    "bytes": 616109,
+    "mime": "application/pdf",
+    "sha256": "28e7313e8d338353a0f426a4fe512d66a375ab4e01f7c113394277e121f7048e",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w03-06.pdf": {
+    "bytes": 1486675,
+    "mime": "application/pdf",
+    "sha256": "f6809aaef5e32a27c33b5f2624fc1beba2680bd2121a7b0f2e0444ec4be10f2a",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w03-07.pdf": {
+    "bytes": 1084977,
+    "mime": "application/pdf",
+    "sha256": "07ab03c4b85e29f744cf6cbfe8edef7d1016422480ad75a227b80700b767532c",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w03-08.pdf": {
+    "bytes": 1376997,
+    "mime": "application/pdf",
+    "sha256": "e6c0855607bba447f47f00541aa8298c3ab070dc0720e2a754762068f5e1e9c0",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w03-09.pdf": {
+    "bytes": 1311000,
+    "mime": "application/pdf",
+    "sha256": "9724cd6f643ecffd10c15174c329ddb20230ca1c4d38ab0c8fcc166c3330c594",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w03-10.pdf": {
+    "bytes": 451814,
+    "mime": "application/pdf",
+    "sha256": "bd23b46f15b1738cb066309e22a83bdd8e3c71eed745910beb4ef8cb88173f66",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w03-11.pdf": {
+    "bytes": 2185986,
+    "mime": "application/pdf",
+    "sha256": "4866ef0f23fd6f3ae1f3aed6c9f2537c65507eaa0da2ffb166958d9e0883d3ff",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w03-12.docx": {
+    "bytes": 13344,
+    "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "sha256": "d8de8dd0fa6519b08b4974769a4fee75849659b5aca5c68d5825a56cc940937b",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w03-13.pdf": {
+    "bytes": 447526,
+    "mime": "application/pdf",
+    "sha256": "acb5e062329124d7938e27987df96ac5c38f62e1d17c2ab22b7d75acff8933d6",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w03-14.pdf": {
+    "bytes": 551216,
+    "mime": "application/pdf",
+    "sha256": "1361feb30aa933f31465cd3da95f320ae150f209b11870c8bcbc30b3a0fc8baa",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w04-02.pdf": {
+    "bytes": 700966,
+    "mime": "application/pdf",
+    "sha256": "39b54fe663123cbd29d6f172b650f42a42cdf4fbd12b73a9d494dc7d9d7af8e6",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w04-03.docx": {
+    "bytes": 13183,
+    "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "sha256": "63c36187608953bb44aed1fbbcff59b82f30cee1958a081a880b3125df96c8c3",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w04-04.pdf": {
+    "bytes": 343073,
+    "mime": "application/pdf",
+    "sha256": "e6f3a47569efd89a6e5dd37868bcf127c23bb32bcfad35b3381d489f5de16324",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w04-05.pdf": {
+    "bytes": 290189,
+    "mime": "application/pdf",
+    "sha256": "9bb6eb1805692a9d0ca47c3c04c619b479a29cfed5b072f8c5c2ecc303b38a2f",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w04-06.pdf": {
+    "bytes": 682353,
+    "mime": "application/pdf",
+    "sha256": "1479423e9dd102f3485098c022461fc4a8e131fc8061eedaf3d00dc7c9dfc6bc",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w05-02.pdf": {
+    "bytes": 13992,
+    "mime": "application/pdf",
+    "sha256": "94dda725dbfc7597d631f78ce3bda3df67d4a9d78df55bef77d809327498f9b1",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w05-03.pdf": {
+    "bytes": 106463,
+    "mime": "application/pdf",
+    "sha256": "560cda8280cd219e16b58f01a84de0293b587f27473e5bb2ff764e21c47ad63c",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w05-04.pdf": {
+    "bytes": 11065,
+    "mime": "application/pdf",
+    "sha256": "a9835b7bd89a2dedb7abf4bcee4f88770fa15cebbbeeda8dc2aebd58a0739767",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w05-05.pdf": {
+    "bytes": 357867,
+    "mime": "application/pdf",
+    "sha256": "a6581c554ac801bd430db3f99611b376a018079f39e4cc23dd00bb588b58ce91",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w05-06.pdf": {
+    "bytes": 430870,
+    "mime": "application/pdf",
+    "sha256": "dd11aeb16e8273cf82bc9a9a3ab839cde9e7f2e9b90a5b5e979e917ee4bc26ed",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w06-01.pdf": {
+    "bytes": 487441,
+    "mime": "application/pdf",
+    "sha256": "60e644d63b7dcc3617d2d4c1256e1691797950a092fe5340691361ff15017726",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w06-02.pdf": {
+    "bytes": 1092241,
+    "mime": "application/pdf",
+    "sha256": "4812273baeca52781b5292f95d52f53f8ffd0b00f092d5a5a2828685a2ae9209",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w06-03.pdf": {
+    "bytes": 657757,
+    "mime": "application/pdf",
+    "sha256": "bea12d61343f42717d6a7546d2dbcd9436e3e0e8d889c9dcd1f66ae6c37164c8",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w06-04.pdf": {
+    "bytes": 1321213,
+    "mime": "application/pdf",
+    "sha256": "6ca751b194545ae012ac17d9d07c2e1a325bccbee52751c09763fde1cb22743a",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w06-05.pdf": {
+    "bytes": 2099367,
+    "mime": "application/pdf",
+    "sha256": "cd5cc26c688eeee7f7d75cd6d7da1957b56322018c3f465ce76c94ec8d4d2d2f",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w07-02.pdf": {
+    "bytes": 85270,
+    "mime": "application/pdf",
+    "sha256": "e37211894b09c397258480c65798dcfe32daa40c028d23a81bd6bc6333a43067",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w07-03.pdf": {
+    "bytes": 832572,
+    "mime": "application/pdf",
+    "sha256": "06f2705c0ca7a8abb76d2868b047ac7a6dddc15473fa3f7e59a06e85055cf6dc",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w07-04.pdf": {
+    "bytes": 1306207,
+    "mime": "application/pdf",
+    "sha256": "67140b3263bbf9c1565e2e97fc1f42de99e7e59e83cb6ee822245d52d580e73c",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w07-05.pdf": {
+    "bytes": 562657,
+    "mime": "application/pdf",
+    "sha256": "556764d8f7423e774cacfcf83c1bb7588586a6f6a9421d62ef49059733b64fb2",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w07-06.pdf": {
+    "bytes": 2826860,
+    "mime": "application/pdf",
+    "sha256": "3e586fee584d5fe920292181ab86f1a8096f7357e04a9addb51230d385bce337",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w08-02.pdf": {
+    "bytes": 94422,
+    "mime": "application/pdf",
+    "sha256": "3f2cbf92327bd740a62a04b4fb37801f1796d1c96a60bce9800a67c60c594c18",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w08-03.pdf": {
+    "bytes": 226908,
+    "mime": "application/pdf",
+    "sha256": "7413dba7123f5c3955b79a205d2c384c8e42044d9e1495c221e2e4808d776a74",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w08-04.m4a": {
+    "bytes": 2101395,
+    "mime": "audio/mp4",
+    "sha256": "68137b067e9a4bc924337d279c7813abb515ec9895b17350548dac08c17e188e",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w08-05.m4a": {
+    "bytes": 2276253,
+    "mime": "audio/mp4",
+    "sha256": "1634caf2b7765f9cee4a2d32837d00264fc40c5b2b207e2086bc6fbce93328e7",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w08-06.m4a": {
+    "bytes": 2113706,
+    "mime": "audio/mp4",
+    "sha256": "750660a55137ce0dd91b84968dcd22b8354c81f6492c3ec57275e3992d5798f2",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w08-07.docx": {
+    "bytes": 2223186,
+    "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "sha256": "cbc27ce73107b8a3eae838df03efc95f4552834e5ee0b2a3393f3f99166b99a2",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w08-08.m4a": {
+    "bytes": 1762909,
+    "mime": "audio/mp4",
+    "sha256": "d1dca91b45bbba7d8920ac079270fadf651fc5ba864fb61886167a33c5894196",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w08-09.m4a": {
+    "bytes": 1931543,
+    "mime": "audio/mp4",
+    "sha256": "5b9e2531f50651931d75f554ad149ca25a16b15ec38a41f0d94d37b7fc310db0",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w08-10.pdf": {
+    "bytes": 286417,
+    "mime": "application/pdf",
+    "sha256": "46ba525d977a656fcbf56246cd3e96b7979915bec4f86f69f3ebc3cdee457e49",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w08-11.pdf": {
+    "bytes": 186058,
+    "mime": "application/pdf",
+    "sha256": "da293d46256155758eb35d1daa7047d474b7c4c324e1d73863670b39826115d5",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w09-02.pdf": {
+    "bytes": 1602907,
+    "mime": "application/pdf",
+    "sha256": "df340cf35d6fee24526b04511994cba6df962fdd4e52580ec0102518eff5beb4",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w09-03.pdf": {
+    "bytes": 1693957,
+    "mime": "application/pdf",
+    "sha256": "b5da505b07f967b484cb3985a50cbf8f1641102242d0d68d62b410634b239b38",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w09-04.pdf": {
+    "bytes": 341435,
+    "mime": "application/pdf",
+    "sha256": "e8c80317ab70bee0d2834dcce5ad7b4ffdee45208106809c03459b787027f638",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w09-05.pdf": {
+    "bytes": 83921,
+    "mime": "application/pdf",
+    "sha256": "ef66ef3293542d3c7849890a60ab58df1b9c69e39e714ca8848ef39f6f769f85",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w09-06.pdf": {
+    "bytes": 105944,
+    "mime": "application/pdf",
+    "sha256": "53ee0699175019e5a90bfc4d179d5feaa8ba0c3103075100f396ff21c459e989",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w09-07.m4a": {
+    "bytes": 2032836,
+    "mime": "audio/mp4",
+    "sha256": "1d03238a9c4768f5c69ebd2680baf508664abc1cbb3199d38d0ab1833fae51af",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w09-08.m4a": {
+    "bytes": 1922473,
+    "mime": "audio/mp4",
+    "sha256": "e15dce3cee3a5f7451fdf6958d9929191d1da8404f29d66e11e39dc1d239f7f4",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w09-09.m4a": {
+    "bytes": 2555261,
+    "mime": "audio/mp4",
+    "sha256": "708ededea26271827a63201bf5d4452fc156071b7f12c84cfbadfaf6a5b5ccc6",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w10-02.m4a": {
+    "bytes": 1434056,
+    "mime": "audio/mp4",
+    "sha256": "7ef1426c63b0e901760548c2d01b70be8bf0f254946a973ed85395c6453eb8a9",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w10-03.m4a": {
+    "bytes": 153382,
+    "mime": "audio/mp4",
+    "sha256": "be66822c6a1a18452d464d85068ed5abcb53084bb48c3cdeb12e95579c713214",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w10-04.m4a": {
+    "bytes": 1461856,
+    "mime": "audio/mp4",
+    "sha256": "0135edc4dfe1fce5277acad9e339671dbe0ab871574fac3ed16524c9e326fd55",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w11-02.m4a": {
+    "bytes": 2129223,
+    "mime": "audio/mp4",
+    "sha256": "1edc9c1903d8ba31057adf85dae7d0da55bd5cbcc4a5c400e1b453422d1a9f9a",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w11-03.pdf": {
+    "bytes": 68926,
+    "mime": "application/pdf",
+    "sha256": "91e895482874d161782ef05d01ec907c4c9dca818523e74ef79cec4c5c3d951e",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w11-04.m4a": {
+    "bytes": 1303427,
+    "mime": "audio/mp4",
+    "sha256": "1530002512e00ebf08e82fb45c0ed324d98267905704612bb9ec8000f2a889f1",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w11-05.m4a": {
+    "bytes": 1369667,
+    "mime": "audio/mp4",
+    "sha256": "2ebf73a0cfeafb7541625513ff9e1996a4e4105b73a823e18df02eedb3083eb5",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w11-06.pdf": {
+    "bytes": 68921,
+    "mime": "application/pdf",
+    "sha256": "0814ddb43f9938326a9d5526d3e7604ca5104e559f6fbfccbdd7c79d9aaa0135",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w11-07.pdf": {
+    "bytes": 148296,
+    "mime": "application/pdf",
+    "sha256": "1099b703e3798055cc86ece71f75070dd078676fcf3983ffaddd1932ea0abbf6",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w11-08.pdf": {
+    "bytes": 129683,
+    "mime": "application/pdf",
+    "sha256": "4f646b582e13537a8540f951ce7f29a162d5cac8a53619fa49f47340622b66be",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w11-09.pdf": {
+    "bytes": 399536,
+    "mime": "application/pdf",
+    "sha256": "a2715b9bc28482aa651dc0062f22da7d9b7c414670623f4d739ac9a69bef61b3",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w11-10.pdf": {
+    "bytes": 318174,
+    "mime": "application/pdf",
+    "sha256": "5fd159e2c99e94bb554dda53fdc12e1c9aa27603aaebf2bf65768d9f5a79ae37",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w12-02.m4a": {
+    "bytes": 1485612,
+    "mime": "audio/mp4",
+    "sha256": "52c9855b789c250e1f5e90739de633b62f076762cf78719bd5bf6ea9efedce44",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w12-03.m4a": {
+    "bytes": 1430945,
+    "mime": "audio/mp4",
+    "sha256": "89366b2faf0ccf0b9d941ba635e55c4e116c120197fbb50b05acda74f173af6a",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w12-04.pdf": {
+    "bytes": 67221,
+    "mime": "application/pdf",
+    "sha256": "2aae0b3b13e35a460878cd6234c10ffd041800ca565a3354f98001c2f7af79d9",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w12-05.pdf": {
+    "bytes": 130316,
+    "mime": "application/pdf",
+    "sha256": "2fdf4250f636c68f543f57ea6441ff2bed3204f44abcc37d6728c982cc9b21b2",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w12-06.pdf": {
+    "bytes": 137717,
+    "mime": "application/pdf",
+    "sha256": "4e893a5be01dcdb12bce7484743572daf53e0d6c2baa8b8a0a38bdd2c7c4994b",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w12-07.pdf": {
+    "bytes": 498322,
+    "mime": "application/pdf",
+    "sha256": "4c12b0eabdb8242796225c7e3b0623241efe279c7a5701605fb36bd83b966d84",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w12-08.pdf": {
+    "bytes": 127571,
+    "mime": "application/pdf",
+    "sha256": "c66ae3edc82c73392b6ee1d673fa646b4c72fb0abcbcff85629c84fc2bf93150",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w12-09.pdf": {
+    "bytes": 399758,
+    "mime": "application/pdf",
+    "sha256": "b35da412eeb04fe9198bd55f6e9401d0071fa5a48ab73449caea10df41cedd72",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w12-10.pdf": {
+    "bytes": 398892,
+    "mime": "application/pdf",
+    "sha256": "c5d38b046760b808e26f101b1efd19cc11275c2143a10e29fa623cf15f409af7",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w12-11.pdf": {
+    "bytes": 147806,
+    "mime": "application/pdf",
+    "sha256": "df9eccb7a27cad304a6376ee02cd666ed5b7931c38a5687127dd6cc640c120a0",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w13-02.pdf": {
+    "bytes": 370235,
+    "mime": "application/pdf",
+    "sha256": "e67e036eec9d96d1be93b7261f95ad6d47a75522ba4d5dd77862d327053dd1c8",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w13-03.pdf": {
+    "bytes": 56948,
+    "mime": "application/pdf",
+    "sha256": "89631a5a905473e2734d3b1577384bb4418cab2ec6561e2c09c63e9062c83584",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "materials/w13-05.pdf": {
+    "bytes": 106818,
+    "mime": "application/pdf",
+    "sha256": "ece92cd16662bf4410d925c392b158ce60e59bf497d6f0e1216efc4c626d735e",
+    "source": "用户提供的25-17班课程资料",
+    "access": "classroom"
+  },
+  "vocab/audio/01.m4a": {
+    "bytes": 1226182,
+    "mime": "audio/mp4",
+    "sha256": "a5ca4335fe458382271de758f51e38299acc644b90b17516c6d2058302a78092",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/02.m4a": {
+    "bytes": 1201646,
+    "mime": "audio/mp4",
+    "sha256": "2b1e092dc7b693924e0c103b43f074bf145c2c7cd177eea8856621641169db9a",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/03.m4a": {
+    "bytes": 1228785,
+    "mime": "audio/mp4",
+    "sha256": "d9ee037a7e4eb512512a6bd6a577134116c5aa0ab35ff97f510d848d91f5c495",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/04.m4a": {
+    "bytes": 1197073,
+    "mime": "audio/mp4",
+    "sha256": "13e9918920cadf9a10bb9b22a9e320e0b0167a419efdae34c513d2ee07f7097a",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/05.m4a": {
+    "bytes": 1238057,
+    "mime": "audio/mp4",
+    "sha256": "0658beb538b609b1c4985c77f34afe934b7677b18fb343dcd88f22733a59dff9",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/06.m4a": {
+    "bytes": 1277107,
+    "mime": "audio/mp4",
+    "sha256": "ecc976c5af9b50ebf9553ecbe43a1556ddbd5fe531b3e2b46085ee9187d4f65e",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/07.m4a": {
+    "bytes": 1304015,
+    "mime": "audio/mp4",
+    "sha256": "d859ecb84d424b491f56666a5d57e59197ee7e6b5b8beb6ce86831d840297b5f",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/08.m4a": {
+    "bytes": 1243057,
+    "mime": "audio/mp4",
+    "sha256": "6ee45c3089be4778230b0487f069838ee00a5c3bb87de5f69a2dda67aac63a66",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/09.m4a": {
+    "bytes": 1268174,
+    "mime": "audio/mp4",
+    "sha256": "a37d3ab3bf685d655b519113f3ea100ef29299ca08ec21c3e9c70554cd72bcf4",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/10.m4a": {
+    "bytes": 1240394,
+    "mime": "audio/mp4",
+    "sha256": "59cf44306d7ba767805e94603f46be21d39bb0f35a145b4e0bca405040b21f59",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/11.m4a": {
+    "bytes": 1317806,
+    "mime": "audio/mp4",
+    "sha256": "cba08a1dcc0ad8ac9681db049252c3001729f56583243a4a7b479d58b64cab77",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/12.m4a": {
+    "bytes": 1353453,
+    "mime": "audio/mp4",
+    "sha256": "ea166282fcca7964a908a67fa1b086d2188b45fa2c78290310bb0c34a559ed66",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/13.m4a": {
+    "bytes": 1270378,
+    "mime": "audio/mp4",
+    "sha256": "7388fbe78a550326b1a62dfaa5e830df8518ea5ca55b63bd9fad90469f37aa7c",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/14.m4a": {
+    "bytes": 1295245,
+    "mime": "audio/mp4",
+    "sha256": "6149fcdadca95061c8289502ac8d6631fb53923007462edb678873d49eed83a6",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/15.m4a": {
+    "bytes": 1341292,
+    "mime": "audio/mp4",
+    "sha256": "5cb056c8db0b5c4c43f0fdb77e27c676bc65f9acbe7ab3183ad600c971263839",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/16.m4a": {
+    "bytes": 1279270,
+    "mime": "audio/mp4",
+    "sha256": "1535d1f2eb595ebc204bf29f2eefbdc87d333488ddff60d3f5dae449ca4b7676",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/17.m4a": {
+    "bytes": 1402859,
+    "mime": "audio/mp4",
+    "sha256": "eaf630d8c3fb808ab6bc750aa3c14e7a7009ce285866c530cf963471b1412367",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/18.m4a": {
+    "bytes": 1511126,
+    "mime": "audio/mp4",
+    "sha256": "f68b809e5dc030193848d542358fc8489570a2f6728f8eb4beed9868fa0e66ac",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/19.m4a": {
+    "bytes": 1241775,
+    "mime": "audio/mp4",
+    "sha256": "79907eac7f37e43ad27fa34a59ac0b4992a39bc0fb89265cb3feafa2f6229ff9",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/20.m4a": {
+    "bytes": 1388450,
+    "mime": "audio/mp4",
+    "sha256": "d76f172d3e13928ec169194fe50eaf07d31b29f8ccf855e1168f0a9a8d59c5eb",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/21.m4a": {
+    "bytes": 1429780,
+    "mime": "audio/mp4",
+    "sha256": "1bea11dd49a2653eeee9529ce18d675c5d3a8a863136588aa3c2d86ec60388d6",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/22.m4a": {
+    "bytes": 1580918,
+    "mime": "audio/mp4",
+    "sha256": "8b449ff60de0fa9f9d20b4043eb39b4e1170878560315b52f084e37e90bd0564",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/23.m4a": {
+    "bytes": 1443761,
+    "mime": "audio/mp4",
+    "sha256": "329033bf08214a9d4b80495a05acdf0e226e8dd9bee5cabe1ebde532f8b17362",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/24.m4a": {
+    "bytes": 1348058,
+    "mime": "audio/mp4",
+    "sha256": "713a029505e475c426ef0f8220213ebc511aa7e7121907fda05a932cc8285fd7",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/25.m4a": {
+    "bytes": 1650884,
+    "mime": "audio/mp4",
+    "sha256": "6b4bf2eb89c58ac55ad2374c99d12b85def86993a6d0f79036f1606821db2f24",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/26.m4a": {
+    "bytes": 1534663,
+    "mime": "audio/mp4",
+    "sha256": "94eaea39b6f526980a50899dfe3f8276a240831bd19c9e8c5c2c3af87b4a0290",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/27.m4a": {
+    "bytes": 1435287,
+    "mime": "audio/mp4",
+    "sha256": "25b53ca894eae1b9f896085b128871f9acc2720877008a2a3513314adf46b77a",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/28.m4a": {
+    "bytes": 1396720,
+    "mime": "audio/mp4",
+    "sha256": "566b1f6d4c6b40791d4a8d18ba7cc4608587a088870cb6736f7ef248be40e6b6",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/29.m4a": {
+    "bytes": 1705653,
+    "mime": "audio/mp4",
+    "sha256": "ddf615f3ec0369595bb960ca55de306306db5575b68bc8b5f59027ad3f8591fa",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/30.m4a": {
+    "bytes": 1344047,
+    "mime": "audio/mp4",
+    "sha256": "0c233dfc7e107dbdf494394913d6278a041469e0da6a6045ad930b946216e735",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/31.m4a": {
+    "bytes": 1463257,
+    "mime": "audio/mp4",
+    "sha256": "46481a454d347039da6f5410dbbd83b3cac517f6f96c83dd229841190325e5df",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/32.m4a": {
+    "bytes": 1609030,
+    "mime": "audio/mp4",
+    "sha256": "9c2ef325b17a176a3f87000592c08e6f43d70c6a339f978ab00416f42a804fe4",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/33.m4a": {
+    "bytes": 1553759,
+    "mime": "audio/mp4",
+    "sha256": "85140c821b311cca1b2e988b0284f5f76d049b340aded3ff8fa766a52d1f0b55",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/34.m4a": {
+    "bytes": 1520777,
+    "mime": "audio/mp4",
+    "sha256": "ed1576a3ac12b97b5adcb4574dbeb92d17d6368be2c6455e47c6a78444db5ba4",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/35.m4a": {
+    "bytes": 1395884,
+    "mime": "audio/mp4",
+    "sha256": "29654f02d560fa8b74c8a9960520d5858d48b4f7fd147cbf3e619928d99aae64",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/36.m4a": {
+    "bytes": 1530221,
+    "mime": "audio/mp4",
+    "sha256": "b500cdfa213012e2664c2b5654dc15280b7a626b36cd512dbe8af70f2aa4df6d",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/37.m4a": {
+    "bytes": 1497149,
+    "mime": "audio/mp4",
+    "sha256": "fe1fb3ce60300be00cef7c928d12902266a4bb4075fc4564997705a467dd157d",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/38.m4a": {
+    "bytes": 1536683,
+    "mime": "audio/mp4",
+    "sha256": "da0b1fd8f02978d9c510e36ef539b46bfe2af98fe881b62885ec7335ab68008c",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/39.m4a": {
+    "bytes": 1611296,
+    "mime": "audio/mp4",
+    "sha256": "0340598784071299f3bafbd73534cc79c81ba9a449d46f4254673b7c2e4ce8ed",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/40.m4a": {
+    "bytes": 1519884,
+    "mime": "audio/mp4",
+    "sha256": "f854a5f68e54cf8e345fe2d63ff7fe8a918cc0696fcef8d88162d96c6221b288",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/41.m4a": {
+    "bytes": 1459519,
+    "mime": "audio/mp4",
+    "sha256": "128ac17aeca027ca1b033caeeddbb394e8cdac4c34870a92df2dcff863d9297a",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/42.m4a": {
+    "bytes": 1467564,
+    "mime": "audio/mp4",
+    "sha256": "5c84ac2e34cb703dce1095e793383f445cdd57f9f845ae2b2bff90ff5fbca9ac",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/43.m4a": {
+    "bytes": 1398488,
+    "mime": "audio/mp4",
+    "sha256": "872dbfcbda6bd1f467821a7ea3e1bfe481dc1576d1375ad849e709252eb643b2",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/44.m4a": {
+    "bytes": 1371850,
+    "mime": "audio/mp4",
+    "sha256": "3604a5122ac17ee1b6afd56ec4fdf63d7e89c6653b91432ef1362a48081fda29",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/45.m4a": {
+    "bytes": 1503969,
+    "mime": "audio/mp4",
+    "sha256": "3543b1a512bdc7bbaa8cecc0f4bac3c0ec53267b13aa89c065e652a78d536453",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/46.m4a": {
+    "bytes": 1547703,
+    "mime": "audio/mp4",
+    "sha256": "68d93c7888153fa5bf963a8c63532e4e229faf9020e25699b9a689bd2d58c405",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/47.m4a": {
+    "bytes": 1626112,
+    "mime": "audio/mp4",
+    "sha256": "e548442a3fe27b68fa2ed2fd8406a09ed029caed428179c4ffe3d134a54b98da",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/48.m4a": {
+    "bytes": 1709038,
+    "mime": "audio/mp4",
+    "sha256": "509b3f63ecfaee5db0cb0fb088241e6798f044ba6a960c6c0cb373514f1dd4e3",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/49.m4a": {
+    "bytes": 1543770,
+    "mime": "audio/mp4",
+    "sha256": "11f0a2adb3ef7a200785895ec774c5cad9a5fdc2f73c984a537961c7c1474686",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/50.m4a": {
+    "bytes": 1730777,
+    "mime": "audio/mp4",
+    "sha256": "c6e8074e375e73947fb09da65600e751f1fa2ab8b1e249e5e5bd38de719c89a6",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/51.m4a": {
+    "bytes": 1756319,
+    "mime": "audio/mp4",
+    "sha256": "41bd8c441b38d884160b428f1098c3968a3576e8a2642adbbb1f63a642f0c674",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/52.m4a": {
+    "bytes": 1555604,
+    "mime": "audio/mp4",
+    "sha256": "d88b514f78061c256859e95175c712348750100d16fbfebfd043178a71da8a66",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/53.m4a": {
+    "bytes": 1881798,
+    "mime": "audio/mp4",
+    "sha256": "4d9d7a95c8ffd2c0b5938fe3517447b9c86ddb99e20f6b23c0a06757d1ffe262",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/54.m4a": {
+    "bytes": 1648168,
+    "mime": "audio/mp4",
+    "sha256": "3ac0acbc5df383220533ef0cdef7145c2dd524065e11e3ac8a3c546fe3cf88b5",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/55.m4a": {
+    "bytes": 1753742,
+    "mime": "audio/mp4",
+    "sha256": "41c3cc5f7a3aa3b81aa7c5f567fc3839e2ed19ae2c48e553b2893d33179c8196",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/56.m4a": {
+    "bytes": 1623571,
+    "mime": "audio/mp4",
+    "sha256": "e8699608525715d04bb6cb8de0b7e8b6d4d3659e12182cf566e650d1da53df7a",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/57.m4a": {
+    "bytes": 1622832,
+    "mime": "audio/mp4",
+    "sha256": "69df67435758ffbd2e48bae7f0a27fc16ba567ca73386ab4aeb369b4561fba9a",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/58.m4a": {
+    "bytes": 1637467,
+    "mime": "audio/mp4",
+    "sha256": "aa314b3f22e6b2423a0558af6104717e2910ef5a85a9fa0180f9c90f9e839f82",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/59.m4a": {
+    "bytes": 1547021,
+    "mime": "audio/mp4",
+    "sha256": "8c873a3c8c5708e417b3c35e9e7a5de3677b74836073b9739a625b6c34957a45",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/60.m4a": {
+    "bytes": 1746478,
+    "mime": "audio/mp4",
+    "sha256": "fa63e8e4c99148581bcbbf07de6845ef19b87b821a98571839d46f9f1a03e177",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/61.m4a": {
+    "bytes": 1703865,
+    "mime": "audio/mp4",
+    "sha256": "11ba9b89e36ef9c1483da6a2549799ecf8ba0dd748ac6d1bf5788a99d3e1b284",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/62.m4a": {
+    "bytes": 1595957,
+    "mime": "audio/mp4",
+    "sha256": "f92d7173b122d505d33ff9af844e6038a44c5ffbf0889c09d7c99a8cade9d8bd",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/63.m4a": {
+    "bytes": 1588279,
+    "mime": "audio/mp4",
+    "sha256": "98d6602aa525b92dc2c9060a4e91f6efaed7158be00907110b0e9b1cb8b7b673",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/audio/64.m4a": {
+    "bytes": 963412,
+    "mime": "audio/mp4",
+    "sha256": "9c1d685ec9f182d5d59e7d878b37a850e4c28f60985e6abe3b7f51bed446d36e",
+    "source": "用户提供的 SLS 听写练习·64章完整资料",
+    "access": "classroom"
+  },
+  "vocab/wordlist.pdf": {
+    "bytes": 1392390,
+    "mime": "application/pdf",
+    "sha256": "f90558da1ad5f8b536b0dba47df813142449aefc2647360b486cdb00eaea32b6",
+    "source": "用户提供的 SLS 听写词汇清单",
+    "access": "classroom"
+  },
+  "vocab/high-level-listening.pdf": {
+    "bytes": 592129,
+    "mime": "application/pdf",
+    "sha256": "48cb60e77ad968d3851ee5abf97efde78b1f576b8c568406039f51ea9eefdcb5",
+    "source": "用户提供的听力场景重点词汇（高阶版）",
+    "access": "classroom"
+  },
+  "exams/week13-reading-20261126.pdf": {
+    "bytes": 160737,
+    "mime": "application/pdf",
+    "sha256": "0b74704f6fd6adc3cae305bf7e86be6ad78fd5777a4f73b4ce51054251aecc91",
+    "source": "班级阅读考试资料",
+    "access": "classroom"
+  },
+  "listening/nineband6/t1p1.mp3": {
+    "bytes": 10377228,
+    "mime": "audio/mpeg",
+    "sha256": "26eddcbacce8b206fb7279c744dd1a1f501856e9c64aeda345cf9a1006fbdaea",
+    "source": "/reading/data/nineband6/assets/t1p1.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t1p2.mp3": {
+    "bytes": 9742959,
+    "mime": "audio/mpeg",
+    "sha256": "8ef6997f7b747cc2c6f087ad2e3af2943819387ad19ba6a6409baeae63a08456",
+    "source": "/reading/data/nineband6/assets/t1p2.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t1p3.mp3": {
+    "bytes": 10851628,
+    "mime": "audio/mpeg",
+    "sha256": "1135b83b980317b6d42c181621694f61b23466728d9d6de238ec82c1ef2f7f77",
+    "source": "/reading/data/nineband6/assets/t1p3.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t1p4.mp3": {
+    "bytes": 10575316,
+    "mime": "audio/mpeg",
+    "sha256": "5f6ac56782832cf0b396a19416016ddfcaead07775c42164cc42d8e26eaf194e",
+    "source": "/reading/data/nineband6/assets/t1p4.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t2p1.mp3": {
+    "bytes": 10473492,
+    "mime": "audio/mpeg",
+    "sha256": "166e97d58f99835c639f16d5fdfdc61a14c4ba11015572a6cb4182e3b0951add",
+    "source": "/reading/data/nineband6/assets/t2p1.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t2p2.mp3": {
+    "bytes": 10660721,
+    "mime": "audio/mpeg",
+    "sha256": "cd66fc0c334cd074eb3e7346aee1065dafef2403962e6e7c3bbc81d23a37ba90",
+    "source": "/reading/data/nineband6/assets/t2p2.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t2p3.mp3": {
+    "bytes": 9739286,
+    "mime": "audio/mpeg",
+    "sha256": "f612940ef1fa4917e993f5c7e11f66054eea1715ef0bb6829eada8d59bbe123f",
+    "source": "/reading/data/nineband6/assets/t2p3.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t2p4.mp3": {
+    "bytes": 11685350,
+    "mime": "audio/mpeg",
+    "sha256": "8185333ac7e56eaf7ccffb05618c2795ff7d44f20448ff8e324d42fede319bae",
+    "source": "/reading/data/nineband6/assets/t2p4.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t3p1.mp3": {
+    "bytes": 9725921,
+    "mime": "audio/mpeg",
+    "sha256": "81ed959c4668838e6019fdae02d1a540568f98d76732125d7fe806f126699c38",
+    "source": "/reading/data/nineband6/assets/t3p1.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t3p2.mp3": {
+    "bytes": 9295757,
+    "mime": "audio/mpeg",
+    "sha256": "3d94260dcee2b69064e3ff931476725b83fdd000960e6d0097d864725b5b6266",
+    "source": "/reading/data/nineband6/assets/t3p2.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t3p3.mp3": {
+    "bytes": 10657263,
+    "mime": "audio/mpeg",
+    "sha256": "db05e853d3f35f863bbf2f0c63ddcd17dff46a4206d04588ce096c7fd7ce36cf",
+    "source": "/reading/data/nineband6/assets/t3p3.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t3p4.mp3": {
+    "bytes": 11752331,
+    "mime": "audio/mpeg",
+    "sha256": "224f80f1643d3f27eaa135d308f7e2a7bd7619b2dbf38103771aa0a51cd0fdff",
+    "source": "/reading/data/nineband6/assets/t3p4.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t4p1.mp3": {
+    "bytes": 9840511,
+    "mime": "audio/mpeg",
+    "sha256": "15e64efd8dcc8a317c65a0035afc6409a6f152105f6affa39db6b27e4a7d7c1c",
+    "source": "/reading/data/nineband6/assets/t4p1.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t4p2.mp3": {
+    "bytes": 10830005,
+    "mime": "audio/mpeg",
+    "sha256": "d7627f078f041c2ef477a55c0768f57c5278183ba8e18c4b78428fb141258a1b",
+    "source": "/reading/data/nineband6/assets/t4p2.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t4p3.mp3": {
+    "bytes": 11720407,
+    "mime": "audio/mpeg",
+    "sha256": "9636ec8dd9aed39e3c28056c4bdfca0b08f58272721ddd4d4be219ee01959179",
+    "source": "/reading/data/nineband6/assets/t4p3.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t4p4.mp3": {
+    "bytes": 12141079,
+    "mime": "audio/mpeg",
+    "sha256": "c55bf8223d193ee381290531a3b975f98956ebc6f86701e6bb1f6fd8a4ec5700",
+    "source": "/reading/data/nineband6/assets/t4p4.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t5p1.mp3": {
+    "bytes": 9987636,
+    "mime": "audio/mpeg",
+    "sha256": "93d653aafe6de0e7052e62c8069810d2056a2efbe60a75d0bcb9b5e5adaf15c7",
+    "source": "/reading/data/nineband6/assets/t5p1.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t5p2.mp3": {
+    "bytes": 9608013,
+    "mime": "audio/mpeg",
+    "sha256": "d21f11ec8e1a307e4ae67323c77697c19497149235364cf3b5c3785f85b3f44b",
+    "source": "/reading/data/nineband6/assets/t5p2.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t5p3.mp3": {
+    "bytes": 11508844,
+    "mime": "audio/mpeg",
+    "sha256": "dcf68c569298fb4fe8459f667291738e5e0adfb01df3a20b0a2b05eda91c8672",
+    "source": "/reading/data/nineband6/assets/t5p3.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t5p4.mp3": {
+    "bytes": 11873018,
+    "mime": "audio/mpeg",
+    "sha256": "94aa6f724cfc1653aa782f8a7b84b842d56363cfd3d14458367563f97db7730f",
+    "source": "/reading/data/nineband6/assets/t5p4.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t6p1.mp3": {
+    "bytes": 9410269,
+    "mime": "audio/mpeg",
+    "sha256": "6115ab68421975ce111769c65ce122a25393df58828984b7caaa2b8334fa2114",
+    "source": "/reading/data/nineband6/assets/t6p1.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t6p2.mp3": {
+    "bytes": 10056528,
+    "mime": "audio/mpeg",
+    "sha256": "92eb8e70208760a8bb5811bd3c2dd7db1ff3016258718a41b4a05dccd1d3feb8",
+    "source": "/reading/data/nineband6/assets/t6p2.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t6p3.mp3": {
+    "bytes": 9307501,
+    "mime": "audio/mpeg",
+    "sha256": "1ad3185b8b1a2d5edb1243aa562c22d7a765c0116c010e6124ea803eeaed78e4",
+    "source": "/reading/data/nineband6/assets/t6p3.mp3",
+    "access": "classroom"
+  },
+  "listening/nineband6/t6p4.mp3": {
+    "bytes": 11004548,
+    "mime": "audio/mpeg",
+    "sha256": "38c60d700c010a29c3d7601244beaac171f433bc40edfd1c0992bbef98a233f1",
+    "source": "/reading/data/nineband6/assets/t6p4.mp3",
+    "access": "classroom"
+  },
+  "wanglu/21728257818b101645602bae9756c6c0347534c0614f04acc525c214eff3cbf7.webp": {
+    "sha256": "21728257818b101645602bae9756c6c0347534c0614f04acc525c214eff3cbf7",
+    "bytes": 167008,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 45 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9d66f4f9a3b248c04424f0399eb1ea2c191e3928730f484ac52f6378d3915b91.webp": {
+    "sha256": "9d66f4f9a3b248c04424f0399eb1ea2c191e3928730f484ac52f6378d3915b91",
+    "bytes": 161056,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 46 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/1fd16335b4973273139b6b4eb62e8bfde3d16255840bd5a6425fa90c48233faf.webp": {
+    "sha256": "1fd16335b4973273139b6b4eb62e8bfde3d16255840bd5a6425fa90c48233faf",
+    "bytes": 154580,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 47 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/f7ed5c793e6d74454a4b9a56c172cf4fc2ff1943a61c109ea8b841f6e5e41dc7.webp": {
+    "sha256": "f7ed5c793e6d74454a4b9a56c172cf4fc2ff1943a61c109ea8b841f6e5e41dc7",
+    "bytes": 153698,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 48 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d131475a58bb2503bcaf43506726e34af12995020fc613510da7b034596674a3.webp": {
+    "sha256": "d131475a58bb2503bcaf43506726e34af12995020fc613510da7b034596674a3",
+    "bytes": 154634,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 49 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/77ee41351f78077b4f8ab14dc833d712160ea252a9dbf0032e942e4d88fa55a5.webp": {
+    "sha256": "77ee41351f78077b4f8ab14dc833d712160ea252a9dbf0032e942e4d88fa55a5",
+    "bytes": 189304,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 50 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9dd24e48fadd77d864e11bc7a22533d851f0dc7e31a49fad363703b0a2deffeb.webp": {
+    "sha256": "9dd24e48fadd77d864e11bc7a22533d851f0dc7e31a49fad363703b0a2deffeb",
+    "bytes": 118416,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 51 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/c03f09400d6690d0d249899ef695f9fcae23eaa9dac04eed1974db3138a83112.webp": {
+    "sha256": "c03f09400d6690d0d249899ef695f9fcae23eaa9dac04eed1974db3138a83112",
+    "bytes": 164976,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 52 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/383de300cc142f5b83b7acb222c4b541f88742e5d0e84df9c3e7d50133229b0d.webp": {
+    "sha256": "383de300cc142f5b83b7acb222c4b541f88742e5d0e84df9c3e7d50133229b0d",
+    "bytes": 158908,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 53 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/2713ebecbdef9cf037ef7d341e7d59bff85d7b3097b64896a9b71f5f700f29d5.webp": {
+    "sha256": "2713ebecbdef9cf037ef7d341e7d59bff85d7b3097b64896a9b71f5f700f29d5",
+    "bytes": 176184,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 54 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/35e7d6bc74d3d2c31e38fd6507a69a3f877981ffda11b69cfe68408b1b73a896.webp": {
+    "sha256": "35e7d6bc74d3d2c31e38fd6507a69a3f877981ffda11b69cfe68408b1b73a896",
+    "bytes": 146444,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 55 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/4e1ed4e25f90e255c8780f83d30954651eae447866ae48836343867a6c9d7e72.webp": {
+    "sha256": "4e1ed4e25f90e255c8780f83d30954651eae447866ae48836343867a6c9d7e72",
+    "bytes": 175062,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 56 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/b40e47d8f7514104ee2f5dbfa6ffeddb697fc52081907424eae6cddd65d13f01.webp": {
+    "sha256": "b40e47d8f7514104ee2f5dbfa6ffeddb697fc52081907424eae6cddd65d13f01",
+    "bytes": 138084,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 57 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/a10134c5960e1bd9c6381d4f67e9dea6a8fd42ec6fa038556448156acf564b35.webp": {
+    "sha256": "a10134c5960e1bd9c6381d4f67e9dea6a8fd42ec6fa038556448156acf564b35",
+    "bytes": 103532,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 58 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/e815e83311b09fa117a75dbe060f704bc337310240328c0687726fd7a50eb043.webp": {
+    "sha256": "e815e83311b09fa117a75dbe060f704bc337310240328c0687726fd7a50eb043",
+    "bytes": 158448,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 59 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/c8f3044449ea9a8ce396e85a5f11325b3b4b65e7cc51d857bdf6f21ba95e131a.webp": {
+    "sha256": "c8f3044449ea9a8ce396e85a5f11325b3b4b65e7cc51d857bdf6f21ba95e131a",
+    "bytes": 132518,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 60 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/fb7d54ccd6283037af1c87f2e79015ef74155e4bca91e53d15f7c124fc63b9fe.webp": {
+    "sha256": "fb7d54ccd6283037af1c87f2e79015ef74155e4bca91e53d15f7c124fc63b9fe",
+    "bytes": 146970,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 61 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/1d4021b4595d721353e51aa4a6e2be6c564106356f72c2d59b637adca9a8f9d8.webp": {
+    "sha256": "1d4021b4595d721353e51aa4a6e2be6c564106356f72c2d59b637adca9a8f9d8",
+    "bytes": 127264,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 62 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/93e98c1e7674109f72439b81fae82f0fa00bf025ff08f7f6c10705b009778bd9.webp": {
+    "sha256": "93e98c1e7674109f72439b81fae82f0fa00bf025ff08f7f6c10705b009778bd9",
+    "bytes": 138490,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 63 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/1fbbbd54da7b781f61efffd10d25055bdc049dc457cc204e94ddd196f15f252d.webp": {
+    "sha256": "1fbbbd54da7b781f61efffd10d25055bdc049dc457cc204e94ddd196f15f252d",
+    "bytes": 172646,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 64 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/aafa1050444db1ea423882381d75c339d773f01e6b78b8ff6d1cf14acfecdb50.webp": {
+    "sha256": "aafa1050444db1ea423882381d75c339d773f01e6b78b8ff6d1cf14acfecdb50",
+    "bytes": 143100,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 65 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/abdc225638c76d1a5a78f91d4752172c45ebe2ea60fb0ccdcf030ef0092f0c65.webp": {
+    "sha256": "abdc225638c76d1a5a78f91d4752172c45ebe2ea60fb0ccdcf030ef0092f0c65",
+    "bytes": 173900,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 66 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/b6639e2447a6751b5e07b8b3c4b0efb7f9be7d361d25fd6965b313d483294146.webp": {
+    "sha256": "b6639e2447a6751b5e07b8b3c4b0efb7f9be7d361d25fd6965b313d483294146",
+    "bytes": 167432,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 67 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/a1d05597a446472dc935bed468c74f4b3ca99fd2033c83103f8747e0093bbca8.webp": {
+    "sha256": "a1d05597a446472dc935bed468c74f4b3ca99fd2033c83103f8747e0093bbca8",
+    "bytes": 132884,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 68 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/4fd13aeadf10fc0adb7b69c5a1e57b9cc4b1bda672e0dd48489b6ddcd1d13b97.webp": {
+    "sha256": "4fd13aeadf10fc0adb7b69c5a1e57b9cc4b1bda672e0dd48489b6ddcd1d13b97",
+    "bytes": 155184,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 69 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/7d11355c73ceb84a516da8a234fa51a2a287697e6cec50dedbe96dbebbe02048.webp": {
+    "sha256": "7d11355c73ceb84a516da8a234fa51a2a287697e6cec50dedbe96dbebbe02048",
+    "bytes": 151084,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 70 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/32505b8b9ea0c1d6e4bbcce0818163e8ffd7ee29fabc8d104d17f2f17595e6d7.webp": {
+    "sha256": "32505b8b9ea0c1d6e4bbcce0818163e8ffd7ee29fabc8d104d17f2f17595e6d7",
+    "bytes": 147434,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 71 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/43a8fff523b89d85a0cf4fd125b3abd6af2e76da85af003a753448049b6a5f77.webp": {
+    "sha256": "43a8fff523b89d85a0cf4fd125b3abd6af2e76da85af003a753448049b6a5f77",
+    "bytes": 146274,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 72 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/b64046e6a1c8e73b8f310fe9e25c15e0897ebfaa415d7f42b411877f8b9eb06a.webp": {
+    "sha256": "b64046e6a1c8e73b8f310fe9e25c15e0897ebfaa415d7f42b411877f8b9eb06a",
+    "bytes": 137288,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 73 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/70916ee38abf196e5999c05f4a169f0c234faf0fa5de6677b8401a986ce4a7f7.webp": {
+    "sha256": "70916ee38abf196e5999c05f4a169f0c234faf0fa5de6677b8401a986ce4a7f7",
+    "bytes": 147700,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 74 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/984b90c62296b143ff92cd8baf7c63f20c8663ca47d3564a5a2843f158203468.webp": {
+    "sha256": "984b90c62296b143ff92cd8baf7c63f20c8663ca47d3564a5a2843f158203468",
+    "bytes": 161534,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 75 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/95fdbf7b965408720f4a0603cd5697cd10ad26f76b56c5a5fff694f9c3dbb98c.webp": {
+    "sha256": "95fdbf7b965408720f4a0603cd5697cd10ad26f76b56c5a5fff694f9c3dbb98c",
+    "bytes": 110462,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 76 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/8dc4a72af1178c248edf4016841dd04fc6b9aa070d889859464a3e431b6ff954.webp": {
+    "sha256": "8dc4a72af1178c248edf4016841dd04fc6b9aa070d889859464a3e431b6ff954",
+    "bytes": 179628,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 79 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/588fe3b7ab6af69018464c9f08e698a22549c8130d0517e1de49078571896669.webp": {
+    "sha256": "588fe3b7ab6af69018464c9f08e698a22549c8130d0517e1de49078571896669",
+    "bytes": 156982,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 80 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/8d55fc602c0363fe1c0bd492fb04d59c79b978e1c2f6c1eb00a2cdbf3f302036.webp": {
+    "sha256": "8d55fc602c0363fe1c0bd492fb04d59c79b978e1c2f6c1eb00a2cdbf3f302036",
+    "bytes": 180916,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 81 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d8ac6ac8caf152bff5aa72a1c284eab54ee1b561d3058cd9d824e6cf8c89dbe6.webp": {
+    "sha256": "d8ac6ac8caf152bff5aa72a1c284eab54ee1b561d3058cd9d824e6cf8c89dbe6",
+    "bytes": 183312,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 82 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/cf6d1ead38d6823679f8a53c1d48f8f311c57ccadcc8fed283ab7f7d451170ec.webp": {
+    "sha256": "cf6d1ead38d6823679f8a53c1d48f8f311c57ccadcc8fed283ab7f7d451170ec",
+    "bytes": 183094,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 83 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/00194721cf2d0aac491b0ae2699a5ad6b4d1235a2b45689459a6251b362967b4.webp": {
+    "sha256": "00194721cf2d0aac491b0ae2699a5ad6b4d1235a2b45689459a6251b362967b4",
+    "bytes": 175566,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 84 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/cd43c21f1378d3ea481a2097c0aaa0bbefa19e1995008a9b2d60266403099947.webp": {
+    "sha256": "cd43c21f1378d3ea481a2097c0aaa0bbefa19e1995008a9b2d60266403099947",
+    "bytes": 174792,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 85 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9948f1fd1c770bdf34be42e3e237fd8ac09212416e58c9c33749e4ae954957a2.webp": {
+    "sha256": "9948f1fd1c770bdf34be42e3e237fd8ac09212416e58c9c33749e4ae954957a2",
+    "bytes": 168440,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 86 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/615d87b255fac840b7a37a2cb1b0dea12099a9f0817478811c529c32b20d0e3d.webp": {
+    "sha256": "615d87b255fac840b7a37a2cb1b0dea12099a9f0817478811c529c32b20d0e3d",
+    "bytes": 180684,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 87 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/572e8d4098291e84769e96f218fb6ce9e1cbcd3a8f571979639a64a169f006bc.webp": {
+    "sha256": "572e8d4098291e84769e96f218fb6ce9e1cbcd3a8f571979639a64a169f006bc",
+    "bytes": 206812,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 88 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/2b432db06ea897e2d9567880a841af8e53e52a7d668c2cc22aa12d122f41d2a9.webp": {
+    "sha256": "2b432db06ea897e2d9567880a841af8e53e52a7d668c2cc22aa12d122f41d2a9",
+    "bytes": 87682,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 89 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/3898384ebefceaaf72c9b2a5d4c36c8655a0902d0b0f8783b55dc6edab470d8d.webp": {
+    "sha256": "3898384ebefceaaf72c9b2a5d4c36c8655a0902d0b0f8783b55dc6edab470d8d",
+    "bytes": 93860,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 90 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/5b8bfdd09602700a7153ec6c2d2c5709891f6be9face1f300aad92cc42847fde.webp": {
+    "sha256": "5b8bfdd09602700a7153ec6c2d2c5709891f6be9face1f300aad92cc42847fde",
+    "bytes": 155864,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 94 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9c5186a433cc0d8b0df9bf8a32c7639a26502cecb6168a18be10d0ac66a89493.webp": {
+    "sha256": "9c5186a433cc0d8b0df9bf8a32c7639a26502cecb6168a18be10d0ac66a89493",
+    "bytes": 184246,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 95 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/2ce2967258c23b18d8beb406e0b239ed54749f89bb1fec0257bd9933640a84da.webp": {
+    "sha256": "2ce2967258c23b18d8beb406e0b239ed54749f89bb1fec0257bd9933640a84da",
+    "bytes": 183368,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 96 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/0d94078eed246dac4d283fa55da02282b3d0f1828ce0764130f97669e1bba642.webp": {
+    "sha256": "0d94078eed246dac4d283fa55da02282b3d0f1828ce0764130f97669e1bba642",
+    "bytes": 189484,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 97 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/ab60f202a649e20ae658adfab4a9b007f99e74d22688ef5da92d26e9f243ae50.webp": {
+    "sha256": "ab60f202a649e20ae658adfab4a9b007f99e74d22688ef5da92d26e9f243ae50",
+    "bytes": 152390,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 98 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/ebc90e67c7c4b08cdf8936661a4a29c44fdaba91de04f4d2989276eeded5094e.webp": {
+    "sha256": "ebc90e67c7c4b08cdf8936661a4a29c44fdaba91de04f4d2989276eeded5094e",
+    "bytes": 169174,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 99 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/036178f84b310a28dac713922b0c31b642d8d57aed7f38e4207a6656f77006f0.webp": {
+    "sha256": "036178f84b310a28dac713922b0c31b642d8d57aed7f38e4207a6656f77006f0",
+    "bytes": 164048,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 100 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/84591bf517ee43e62178b2e3679f40f3dd5047a306396cb2d85c3345ac0ea1e2.webp": {
+    "sha256": "84591bf517ee43e62178b2e3679f40f3dd5047a306396cb2d85c3345ac0ea1e2",
+    "bytes": 182350,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 101 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/8e6c9d58f2bce31128ab7ea4f83007b185648c24a411c05a84dcbb65674b1f0b.webp": {
+    "sha256": "8e6c9d58f2bce31128ab7ea4f83007b185648c24a411c05a84dcbb65674b1f0b",
+    "bytes": 197786,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 102 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/fffe9239c06be0c49ade7906e6058eb776fdf7289a6f86636b6d5930410f156c.webp": {
+    "sha256": "fffe9239c06be0c49ade7906e6058eb776fdf7289a6f86636b6d5930410f156c",
+    "bytes": 172688,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 103 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/344e777434216bfe61534e06a0cd1b3dac95c568dd0766e24d7eab7f8c4b486d.webp": {
+    "sha256": "344e777434216bfe61534e06a0cd1b3dac95c568dd0766e24d7eab7f8c4b486d",
+    "bytes": 186538,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 104 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/701fdd55aaec545111274b67a8e79ba9d656d470d5f241ae4240761a8a6ffa6d.webp": {
+    "sha256": "701fdd55aaec545111274b67a8e79ba9d656d470d5f241ae4240761a8a6ffa6d",
+    "bytes": 203046,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 105 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/e3843ed75d2fe7939d85f40ca002eb1dd9e5e1df9604b29269183d0db126cb86.webp": {
+    "sha256": "e3843ed75d2fe7939d85f40ca002eb1dd9e5e1df9604b29269183d0db126cb86",
+    "bytes": 192100,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 106 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/6cce6cdc476135c2d9b3daa2a043941a9093b987573266c869dda211b38217a4.webp": {
+    "sha256": "6cce6cdc476135c2d9b3daa2a043941a9093b987573266c869dda211b38217a4",
+    "bytes": 183608,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 107 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/5df31f6f8dde428b3d7b97ac87a4301caf7d88892cd667d619d1dc270a393c01.webp": {
+    "sha256": "5df31f6f8dde428b3d7b97ac87a4301caf7d88892cd667d619d1dc270a393c01",
+    "bytes": 139452,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 108 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/c1a1a2a04f82a9b1fb9f3921848a46d55335938cdf4d9629bb9abf08801dff8d.webp": {
+    "sha256": "c1a1a2a04f82a9b1fb9f3921848a46d55335938cdf4d9629bb9abf08801dff8d",
+    "bytes": 172340,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 109 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/3cbb95b6d42a765967d78b565f169d728c6e120e96f0765ac39442daa8723d91.webp": {
+    "sha256": "3cbb95b6d42a765967d78b565f169d728c6e120e96f0765ac39442daa8723d91",
+    "bytes": 173644,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 110 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/caa458cd9baa6762947f2e557d0cd55f212480351b7cb945d217d70c1695f748.webp": {
+    "sha256": "caa458cd9baa6762947f2e557d0cd55f212480351b7cb945d217d70c1695f748",
+    "bytes": 139678,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 111 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/98061c35806517c32ef718470723f41f05fd74b515e89fe407c36bf7fb660242.webp": {
+    "sha256": "98061c35806517c32ef718470723f41f05fd74b515e89fe407c36bf7fb660242",
+    "bytes": 199636,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 112 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/a980d9c3a418cd9d68ff696c46327f60ae9d213c2a44ce076957a56ddc418725.webp": {
+    "sha256": "a980d9c3a418cd9d68ff696c46327f60ae9d213c2a44ce076957a56ddc418725",
+    "bytes": 166112,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 113 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9234cbad8845443073291d1633784dee776c3594c7da384e050b9d4504bc892a.webp": {
+    "sha256": "9234cbad8845443073291d1633784dee776c3594c7da384e050b9d4504bc892a",
+    "bytes": 133780,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 114 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d4a6733d6682ad09379b7d53bfce12ca3abf1f48efcde547c6b56119dcb9c580.webp": {
+    "sha256": "d4a6733d6682ad09379b7d53bfce12ca3abf1f48efcde547c6b56119dcb9c580",
+    "bytes": 139310,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 115 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/1d8c4603fffd2908854446216aa18f01dbbcf3819fd0f59ad8537654cdcb916f.webp": {
+    "sha256": "1d8c4603fffd2908854446216aa18f01dbbcf3819fd0f59ad8537654cdcb916f",
+    "bytes": 177254,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 116 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/45333c0c52b0f3b1c29bcafeac58369820ca536cc231efbeb123f9f150c2cf6e.webp": {
+    "sha256": "45333c0c52b0f3b1c29bcafeac58369820ca536cc231efbeb123f9f150c2cf6e",
+    "bytes": 178680,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 117 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/2c97c4126431346aaad60a85dd8eb972ef41c194762bfdb6edf0e495c45d9cf1.webp": {
+    "sha256": "2c97c4126431346aaad60a85dd8eb972ef41c194762bfdb6edf0e495c45d9cf1",
+    "bytes": 109904,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 118 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/3f8dbf860fb4878d9420ae857e511de4d917cf97488077458cde09c3258c6a56.webp": {
+    "sha256": "3f8dbf860fb4878d9420ae857e511de4d917cf97488077458cde09c3258c6a56",
+    "bytes": 162982,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 119 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/578c87baccbeb526d2728635988585e9a42fdd6134a2752de6f65064699ec599.webp": {
+    "sha256": "578c87baccbeb526d2728635988585e9a42fdd6134a2752de6f65064699ec599",
+    "bytes": 160798,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 120 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d0d8462e75272240adaadb468dd1beb1fc7e886d3021469283ad4ae8201d7379.webp": {
+    "sha256": "d0d8462e75272240adaadb468dd1beb1fc7e886d3021469283ad4ae8201d7379",
+    "bytes": 159374,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 121 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/aa750275b8a7b1714f4af1fce85f6bb54a270399de032cde2a860f143f1d8a97.webp": {
+    "sha256": "aa750275b8a7b1714f4af1fce85f6bb54a270399de032cde2a860f143f1d8a97",
+    "bytes": 176198,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 122 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/b049ec634a4496cf114d818623dc436c3cb9bfab02dc91563df48a72f707a6c8.webp": {
+    "sha256": "b049ec634a4496cf114d818623dc436c3cb9bfab02dc91563df48a72f707a6c8",
+    "bytes": 175954,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 123 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d56a9aa22db1f7074c5e6d8331b2268426dab8a40aad4c34cb78290f1645deb1.webp": {
+    "sha256": "d56a9aa22db1f7074c5e6d8331b2268426dab8a40aad4c34cb78290f1645deb1",
+    "bytes": 166624,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 124 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/89c58f1c034db4a8ecda911fa0d2d641d6ccddb40c0b970b16fb5eb02e559255.webp": {
+    "sha256": "89c58f1c034db4a8ecda911fa0d2d641d6ccddb40c0b970b16fb5eb02e559255",
+    "bytes": 183710,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 125 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/2ef29e37635c047a898cc0406006801b8774dafce454611f35ca4e18f6232821.webp": {
+    "sha256": "2ef29e37635c047a898cc0406006801b8774dafce454611f35ca4e18f6232821",
+    "bytes": 182118,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 126 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/c89863009742e0e4d97241c0f968284b3ca46e336b295f17bce21d592ba79266.webp": {
+    "sha256": "c89863009742e0e4d97241c0f968284b3ca46e336b295f17bce21d592ba79266",
+    "bytes": 164002,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 127 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/2d5441d2688e90c0724b891afdacdaf8c4750ec2c23689c962ff60d55231a7bb.webp": {
+    "sha256": "2d5441d2688e90c0724b891afdacdaf8c4750ec2c23689c962ff60d55231a7bb",
+    "bytes": 183608,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 128 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/bb9c182328f901fd8844d41de80d7272eabf9e5efcab582b2bf6904b214ffcc7.webp": {
+    "sha256": "bb9c182328f901fd8844d41de80d7272eabf9e5efcab582b2bf6904b214ffcc7",
+    "bytes": 202324,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 129 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/b6166eecb9d2fff658df583e8f564a26f60477d92087847595fbf9f413900e34.webp": {
+    "sha256": "b6166eecb9d2fff658df583e8f564a26f60477d92087847595fbf9f413900e34",
+    "bytes": 152036,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 130 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/ca3da7c486debb938edc802251185094fa293dd94ef78bd18fb7c0e3c2338993.webp": {
+    "sha256": "ca3da7c486debb938edc802251185094fa293dd94ef78bd18fb7c0e3c2338993",
+    "bytes": 182776,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 131 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/8bfa55fb456bd0ef206acaf7376747f0e089dd9fc53f95b2ad4acbf27729bbf7.webp": {
+    "sha256": "8bfa55fb456bd0ef206acaf7376747f0e089dd9fc53f95b2ad4acbf27729bbf7",
+    "bytes": 190830,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 132 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/5968cc1d99382274767256ab2125f96a24ce4eadaf2f296fb117056575e1d67a.webp": {
+    "sha256": "5968cc1d99382274767256ab2125f96a24ce4eadaf2f296fb117056575e1d67a",
+    "bytes": 170984,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 133 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/dbb990b0fbc9bc2730c5ecfa785e34267b2451faccf0d333c51b9f4985a4fb50.webp": {
+    "sha256": "dbb990b0fbc9bc2730c5ecfa785e34267b2451faccf0d333c51b9f4985a4fb50",
+    "bytes": 105140,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 134 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/56ed9f2afa9b71edd57d66335425fccad56317b956b95f528e11a6db48ae55af.webp": {
+    "sha256": "56ed9f2afa9b71edd57d66335425fccad56317b956b95f528e11a6db48ae55af",
+    "bytes": 155794,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 135 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/0ef4179cdc46502fed5e8c0febc6d1377e65eba6bb816ac242f000cf410f2078.webp": {
+    "sha256": "0ef4179cdc46502fed5e8c0febc6d1377e65eba6bb816ac242f000cf410f2078",
+    "bytes": 164128,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 136 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/a95f10ab8d33311832ffac1156b8c06369919d07771d6c2dec0052206dbe2e25.webp": {
+    "sha256": "a95f10ab8d33311832ffac1156b8c06369919d07771d6c2dec0052206dbe2e25",
+    "bytes": 177994,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 137 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/3b564c28593dc8c706cc16cc9436e4d34d78b41a9fedc6762941d3946465f79c.webp": {
+    "sha256": "3b564c28593dc8c706cc16cc9436e4d34d78b41a9fedc6762941d3946465f79c",
+    "bytes": 159868,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 138 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/b87121b11e7df615aa193cbcbc9397e60de6c975e18a18388e4ef1a5457ece1d.webp": {
+    "sha256": "b87121b11e7df615aa193cbcbc9397e60de6c975e18a18388e4ef1a5457ece1d",
+    "bytes": 118584,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 139 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/8f30b895792396f2ce41889330803e359b38c65a78d99ea593bd5bea56305707.webp": {
+    "sha256": "8f30b895792396f2ce41889330803e359b38c65a78d99ea593bd5bea56305707",
+    "bytes": 176956,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 143 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/79e61ef0f5b8620a4481592d6a591b4df6d54f597d36f4709653e6a708fe908c.webp": {
+    "sha256": "79e61ef0f5b8620a4481592d6a591b4df6d54f597d36f4709653e6a708fe908c",
+    "bytes": 178614,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 144 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/c3190fc8ae5ec1c5f04722d693f6f5231da56834e7e41d5a39bcfa10435564cf.webp": {
+    "sha256": "c3190fc8ae5ec1c5f04722d693f6f5231da56834e7e41d5a39bcfa10435564cf",
+    "bytes": 165964,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 145 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/62150a2f8ac4588d0d1cab3dd0afbe3b094978422c296721e1b15ec457d29d45.webp": {
+    "sha256": "62150a2f8ac4588d0d1cab3dd0afbe3b094978422c296721e1b15ec457d29d45",
+    "bytes": 177022,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 146 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/2704899eb264a00b6bd9f16da0cd05a39e4cc42a3bbe28a978a7b042b5b68529.webp": {
+    "sha256": "2704899eb264a00b6bd9f16da0cd05a39e4cc42a3bbe28a978a7b042b5b68529",
+    "bytes": 68206,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 147 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/8bfb07802bc1ae0a052ecfc281e88695f4f14d631652901ed62c4104fc2557d4.webp": {
+    "sha256": "8bfb07802bc1ae0a052ecfc281e88695f4f14d631652901ed62c4104fc2557d4",
+    "bytes": 190872,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 148 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/be9085c427895780973b35f9e21c2069d3eabd0a4ec56e95e997dde3f4a360b2.webp": {
+    "sha256": "be9085c427895780973b35f9e21c2069d3eabd0a4ec56e95e997dde3f4a360b2",
+    "bytes": 170740,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 149 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/779b09d1070db4149323c7f5723c32e2dedd46054810cb5a88f53966365bb1be.webp": {
+    "sha256": "779b09d1070db4149323c7f5723c32e2dedd46054810cb5a88f53966365bb1be",
+    "bytes": 197348,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 150 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/8d873a1aea6802381f0a087c08f0310a13bf4948de3f65dbe5c8c3c0daf9a1a1.webp": {
+    "sha256": "8d873a1aea6802381f0a087c08f0310a13bf4948de3f65dbe5c8c3c0daf9a1a1",
+    "bytes": 158220,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 151 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/f17b09368fea8291e1f0a941f02ac21adbb30092aa429359227792ce364009a1.webp": {
+    "sha256": "f17b09368fea8291e1f0a941f02ac21adbb30092aa429359227792ce364009a1",
+    "bytes": 192678,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 152 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/256b2904bdb09406724b8cf0b244baa2b916a0237b9abf773d8d7f2911422e5b.webp": {
+    "sha256": "256b2904bdb09406724b8cf0b244baa2b916a0237b9abf773d8d7f2911422e5b",
+    "bytes": 176572,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 153 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/dcbb23049440ace44a613ef1e6a0e7a128fd8c24ce6eae7909874ac69c8eb5c6.webp": {
+    "sha256": "dcbb23049440ace44a613ef1e6a0e7a128fd8c24ce6eae7909874ac69c8eb5c6",
+    "bytes": 104482,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 154 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/558a7170c1fd15fa4f7209c9e0d9075aea0f6fe63359c714d872c3ad9e144bc5.webp": {
+    "sha256": "558a7170c1fd15fa4f7209c9e0d9075aea0f6fe63359c714d872c3ad9e144bc5",
+    "bytes": 175986,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 155 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/e09715da71adc2b41a19b8b2becbcac4b86cdcdc109203b5d316d7b1de4e94fd.webp": {
+    "sha256": "e09715da71adc2b41a19b8b2becbcac4b86cdcdc109203b5d316d7b1de4e94fd",
+    "bytes": 145642,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 156 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/00443d933f5d92f17845e40db16c5e3888582c38f4e3ab5215b282c66b1fd1cb.webp": {
+    "sha256": "00443d933f5d92f17845e40db16c5e3888582c38f4e3ab5215b282c66b1fd1cb",
+    "bytes": 184058,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 157 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/0c6fe3ff256654a8de4c785f4c441661350a842ba9f0b6d2588d73e2e61d0382.webp": {
+    "sha256": "0c6fe3ff256654a8de4c785f4c441661350a842ba9f0b6d2588d73e2e61d0382",
+    "bytes": 75944,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 158 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/beadf63294e389936e9e5990a00504f336e5a06eb5a328b8ebd715e234b938a7.webp": {
+    "sha256": "beadf63294e389936e9e5990a00504f336e5a06eb5a328b8ebd715e234b938a7",
+    "bytes": 198960,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 159 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/16b859124d61029d192522fa33a9ba141cc732267a4f3e2cab59fcdf41dd1915.webp": {
+    "sha256": "16b859124d61029d192522fa33a9ba141cc732267a4f3e2cab59fcdf41dd1915",
+    "bytes": 185920,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 160 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/0e78caafb886162e50b766dbe5b335751d6650d02576e90e3b27acee23732b80.webp": {
+    "sha256": "0e78caafb886162e50b766dbe5b335751d6650d02576e90e3b27acee23732b80",
+    "bytes": 176968,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 161 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/0d067ddbc28dc35e7bf8233ed75967076b5ebce5da9875865dbca2dd64b5ca25.webp": {
+    "sha256": "0d067ddbc28dc35e7bf8233ed75967076b5ebce5da9875865dbca2dd64b5ca25",
+    "bytes": 67038,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 162 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/93d5f208a142a62d6657e80f2cca1dc0e8d04ba51dfcb2096ba4b8e773eed23f.webp": {
+    "sha256": "93d5f208a142a62d6657e80f2cca1dc0e8d04ba51dfcb2096ba4b8e773eed23f",
+    "bytes": 161540,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 163 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/5befed73c56097fe0bd63a89a93875b2728b0169e659def3c241945149d79d0a.webp": {
+    "sha256": "5befed73c56097fe0bd63a89a93875b2728b0169e659def3c241945149d79d0a",
+    "bytes": 191750,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 164 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9e9ccd624ba784828d60cbfdfa9d69c4f0faecd740c975f31025783ec93fb90e.webp": {
+    "sha256": "9e9ccd624ba784828d60cbfdfa9d69c4f0faecd740c975f31025783ec93fb90e",
+    "bytes": 155674,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 165 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/779c7c1b550c17e1babf7c897de80338cf6685e331fe71362472c264e905b976.webp": {
+    "sha256": "779c7c1b550c17e1babf7c897de80338cf6685e331fe71362472c264e905b976",
+    "bytes": 212080,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 166 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/b0479a67410fdeb1ec527562142b48ffa7c6a9e06c05575104dd4a6a217b5cad.webp": {
+    "sha256": "b0479a67410fdeb1ec527562142b48ffa7c6a9e06c05575104dd4a6a217b5cad",
+    "bytes": 175702,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 167 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d83d06ebf3b7c072732135f81bd0e12a0af7ec513be4beebdf77dbc4c37a13c7.webp": {
+    "sha256": "d83d06ebf3b7c072732135f81bd0e12a0af7ec513be4beebdf77dbc4c37a13c7",
+    "bytes": 197050,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 168 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/8143152c83b4531340933b3acc592451bc9521432f8dabc739968ea3b46c1b99.webp": {
+    "sha256": "8143152c83b4531340933b3acc592451bc9521432f8dabc739968ea3b46c1b99",
+    "bytes": 148748,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 169 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/136202f7bc8fda7ad3ae45e48116f5d4ff56695ffed866458a94134e9db28b62.webp": {
+    "sha256": "136202f7bc8fda7ad3ae45e48116f5d4ff56695ffed866458a94134e9db28b62",
+    "bytes": 187960,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 170 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/f25f6a00594ede05014825ba3e5c40c4ed91edf948167e7c1bae48bf59da51c4.webp": {
+    "sha256": "f25f6a00594ede05014825ba3e5c40c4ed91edf948167e7c1bae48bf59da51c4",
+    "bytes": 187902,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 171 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9884816c78c27fe826efd3f50e0952aecded98c127ccecb8df84e8a1dc371742.webp": {
+    "sha256": "9884816c78c27fe826efd3f50e0952aecded98c127ccecb8df84e8a1dc371742",
+    "bytes": 71210,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 172 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/8e031cb8333b1f75055a8b0a731c21a3108bd08d2dec6823f02769e3a12a8851.webp": {
+    "sha256": "8e031cb8333b1f75055a8b0a731c21a3108bd08d2dec6823f02769e3a12a8851",
+    "bytes": 189202,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 173 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d0a036c4d7e4078fc7170bac9275bc8a5d415249a97f2ca9423efee7971e2917.webp": {
+    "sha256": "d0a036c4d7e4078fc7170bac9275bc8a5d415249a97f2ca9423efee7971e2917",
+    "bytes": 185160,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 174 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/65574918383080c3c782add0002e0a28ec21d192c093450a06ef37cd566663a6.webp": {
+    "sha256": "65574918383080c3c782add0002e0a28ec21d192c093450a06ef37cd566663a6",
+    "bytes": 156836,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 175 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d0a637162b653fc3ebc97f95b59555fc3ef9c8a27653539d3c32ffb089a50179.webp": {
+    "sha256": "d0a637162b653fc3ebc97f95b59555fc3ef9c8a27653539d3c32ffb089a50179",
+    "bytes": 69838,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 176 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/532a3f1dd8373935b976dab449be95e2fe2d111373d632a23e932c285a2904bd.webp": {
+    "sha256": "532a3f1dd8373935b976dab449be95e2fe2d111373d632a23e932c285a2904bd",
+    "bytes": 177400,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 177 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/3ee10cf9024537f16aeedf46bd8824add5c998d8cb7488e780c6a212644dafa3.webp": {
+    "sha256": "3ee10cf9024537f16aeedf46bd8824add5c998d8cb7488e780c6a212644dafa3",
+    "bytes": 193428,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 178 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/377f4df8c8c7c8cd8c3a4d2146ef45381ddfd03ee86f3e3ad6a35f8f52bdfd18.webp": {
+    "sha256": "377f4df8c8c7c8cd8c3a4d2146ef45381ddfd03ee86f3e3ad6a35f8f52bdfd18",
+    "bytes": 66170,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 179 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/046f650b7214ef092f18ca69dd40b35bade2c5977a34ca0ff95e037de2d89896.webp": {
+    "sha256": "046f650b7214ef092f18ca69dd40b35bade2c5977a34ca0ff95e037de2d89896",
+    "bytes": 191802,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 180 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/db4ed1a986c7373c41f953ff1356caed306a46b9ae0bed6ec1d8187081fdab23.webp": {
+    "sha256": "db4ed1a986c7373c41f953ff1356caed306a46b9ae0bed6ec1d8187081fdab23",
+    "bytes": 167942,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 181 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/ab3f2438ec383ea2dbc6769a86120537c312bf8cfb2fdea7bc4d5e2825a46469.webp": {
+    "sha256": "ab3f2438ec383ea2dbc6769a86120537c312bf8cfb2fdea7bc4d5e2825a46469",
+    "bytes": 203548,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 182 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d14643d54ed760bb06f7c03236c1aed373fd0a4dc92f82b1a5270bc54d7ece8c.webp": {
+    "sha256": "d14643d54ed760bb06f7c03236c1aed373fd0a4dc92f82b1a5270bc54d7ece8c",
+    "bytes": 169768,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 183 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/e27cf896304d4a35c82cde7913ed914bdf963ed744c2d9a11cb9d42277827485.webp": {
+    "sha256": "e27cf896304d4a35c82cde7913ed914bdf963ed744c2d9a11cb9d42277827485",
+    "bytes": 191966,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 184 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/4f3b5f8d216e5b1eb370d877a6a4b3e873eef11db2a14c6619b305fd64d0554c.webp": {
+    "sha256": "4f3b5f8d216e5b1eb370d877a6a4b3e873eef11db2a14c6619b305fd64d0554c",
+    "bytes": 101348,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 185 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/654f023661625a3d9c46bf06c7aa9c69b7f40701438c268aa831a34c70b30f68.webp": {
+    "sha256": "654f023661625a3d9c46bf06c7aa9c69b7f40701438c268aa831a34c70b30f68",
+    "bytes": 180516,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 186 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/a2f9ad8059003bfaf3f87e05429a07596c73ebddde8b2b6edf0996cad26e4719.webp": {
+    "sha256": "a2f9ad8059003bfaf3f87e05429a07596c73ebddde8b2b6edf0996cad26e4719",
+    "bytes": 54910,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 187 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9e3f54129df1253b64385a2245902ec0b982b546ea032b4c6c44d224b8d337d9.webp": {
+    "sha256": "9e3f54129df1253b64385a2245902ec0b982b546ea032b4c6c44d224b8d337d9",
+    "bytes": 179080,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 188 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/241b74802c59c1eecdc1b21a55ce89914efa72cc623fb4a5682c65b323ebe908.webp": {
+    "sha256": "241b74802c59c1eecdc1b21a55ce89914efa72cc623fb4a5682c65b323ebe908",
+    "bytes": 160630,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 189 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/ad33f65475449a66669356f8a01a4265d938917bda96278f71c1911636b15665.webp": {
+    "sha256": "ad33f65475449a66669356f8a01a4265d938917bda96278f71c1911636b15665",
+    "bytes": 94178,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 190 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/40ed7ffe0c1e57b8dbaea935c4532545f10a72ba75ec6300044a2b11b86660e4.webp": {
+    "sha256": "40ed7ffe0c1e57b8dbaea935c4532545f10a72ba75ec6300044a2b11b86660e4",
+    "bytes": 192632,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 191 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/46a10563d6e3f964781be30da752050138716c37ca6f6c074f8d92f275764d49.webp": {
+    "sha256": "46a10563d6e3f964781be30da752050138716c37ca6f6c074f8d92f275764d49",
+    "bytes": 209490,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 192 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/0b8aaf636238b790f40d9093a8f6092fcfaff647ca138678d6514581109126ef.webp": {
+    "sha256": "0b8aaf636238b790f40d9093a8f6092fcfaff647ca138678d6514581109126ef",
+    "bytes": 138170,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 195 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9202e7314c936e388cc01b474c73dc3c74ef57b6745d21faeb45c7c1271dad66.webp": {
+    "sha256": "9202e7314c936e388cc01b474c73dc3c74ef57b6745d21faeb45c7c1271dad66",
+    "bytes": 111796,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 196 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/19cf1e19595aa2029e66280f1de85085cd71afff2c6065c540a86680f76fb2fd.webp": {
+    "sha256": "19cf1e19595aa2029e66280f1de85085cd71afff2c6065c540a86680f76fb2fd",
+    "bytes": 114476,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 197 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/5057d06d8244262bcc6f7ea207c4df7b41f86e3b6a5eb009c2614c471e8d2582.webp": {
+    "sha256": "5057d06d8244262bcc6f7ea207c4df7b41f86e3b6a5eb009c2614c471e8d2582",
+    "bytes": 110574,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 198 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/f4669bf525b272c5ee68fbff797f0fa734d9e9bf0d7db560cf2aa39dc0bbed65.webp": {
+    "sha256": "f4669bf525b272c5ee68fbff797f0fa734d9e9bf0d7db560cf2aa39dc0bbed65",
+    "bytes": 130518,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 199 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/e0bcbf16ffdba87b570194647bd1ca0b079a76ab35519b231a46d366f9429e45.webp": {
+    "sha256": "e0bcbf16ffdba87b570194647bd1ca0b079a76ab35519b231a46d366f9429e45",
+    "bytes": 110534,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 200 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d69ab511d3744a691c5c494dd2dc3a80a9c0bfc8f4f22d08c05e9976f08b0c91.webp": {
+    "sha256": "d69ab511d3744a691c5c494dd2dc3a80a9c0bfc8f4f22d08c05e9976f08b0c91",
+    "bytes": 114312,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 201 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/a912b334e91438e4d761c730e71d78a749b0e61d2fd56c0505bf457d95ca85ec.webp": {
+    "sha256": "a912b334e91438e4d761c730e71d78a749b0e61d2fd56c0505bf457d95ca85ec",
+    "bytes": 102040,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 202 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/4f9de3876fe45ee0b33cb68b0c878b3031f25b07424c64b66a51a86811bb9b3e.webp": {
+    "sha256": "4f9de3876fe45ee0b33cb68b0c878b3031f25b07424c64b66a51a86811bb9b3e",
+    "bytes": 111626,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 203 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/ffefab632670bc11e54ef57aad591c894ac4584d5680f1ea32cadd6742406297.webp": {
+    "sha256": "ffefab632670bc11e54ef57aad591c894ac4584d5680f1ea32cadd6742406297",
+    "bytes": 120028,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 207 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/643fd59b0b86c8625a3ea8c4afd53471314a3c0f286b2f050a82f3a7aba57e7f.webp": {
+    "sha256": "643fd59b0b86c8625a3ea8c4afd53471314a3c0f286b2f050a82f3a7aba57e7f",
+    "bytes": 191458,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 208 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/27d0165c71be3b3898edd020e81493cea8c11528974abd653941e9197f57bd6e.webp": {
+    "sha256": "27d0165c71be3b3898edd020e81493cea8c11528974abd653941e9197f57bd6e",
+    "bytes": 122958,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 209 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d4ab183826772692e17cba9cfcc4e5ee2b1640c6880943f5eacbf43e1fcab115.webp": {
+    "sha256": "d4ab183826772692e17cba9cfcc4e5ee2b1640c6880943f5eacbf43e1fcab115",
+    "bytes": 166582,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 210 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/24c2bd259f101df6777b3262484f7c178144bb8be0ceb1eae066ddc340782657.webp": {
+    "sha256": "24c2bd259f101df6777b3262484f7c178144bb8be0ceb1eae066ddc340782657",
+    "bytes": 78588,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 211 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/6eb54613c2f44af22c8cc4dac7cd627ccde0ce746a5a476e9d899feba212ccd7.webp": {
+    "sha256": "6eb54613c2f44af22c8cc4dac7cd627ccde0ce746a5a476e9d899feba212ccd7",
+    "bytes": 112202,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 212 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/80462bcc47c72b567fef89c021f0286fa0a3e91f1597ebd8cb042db40fe2ea43.webp": {
+    "sha256": "80462bcc47c72b567fef89c021f0286fa0a3e91f1597ebd8cb042db40fe2ea43",
+    "bytes": 186692,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 213 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/6a0c21dc44cef52942964e893bde34928db546f46d0225169bb1982750992528.webp": {
+    "sha256": "6a0c21dc44cef52942964e893bde34928db546f46d0225169bb1982750992528",
+    "bytes": 145188,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 214 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/bb788259830080c0182413c77d63196fbc491b8d66217b6cdbab52e4f71024ee.webp": {
+    "sha256": "bb788259830080c0182413c77d63196fbc491b8d66217b6cdbab52e4f71024ee",
+    "bytes": 220648,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 215 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/e5634eb1ed28a1b16e2c95c65c3377cd49bd985af262ab548223b7a39ddfa6cc.webp": {
+    "sha256": "e5634eb1ed28a1b16e2c95c65c3377cd49bd985af262ab548223b7a39ddfa6cc",
+    "bytes": 168814,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 216 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/48b8b72eb7250cc2750ca5b9b8a0aa7260a011d43943bce8246453e8db4d2681.webp": {
+    "sha256": "48b8b72eb7250cc2750ca5b9b8a0aa7260a011d43943bce8246453e8db4d2681",
+    "bytes": 92470,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 217 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/a353482a8e1b03625946dbed7b79a5d073896e888e6305d28a107c8a698dadbb.webp": {
+    "sha256": "a353482a8e1b03625946dbed7b79a5d073896e888e6305d28a107c8a698dadbb",
+    "bytes": 95110,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 218 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9992ba478132887fc76cd0b359250c80a848b8533f883ab95ff7ecf4b9bf42a1.webp": {
+    "sha256": "9992ba478132887fc76cd0b359250c80a848b8533f883ab95ff7ecf4b9bf42a1",
+    "bytes": 115390,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 219 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d8be3c77e12d911ce893657327d6dd899de9f82d751a06e9d43db78e1eabdfb3.webp": {
+    "sha256": "d8be3c77e12d911ce893657327d6dd899de9f82d751a06e9d43db78e1eabdfb3",
+    "bytes": 138816,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 220 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/aa2ac498ae50adcebd53b43538aae3368f653f555828ab32aedff04c25000ea1.webp": {
+    "sha256": "aa2ac498ae50adcebd53b43538aae3368f653f555828ab32aedff04c25000ea1",
+    "bytes": 126856,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 221 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/c4cc03e71a27ab4715b61de536d4b83650edb40db0e9459b563cf766a39de174.webp": {
+    "sha256": "c4cc03e71a27ab4715b61de536d4b83650edb40db0e9459b563cf766a39de174",
+    "bytes": 96018,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 222 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/936db509c604a584bdc7de692c744ec07dcaf82e855211e22720d944020c917c.webp": {
+    "sha256": "936db509c604a584bdc7de692c744ec07dcaf82e855211e22720d944020c917c",
+    "bytes": 194760,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 223 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/ca914cdb35d265855de61bc63666be1c9ed980eb83e1c04a1be1b565b7b62bac.webp": {
+    "sha256": "ca914cdb35d265855de61bc63666be1c9ed980eb83e1c04a1be1b565b7b62bac",
+    "bytes": 173888,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 224 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/3e79fc72fadf017e0d6b96d88c38dbee6a64aff641225eb680e03e8d7677f352.webp": {
+    "sha256": "3e79fc72fadf017e0d6b96d88c38dbee6a64aff641225eb680e03e8d7677f352",
+    "bytes": 53022,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 225 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/2821500cd02f52106f91aa0608f1bcf2068895522b6dbe57cd318af072b49aef.webp": {
+    "sha256": "2821500cd02f52106f91aa0608f1bcf2068895522b6dbe57cd318af072b49aef",
+    "bytes": 51530,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 226 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9d0765ced70e3748f548b842be3a6a66ffcde1ba465902c27459922b658deaa2.webp": {
+    "sha256": "9d0765ced70e3748f548b842be3a6a66ffcde1ba465902c27459922b658deaa2",
+    "bytes": 140162,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 227 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/e5bcf0eb3fbac8f6777b49a150f3add3aed8b6c93e77a869428d4cfcf30709ed.webp": {
+    "sha256": "e5bcf0eb3fbac8f6777b49a150f3add3aed8b6c93e77a869428d4cfcf30709ed",
+    "bytes": 44916,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 228 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/40779c499f13f762d48fcf2bc77ca0e79a67ddd7aff86392f385d0b202ce8f94.webp": {
+    "sha256": "40779c499f13f762d48fcf2bc77ca0e79a67ddd7aff86392f385d0b202ce8f94",
+    "bytes": 72316,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 229 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/2a439ba5170079167f930d6c4b348037a5ee499246c89d211ca5c3dbf05af3a6.webp": {
+    "sha256": "2a439ba5170079167f930d6c4b348037a5ee499246c89d211ca5c3dbf05af3a6",
+    "bytes": 105790,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 230 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9f0e8765fffecee47099959c0233df7406ddf963bc1ae2a247127dd7fa24353c.webp": {
+    "sha256": "9f0e8765fffecee47099959c0233df7406ddf963bc1ae2a247127dd7fa24353c",
+    "bytes": 122834,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 231 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/c232cc176cf574e698f651708adccefba07eef4dd0758f72a50ff3c3aa6e902d.webp": {
+    "sha256": "c232cc176cf574e698f651708adccefba07eef4dd0758f72a50ff3c3aa6e902d",
+    "bytes": 129596,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 232 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/89d5fbbe39e03ac51559f2a37e70ee3b1cda001fa3fbbc809ca442c3a1af2dae.webp": {
+    "sha256": "89d5fbbe39e03ac51559f2a37e70ee3b1cda001fa3fbbc809ca442c3a1af2dae",
+    "bytes": 144786,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 235 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/746b72a59defbd8e441a1ce8679f665b7d989a89781e848c68a8ca8897963b41.webp": {
+    "sha256": "746b72a59defbd8e441a1ce8679f665b7d989a89781e848c68a8ca8897963b41",
+    "bytes": 170350,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 236 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/5f94ca1268f9cf9bc207a901c2d62cf1a81452b9ef6c5cf93681a3e14a99dd75.webp": {
+    "sha256": "5f94ca1268f9cf9bc207a901c2d62cf1a81452b9ef6c5cf93681a3e14a99dd75",
+    "bytes": 131008,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 237 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d92a9b1317dad09792cba1c2d40072efb7441b533976c735b7858a7951dc4094.webp": {
+    "sha256": "d92a9b1317dad09792cba1c2d40072efb7441b533976c735b7858a7951dc4094",
+    "bytes": 142128,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 239 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/78bb16adde1dd8780b9e4456f4d06fca3aafad1b0ff37ba1ffab8170d6403893.webp": {
+    "sha256": "78bb16adde1dd8780b9e4456f4d06fca3aafad1b0ff37ba1ffab8170d6403893",
+    "bytes": 145742,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 242 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/1c05b052165675a9b3c9ed036dd44057949c65b0037d221e31537a5e8d8be608.webp": {
+    "sha256": "1c05b052165675a9b3c9ed036dd44057949c65b0037d221e31537a5e8d8be608",
+    "bytes": 124096,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 243 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/6266fa7bdf38bafa1f1b59b0e44089f99b4d106adf0a4398ea15e6c9c723a4ee.webp": {
+    "sha256": "6266fa7bdf38bafa1f1b59b0e44089f99b4d106adf0a4398ea15e6c9c723a4ee",
+    "bytes": 133998,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 244 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/8bed65d0e47dede412bbc4154ae89929c5faeb47314609a2363434fdc8f5bc4b.webp": {
+    "sha256": "8bed65d0e47dede412bbc4154ae89929c5faeb47314609a2363434fdc8f5bc4b",
+    "bytes": 124874,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 245 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/936e9b50295c20b09fbd691311a87fe934985a680b591da25d336ca758a9e0b0.webp": {
+    "sha256": "936e9b50295c20b09fbd691311a87fe934985a680b591da25d336ca758a9e0b0",
+    "bytes": 137668,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 246 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/f82d205953589fc349886c3f751f90c97a2cead0bff899b9449a4f384c40278d.webp": {
+    "sha256": "f82d205953589fc349886c3f751f90c97a2cead0bff899b9449a4f384c40278d",
+    "bytes": 221796,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 247 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/61c449cfa1c37d51df400faebe881544df5f3726fca733a6a1b6e8c81b405eb3.webp": {
+    "sha256": "61c449cfa1c37d51df400faebe881544df5f3726fca733a6a1b6e8c81b405eb3",
+    "bytes": 216300,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 248 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/6ece33ba71d431aa1e3bb2e0ebd85963ac6efc29657a61edbdf4a0eb65e5144e.webp": {
+    "sha256": "6ece33ba71d431aa1e3bb2e0ebd85963ac6efc29657a61edbdf4a0eb65e5144e",
+    "bytes": 212518,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 249 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/bb6bb7a59e345a811ee27f7d5463673f85032d1393741c6f8b5a6435252e5f06.webp": {
+    "sha256": "bb6bb7a59e345a811ee27f7d5463673f85032d1393741c6f8b5a6435252e5f06",
+    "bytes": 204286,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 250 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/ad04effa71162bcafd381658ce951fe0f74462b52a057ea37c78ae12f2b46fb3.webp": {
+    "sha256": "ad04effa71162bcafd381658ce951fe0f74462b52a057ea37c78ae12f2b46fb3",
+    "bytes": 221640,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 251 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/4c74d26cd265e97d87f3515464569191ed69534e461d60bfcd2440149be69669.webp": {
+    "sha256": "4c74d26cd265e97d87f3515464569191ed69534e461d60bfcd2440149be69669",
+    "bytes": 110328,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 252 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/b44f64a51d952c06fc9d594e1893274135631d5f379aec4031a5db08b9c00393.webp": {
+    "sha256": "b44f64a51d952c06fc9d594e1893274135631d5f379aec4031a5db08b9c00393",
+    "bytes": 137460,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 253 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/7129d35b9abfaf3afc9d45a22f1c405038a882f89b8424c77b56e80b3e01909e.webp": {
+    "sha256": "7129d35b9abfaf3afc9d45a22f1c405038a882f89b8424c77b56e80b3e01909e",
+    "bytes": 139506,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 254 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/e9d2e572157b52343eb15dcf8d632e36dfd88a22835f782f3d7361c2ce20a9b4.webp": {
+    "sha256": "e9d2e572157b52343eb15dcf8d632e36dfd88a22835f782f3d7361c2ce20a9b4",
+    "bytes": 141120,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 255 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9ca85d84c6fb6dad5ac39219020eda767e14556250ebf53a37f733d4d71ba229.webp": {
+    "sha256": "9ca85d84c6fb6dad5ac39219020eda767e14556250ebf53a37f733d4d71ba229",
+    "bytes": 143738,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 256 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/24acf05e61a54b817b125e6a12d77d78cc965bd6152af74073ff5144bd27d297.webp": {
+    "sha256": "24acf05e61a54b817b125e6a12d77d78cc965bd6152af74073ff5144bd27d297",
+    "bytes": 146792,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 257 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/2915e712fe0899a895aa34b7fc8cd5bf34ea2f600c2fcb5b482f3ddb2c0a0f23.webp": {
+    "sha256": "2915e712fe0899a895aa34b7fc8cd5bf34ea2f600c2fcb5b482f3ddb2c0a0f23",
+    "bytes": 166442,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 258 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/e5215db2aae266987a94aeed8948ed68878171ac619c2df0b0da4bbafbde0359.webp": {
+    "sha256": "e5215db2aae266987a94aeed8948ed68878171ac619c2df0b0da4bbafbde0359",
+    "bytes": 216620,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 259 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/4f4d2a6170824d08a1aac58386aeec7d0d50e46f2914d22011c3df1f0437df9a.webp": {
+    "sha256": "4f4d2a6170824d08a1aac58386aeec7d0d50e46f2914d22011c3df1f0437df9a",
+    "bytes": 244334,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 260 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/7b2152fa6766c587da7a8131950f0c92f789b6b1950b98a68d42d21284608b44.webp": {
+    "sha256": "7b2152fa6766c587da7a8131950f0c92f789b6b1950b98a68d42d21284608b44",
+    "bytes": 203674,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 261 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/b954388c926803deb1e32691b36bfca95aab541bb1e8bdb68bf8d7bca0983569.webp": {
+    "sha256": "b954388c926803deb1e32691b36bfca95aab541bb1e8bdb68bf8d7bca0983569",
+    "bytes": 233920,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 262 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/8ad80e82a9f960b76a610a72241850aa31e2681f0ed28d560c20630fc61b7160.webp": {
+    "sha256": "8ad80e82a9f960b76a610a72241850aa31e2681f0ed28d560c20630fc61b7160",
+    "bytes": 172848,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 263 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9160d392a06d43952de357533ca98fb7d0784782f7a639888fde4df7bdce3a23.webp": {
+    "sha256": "9160d392a06d43952de357533ca98fb7d0784782f7a639888fde4df7bdce3a23",
+    "bytes": 145242,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 264 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/b0a2c10adda413b98a3e2344e8c3679f382e8818d6fff0135aeaac91c7e41d47.webp": {
+    "sha256": "b0a2c10adda413b98a3e2344e8c3679f382e8818d6fff0135aeaac91c7e41d47",
+    "bytes": 157678,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 265 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/80d4eb068d72f73bd35c84e2936a6a9543e286ba1de7df28f9b055358942b3e2.webp": {
+    "sha256": "80d4eb068d72f73bd35c84e2936a6a9543e286ba1de7df28f9b055358942b3e2",
+    "bytes": 146830,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 266 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/0c1bfb6d42dbea8a397375f4101b3ce319d7475d040c42cb4857cee49f87b8f7.webp": {
+    "sha256": "0c1bfb6d42dbea8a397375f4101b3ce319d7475d040c42cb4857cee49f87b8f7",
+    "bytes": 151238,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 267 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/7dd5c05e41b01b7cb52039ed69d6131a11cd97c2e34a0a1251b1392dc6b30779.webp": {
+    "sha256": "7dd5c05e41b01b7cb52039ed69d6131a11cd97c2e34a0a1251b1392dc6b30779",
+    "bytes": 178388,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 268 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/756f5bbfbc8373950c7f61906a3d9d273c21ad3c082e7e66b42f635844efa96f.webp": {
+    "sha256": "756f5bbfbc8373950c7f61906a3d9d273c21ad3c082e7e66b42f635844efa96f",
+    "bytes": 247372,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 269 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/3aad91deef60ab7cd5b97a99f594a8e8d80ccf431b97eb59d512465ad50a4de6.webp": {
+    "sha256": "3aad91deef60ab7cd5b97a99f594a8e8d80ccf431b97eb59d512465ad50a4de6",
+    "bytes": 232740,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 270 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/5fda585b4b718a9fd42820fdc5727b5ec09f0567028ff8a35f9d0dbc60800b56.webp": {
+    "sha256": "5fda585b4b718a9fd42820fdc5727b5ec09f0567028ff8a35f9d0dbc60800b56",
+    "bytes": 245508,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 271 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/7f54cddc0e8075dc2ad68dd79c7be28b4ebfa5759e2046ad068048f19f2c0a0b.webp": {
+    "sha256": "7f54cddc0e8075dc2ad68dd79c7be28b4ebfa5759e2046ad068048f19f2c0a0b",
+    "bytes": 213104,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 272 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/2fb626a2272daa957688c0f174b5a815983fbe04d92ba66557d7225e2e71590c.webp": {
+    "sha256": "2fb626a2272daa957688c0f174b5a815983fbe04d92ba66557d7225e2e71590c",
+    "bytes": 138746,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 273 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/a3fe81e4d45cba25a92fab089a6a286b8c7b345252f2c277ce26a514c94991e7.webp": {
+    "sha256": "a3fe81e4d45cba25a92fab089a6a286b8c7b345252f2c277ce26a514c94991e7",
+    "bytes": 141434,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 274 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/44d6a62c9b9d96b1ffe1eb262f29d60694d64b400e83534ed6d5d5040c2d81f3.webp": {
+    "sha256": "44d6a62c9b9d96b1ffe1eb262f29d60694d64b400e83534ed6d5d5040c2d81f3",
+    "bytes": 136104,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 275 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9a4adbebb1a34ad558570bb81e5e249c3494ad88cb15cdd444f71bb1e88a877a.webp": {
+    "sha256": "9a4adbebb1a34ad558570bb81e5e249c3494ad88cb15cdd444f71bb1e88a877a",
+    "bytes": 83648,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 276 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/4b79747726d65ecc4c297667db761095578a0f42eb25142a92b1524893db0a03.webp": {
+    "sha256": "4b79747726d65ecc4c297667db761095578a0f42eb25142a92b1524893db0a03",
+    "bytes": 139524,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 277 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/f303b3feda3935f506d1fdcbc95881b869593f94b8ab772ba7c01e551a934a22.webp": {
+    "sha256": "f303b3feda3935f506d1fdcbc95881b869593f94b8ab772ba7c01e551a934a22",
+    "bytes": 156896,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 278 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/0a6d1a4b7841f023af07cbcdedd5fc3194c62975411ba06da67ce094e526704d.webp": {
+    "sha256": "0a6d1a4b7841f023af07cbcdedd5fc3194c62975411ba06da67ce094e526704d",
+    "bytes": 161634,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 279 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/775b86fcb12f34c4cfb96638e56cfde286b99f5df8ae95ef38c04f66400ea9b4.webp": {
+    "sha256": "775b86fcb12f34c4cfb96638e56cfde286b99f5df8ae95ef38c04f66400ea9b4",
+    "bytes": 145712,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 280 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/23028963ada19f1825e8ed8e4ac4677fea45c734b44b1364b5d659ba8665b1fd.webp": {
+    "sha256": "23028963ada19f1825e8ed8e4ac4677fea45c734b44b1364b5d659ba8665b1fd",
+    "bytes": 157660,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 281 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/15e5128ea8c871854a6b6ffed60a6861b6a5c5ee88d6fc98883c0e7e91e2c8c1.webp": {
+    "sha256": "15e5128ea8c871854a6b6ffed60a6861b6a5c5ee88d6fc98883c0e7e91e2c8c1",
+    "bytes": 160768,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 282 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d78fe4f9f71adbc1b10fa77b9bb1ede378a05c3ac3c09fbbdee207a26a8e211c.webp": {
+    "sha256": "d78fe4f9f71adbc1b10fa77b9bb1ede378a05c3ac3c09fbbdee207a26a8e211c",
+    "bytes": 151626,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 283 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/9bf4129a2fb2a4e9c600d8957bbec36af4f00881eae5f2fd1390b8facfc08d99.webp": {
+    "sha256": "9bf4129a2fb2a4e9c600d8957bbec36af4f00881eae5f2fd1390b8facfc08d99",
+    "bytes": 149186,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 284 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/22d1963700405678e2585e80a49715683bc51f213e47e2ac94c7dba359b21a63.webp": {
+    "sha256": "22d1963700405678e2585e80a49715683bc51f213e47e2ac94c7dba359b21a63",
+    "bytes": 127438,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 285 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/cfdf18fdf68524d84d2632f807a319b4b8586d42d14394636a0c18859280f76c.webp": {
+    "sha256": "cfdf18fdf68524d84d2632f807a319b4b8586d42d14394636a0c18859280f76c",
+    "bytes": 159126,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 286 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/e2a45ecd8273d9d9b66a7fa05ae9470c4843c9243d2d1e6b72fa433c8d029c9d.webp": {
+    "sha256": "e2a45ecd8273d9d9b66a7fa05ae9470c4843c9243d2d1e6b72fa433c8d029c9d",
+    "bytes": 145106,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 287 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/10b349bd6c7e21eccd5cd1a5cd917d3351a404269af9cc6e8f1e8319cb148203.webp": {
+    "sha256": "10b349bd6c7e21eccd5cd1a5cd917d3351a404269af9cc6e8f1e8319cb148203",
+    "bytes": 170962,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 288 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/96d065dd2436d5ee33b7361b5b1792088fdf609d91a54d47fbc6c5a19ed7b80d.webp": {
+    "sha256": "96d065dd2436d5ee33b7361b5b1792088fdf609d91a54d47fbc6c5a19ed7b80d",
+    "bytes": 149394,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 289 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/41707ec259f44461111a183d2ffadccdb4970b3200b5362fc00f87ec831e6c3e.webp": {
+    "sha256": "41707ec259f44461111a183d2ffadccdb4970b3200b5362fc00f87ec831e6c3e",
+    "bytes": 158746,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 290 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/a23d86a74e145b0c9846dc95a992c5793339072ed34c9378ceae5e0f8f42b1d3.webp": {
+    "sha256": "a23d86a74e145b0c9846dc95a992c5793339072ed34c9378ceae5e0f8f42b1d3",
+    "bytes": 156406,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 291 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/c9412f7b464b20250a45dfc26ee27a3e2dbd1b2dd4650215231445416ddf7da5.webp": {
+    "sha256": "c9412f7b464b20250a45dfc26ee27a3e2dbd1b2dd4650215231445416ddf7da5",
+    "bytes": 132670,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 292 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/5087586021057979fa9a148c72a696a5d7016c37cb9c7ebf2e8efc369157dfca.webp": {
+    "sha256": "5087586021057979fa9a148c72a696a5d7016c37cb9c7ebf2e8efc369157dfca",
+    "bytes": 160106,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 293 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/94212f8138acbca5d4da6401015c319b50cc7fa9c0b31733557bb39da499622c.webp": {
+    "sha256": "94212f8138acbca5d4da6401015c319b50cc7fa9c0b31733557bb39da499622c",
+    "bytes": 176636,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 294 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d3262bcb06514ad54c9ff90410a40ab59e9cec9d886d1639b42c5c3c95be7ce2.webp": {
+    "sha256": "d3262bcb06514ad54c9ff90410a40ab59e9cec9d886d1639b42c5c3c95be7ce2",
+    "bytes": 165540,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 295 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/4b91516993f2a0f544bd1d183cde30793f8cacda51334b9a30d57e513cb2e2dc.webp": {
+    "sha256": "4b91516993f2a0f544bd1d183cde30793f8cacda51334b9a30d57e513cb2e2dc",
+    "bytes": 235168,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 296 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/436f3c19b45de2b8166bf0f070a72a5471505e6a289096506ffb8b1965c676fa.webp": {
+    "sha256": "436f3c19b45de2b8166bf0f070a72a5471505e6a289096506ffb8b1965c676fa",
+    "bytes": 238144,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 297 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/fc7d1614cece35637d238b9c89ce89b4acc025f1b50c7ca815d992948abc3919.webp": {
+    "sha256": "fc7d1614cece35637d238b9c89ce89b4acc025f1b50c7ca815d992948abc3919",
+    "bytes": 222052,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 298 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/7ddd05a666e7719b68fcd5576e5d85938e030397523d9920f3a6685f3a1ef30f.webp": {
+    "sha256": "7ddd05a666e7719b68fcd5576e5d85938e030397523d9920f3a6685f3a1ef30f",
+    "bytes": 224486,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 299 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/ee9c27909c146c413a626c694b8d6d929f9a7d3ec1f414b93d16ab0e737ba8e8.webp": {
+    "sha256": "ee9c27909c146c413a626c694b8d6d929f9a7d3ec1f414b93d16ab0e737ba8e8",
+    "bytes": 217598,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 300 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/b8735c6648f8949077a52fea875e00703ae2f8e6106a5e28c1cbc34fe7690fe7.webp": {
+    "sha256": "b8735c6648f8949077a52fea875e00703ae2f8e6106a5e28c1cbc34fe7690fe7",
+    "bytes": 154620,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 301 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/44ba5500025c2f5206ba34f1b4e942a782a9480b133f014757265543278d509c.webp": {
+    "sha256": "44ba5500025c2f5206ba34f1b4e942a782a9480b133f014757265543278d509c",
+    "bytes": 163902,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 302 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/819aadf700388500c06da98275664ba4081d88e1f4d380a121475503d2b39cd1.webp": {
+    "sha256": "819aadf700388500c06da98275664ba4081d88e1f4d380a121475503d2b39cd1",
+    "bytes": 145768,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 303 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/bb7275157a49f0a9549190994196031ebcdefb3d3b63c454dde7abdcf2bbc7a2.webp": {
+    "sha256": "bb7275157a49f0a9549190994196031ebcdefb3d3b63c454dde7abdcf2bbc7a2",
+    "bytes": 113548,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 304 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/f2b7adb0d17234bb2807162f54e06a29a89af6aef41aa5ceaf2bcafb07c094ca.webp": {
+    "sha256": "f2b7adb0d17234bb2807162f54e06a29a89af6aef41aa5ceaf2bcafb07c094ca",
+    "bytes": 237630,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 307 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/7584f2ef06c235e3888bb0a2828e49b1d57e8f29ae7f028c8c6a03ce63e2134f.webp": {
+    "sha256": "7584f2ef06c235e3888bb0a2828e49b1d57e8f29ae7f028c8c6a03ce63e2134f",
+    "bytes": 222154,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 308 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/986f05b63fecd840b124f13fa5ef0444e26e093123060c1c880d00d2b9d55399.webp": {
+    "sha256": "986f05b63fecd840b124f13fa5ef0444e26e093123060c1c880d00d2b9d55399",
+    "bytes": 248182,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 309 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/c5f945913cb7f806806db1a1cc2c57ac60bcc17cc8feb118ebba4dcae57db621.webp": {
+    "sha256": "c5f945913cb7f806806db1a1cc2c57ac60bcc17cc8feb118ebba4dcae57db621",
+    "bytes": 235560,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 310 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d4bdb2ddb943a33d38770bf2d77579202687dc579d2d058e6a7b8392f5c71021.webp": {
+    "sha256": "d4bdb2ddb943a33d38770bf2d77579202687dc579d2d058e6a7b8392f5c71021",
+    "bytes": 240862,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 311 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/d53b95f36d41a2f4e077b63288ffa04fada830955c93bb57b4165b53a798f2fb.webp": {
+    "sha256": "d53b95f36d41a2f4e077b63288ffa04fada830955c93bb57b4165b53a798f2fb",
+    "bytes": 245022,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 312 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/67f73501c70657dff730e7c9080c02b10b92dc1c5b0cf8d01280067efe04929c.webp": {
+    "sha256": "67f73501c70657dff730e7c9080c02b10b92dc1c5b0cf8d01280067efe04929c",
+    "bytes": 206476,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 313 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/bf257b9ef572d4d222ccfe041f968c2de98f07fdb916ff83aac9639f32ad8da9.webp": {
+    "sha256": "bf257b9ef572d4d222ccfe041f968c2de98f07fdb916ff83aac9639f32ad8da9",
+    "bytes": 217864,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 314 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/5ce3c4dd67314f5768c17532594bf7d6e0899059fa1e184b5c0c3dddf2d966df.webp": {
+    "sha256": "5ce3c4dd67314f5768c17532594bf7d6e0899059fa1e184b5c0c3dddf2d966df",
+    "bytes": 109440,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 315 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/76c2fa0c23e6fe5881dfcfc940baa6e3a3870bd9f0d5fa4427f551e46735c366.webp": {
+    "sha256": "76c2fa0c23e6fe5881dfcfc940baa6e3a3870bd9f0d5fa4427f551e46735c366",
+    "bytes": 255210,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 316 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/8593cd0a6b6e4c24d2c5f48f994cb121885a4bb24dc9f87019d77a274fbd0b20.webp": {
+    "sha256": "8593cd0a6b6e4c24d2c5f48f994cb121885a4bb24dc9f87019d77a274fbd0b20",
+    "bytes": 221488,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 317 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/10d2fa62bdfaf3de5a313e143ce0b9a6ebe76a9e3902baa6fc3924ffb1cdde46.webp": {
+    "sha256": "10d2fa62bdfaf3de5a313e143ce0b9a6ebe76a9e3902baa6fc3924ffb1cdde46",
+    "bytes": 254962,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 318 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/0a5033bd8c46995dbe48855944e5ac1e4191ce1c1a039a6c4faea1060bb7568b.webp": {
+    "sha256": "0a5033bd8c46995dbe48855944e5ac1e4191ce1c1a039a6c4faea1060bb7568b",
+    "bytes": 238958,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 319 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/c6adb3d8474ecca08a0eb2ccaacbb7250b62bb6ca200b37e3d3d6f61c548dc93.webp": {
+    "sha256": "c6adb3d8474ecca08a0eb2ccaacbb7250b62bb6ca200b37e3d3d6f61c548dc93",
+    "bytes": 238070,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 320 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/1d5e9ec9a95a11aa33e6cfeb359fdc25bbe93d786a11b37b11679346196e3852.webp": {
+    "sha256": "1d5e9ec9a95a11aa33e6cfeb359fdc25bbe93d786a11b37b11679346196e3852",
+    "bytes": 229036,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 321 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/2bc3557372a6286822368d3664e4f9906e8bad27aa5961ec65da6cbf3db96807.webp": {
+    "sha256": "2bc3557372a6286822368d3664e4f9906e8bad27aa5961ec65da6cbf3db96807",
+    "bytes": 238442,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 322 页",
+    "access": "wanglu-review"
+  },
+  "wanglu/056eb0917bc55990fb616a295cc1dbf5ee657ac88abcf868814d6e86a41d8efa.webp": {
+    "sha256": "056eb0917bc55990fb616a295cc1dbf5ee657ac88abcf868814d6e86a41d8efa",
+    "bytes": 239718,
+    "mime": "image/webp",
+    "source": "王陆语料库 · 教材第 323 页",
+    "access": "wanglu-review"
+  },
+  "wanglu-audio/material-wanglu-ch03-p045-046.mp3": {
+    "bytes": 2209196,
+    "mime": "audio/mpeg",
+    "sha256": "68feb62ccd85d3a0c49637f912a6cf2f0ac708bc311cdd95cb94ee57f060e40b",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p047-048.mp3": {
+    "bytes": 2054444,
+    "mime": "audio/mpeg",
+    "sha256": "87653937549e13dc4c28ea7495ef8507471d231890b84fe103568d1b1e449b16",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p049-050.mp3": {
+    "bytes": 2388332,
+    "mime": "audio/mpeg",
+    "sha256": "cbd4574f4a67a7f4e4bd8724350eb0c93b54124b62c8b54ae50ea098a85f101b",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p051-052.mp3": {
+    "bytes": 1828076,
+    "mime": "audio/mpeg",
+    "sha256": "5763646ae292f8ee1e1d646db656fa6b535f522c209ba3ba45da055fd8d48152",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p053-054.mp3": {
+    "bytes": 2257964,
+    "mime": "audio/mpeg",
+    "sha256": "5904643a34535542cc079909d2aef8cedb2c6d7be323087bea6ab40848d0a34f",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p055-056.mp3": {
+    "bytes": 2127980,
+    "mime": "audio/mpeg",
+    "sha256": "da1a15b166e0b4dab1720b2a594f135ea2bd807ffa1a0da282a5572269ad1ab0",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p057-058.mp3": {
+    "bytes": 2097836,
+    "mime": "audio/mpeg",
+    "sha256": "f99c045138d997036c0ff2b35183c956836f07ed6ce158f2301552a023bf3f09",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p059-060.mp3": {
+    "bytes": 2085740,
+    "mime": "audio/mpeg",
+    "sha256": "028826657810d7aa07cb87df1b8231f65eea40f211564b9f8b39c362ed2a6f63",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p061-062.mp3": {
+    "bytes": 2047916,
+    "mime": "audio/mpeg",
+    "sha256": "16e2b265b93f86e33c11c251dd5808a0e9fa40a1c61ac1c8b0d2add65a3b4789",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p063-064.mp3": {
+    "bytes": 2174828,
+    "mime": "audio/mpeg",
+    "sha256": "e859256b45573c694b2d5586e7364763ed287476d4473f2595a6dfcdab8a1308",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p065-066.mp3": {
+    "bytes": 2073260,
+    "mime": "audio/mpeg",
+    "sha256": "4c5136997187260c42e780035f1b6ee0a1c75612f07b87bb322889a833ea17fa",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p067-068.mp3": {
+    "bytes": 2096300,
+    "mime": "audio/mpeg",
+    "sha256": "cd16d11616f17b5c898b1c3f4ca65e321d5b12b10b827991a406471d9a94d475",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p069-070.mp3": {
+    "bytes": 2162348,
+    "mime": "audio/mpeg",
+    "sha256": "8d42c2223061e5cd3ee54249830f50c12e4bb6a948c6c2886618cace288e0f34",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p071-072.mp3": {
+    "bytes": 2137772,
+    "mime": "audio/mpeg",
+    "sha256": "f6f8f8d889065a79d287e31449ba6a2f66d9ed1072ad997e0c3f593c5a1cce45",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p073-074.mp3": {
+    "bytes": 2133932,
+    "mime": "audio/mpeg",
+    "sha256": "8453674dea7aecc7d23abfa2cab391b62e3d1455f402b749d7dc8e9e9b43b217",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch03-p075-076.mp3": {
+    "bytes": 1864940,
+    "mime": "audio/mpeg",
+    "sha256": "3c7843ca69275c14fa973cfe5c019f9895bf4f120dbad3a936f416fbd67251d7",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch04-p079-080.mp3": {
+    "bytes": 2023916,
+    "mime": "audio/mpeg",
+    "sha256": "10d1a240c932e98a76bf99c227a20ace06dd517f2ee46e37150db7cc80d75952",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch04-p081-082.mp3": {
+    "bytes": 2125100,
+    "mime": "audio/mpeg",
+    "sha256": "0c15602317e467f211c0cff5f042ea5f73223c33545c3ad209bee10f85c9b995",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch04-p083-084.mp3": {
+    "bytes": 2115308,
+    "mime": "audio/mpeg",
+    "sha256": "535511d49e6b662b55e01b301940b4e0a43378aa3aa88c493b68ebaa01efb052",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch04-p085-086.mp3": {
+    "bytes": 1873196,
+    "mime": "audio/mpeg",
+    "sha256": "e8ac74d22464f89e6124a8ce0dd920ae9f60eba8c89de43f5fecd8ee84150482",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch04-p087-088.mp3": {
+    "bytes": 2380844,
+    "mime": "audio/mpeg",
+    "sha256": "37940fba5d77d80a8d3385a030c2a22f206b8b6da06f522a7358fa2b5546aefc",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch04-p089-090.mp3": {
+    "bytes": 769772,
+    "mime": "audio/mpeg",
+    "sha256": "50f540674c62f53d872c15f99a88ce0316a3a6c8d014612f3eeabf42ce6e85fa",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p094-095.mp3": {
+    "bytes": 2815340,
+    "mime": "audio/mpeg",
+    "sha256": "990c32ab348c9b85a2a3f5d1a58386bad585f0055fbdfc0e645880ed5618c95f",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p096-097.mp3": {
+    "bytes": 1335980,
+    "mime": "audio/mpeg",
+    "sha256": "a1866b1387e2b6320ef6f5f3f0394f1cfb57bd7b5ae880b7de46cc8840db3549",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p098-099.mp3": {
+    "bytes": 2586284,
+    "mime": "audio/mpeg",
+    "sha256": "52a59c4767b21ad3e081c6f5499328616fad9c1b74e2071faa48650accb7c73a",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p100-101.mp3": {
+    "bytes": 2784428,
+    "mime": "audio/mpeg",
+    "sha256": "7020244566bd4cd10ffbf1d5aba4a1575a977b84b65c7c71acd325d94dfe0980",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p102-103.mp3": {
+    "bytes": 1298156,
+    "mime": "audio/mpeg",
+    "sha256": "3a9360fe6191ea028cba7dc49aa052cbf0f46a1a2563031af58c0edd1cb71940",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p104-105.mp3": {
+    "bytes": 2858156,
+    "mime": "audio/mpeg",
+    "sha256": "fc33fdeb93925fdf683be0cc9a7e7511dce7c4aad49d2884c370d6aaf2e425ba",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p106-107.mp3": {
+    "bytes": 2857388,
+    "mime": "audio/mpeg",
+    "sha256": "a8d1a41f1c76e0bcb18a75845235373927e87d7bd74e2db207e273bd1b255af6",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p108-109.mp3": {
+    "bytes": 2382572,
+    "mime": "audio/mpeg",
+    "sha256": "372b774784206dfe27c6e6f2060317fa12ff6b6c509ecd9b3e9014e263015f4c",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p110-111.mp3": {
+    "bytes": 2305964,
+    "mime": "audio/mpeg",
+    "sha256": "11bce65bdfba5ba5e8e58adac5ecb9e0388fe98642ce32669cd4732994a62e10",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p112-113.mp3": {
+    "bytes": 2974700,
+    "mime": "audio/mpeg",
+    "sha256": "cf681ed8257d828f7f51bcfc0566a97ccc88898a60748c791fe9753e1553cf04",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p114-115.mp3": {
+    "bytes": 2246060,
+    "mime": "audio/mpeg",
+    "sha256": "f4aa4588112df25728419d931954acfb23d5b5890bca18ebfbfc8dce0f36cc87",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p116-117.mp3": {
+    "bytes": 2657324,
+    "mime": "audio/mpeg",
+    "sha256": "a2680b0919308fb85f2adc316ab91cde5367de6a3fcb72cb9e25546b5f54a82c",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p118-119.mp3": {
+    "bytes": 2093804,
+    "mime": "audio/mpeg",
+    "sha256": "66d167c4ff6b14f61ca4027f71fbef8e4896cb56a25b1eafe510f66b74321802",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p120-121.mp3": {
+    "bytes": 2652716,
+    "mime": "audio/mpeg",
+    "sha256": "9cff9ada82daec14c814cdc7b8436f7abbab642b3a8e10d25257feaba0829c0f",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p122-123.mp3": {
+    "bytes": 2628908,
+    "mime": "audio/mpeg",
+    "sha256": "cc4332e3d84f82723383dd8317d81ce95252854318c2a77638d1c8659bc9e73f",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p124-125.mp3": {
+    "bytes": 2573612,
+    "mime": "audio/mpeg",
+    "sha256": "117ffcb4558e1368ae0790d539f164ae7f8a2afa1163f17b5dfbae441380a2fa",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p126-127.mp3": {
+    "bytes": 2617580,
+    "mime": "audio/mpeg",
+    "sha256": "89322d78a0b9d7d19204e9f636884dc41ec12c4d7b0dda16127344621e98eebb",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p128-129.mp3": {
+    "bytes": 2785388,
+    "mime": "audio/mpeg",
+    "sha256": "831b8da6bb4e30426761c59a6fedad5bbb85124a14a23ead62d5b86816df231a",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p130-131.mp3": {
+    "bytes": 2520620,
+    "mime": "audio/mpeg",
+    "sha256": "6d721175f13025c7dd1b9be02ec360e02dfe03d1a60bcc3d4919f92888c9e466",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p132-133.mp3": {
+    "bytes": 2617772,
+    "mime": "audio/mpeg",
+    "sha256": "5b883842b6fe49bfa526075fe92eb1381707f324b12c4ae8d717dd272b2713d5",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p134-135.mp3": {
+    "bytes": 2013164,
+    "mime": "audio/mpeg",
+    "sha256": "16e2e9ebe72865ff5770c265af7e4671e8b9d6557d2b9f87abf2c397366b7acb",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p136-137.mp3": {
+    "bytes": 3131948,
+    "mime": "audio/mpeg",
+    "sha256": "156fc5c066aaea6267fb84429da108190d29c39e21d5f69ca396a9f0686c19d1",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch05-p138-139.mp3": {
+    "bytes": 2414444,
+    "mime": "audio/mpeg",
+    "sha256": "57b220c405d4dea1b7d1d3abafaf9ef4b1068f9b768dc6d2fca2abab04b547f0",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p143-144.mp3": {
+    "bytes": 2323820,
+    "mime": "audio/mpeg",
+    "sha256": "8dda1a0338803bba9c15e2224a373c831e83defde0aa4ee9b47a3e1e2bc23dc4",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p145-146.mp3": {
+    "bytes": 2300204,
+    "mime": "audio/mpeg",
+    "sha256": "b650b3c484ea12a4809365b3e6d33370e093313d92fba73e1edf926799104924",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p147-148.mp3": {
+    "bytes": 1439276,
+    "mime": "audio/mpeg",
+    "sha256": "1ee5776cd47abc1da0ec5c6391eeee2393da9c8087e83c42c3f754373b0ee372",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p149-150.mp3": {
+    "bytes": 2441900,
+    "mime": "audio/mpeg",
+    "sha256": "87725d7022a411cceafd56190b449d0099ab801d2e6fb7e51701f8615778f5e7",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p151-152.mp3": {
+    "bytes": 2192876,
+    "mime": "audio/mpeg",
+    "sha256": "ef2ac3861b33f242ce9d79df30ab3842d9fe98f32497d65638c4686874e7b266",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p153-154.mp3": {
+    "bytes": 1791980,
+    "mime": "audio/mpeg",
+    "sha256": "1191398371519133bf31ca669277e5ab5d7a53e218743a3fe514ed8db729a4a3",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p155-156.mp3": {
+    "bytes": 2159468,
+    "mime": "audio/mpeg",
+    "sha256": "9e523dfda1310ea91f5d7b29c9fab2cb3decea401708274ed239a35043b3feaa",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p157-158.mp3": {
+    "bytes": 1672556,
+    "mime": "audio/mpeg",
+    "sha256": "4a6458048362a43efb262bbe19485a6eb971933844c49ab504264489ee8d8609",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p159-160.mp3": {
+    "bytes": 2324012,
+    "mime": "audio/mpeg",
+    "sha256": "90efca6fc8b9f6b1015737975d3a7505f7a02fc7352915b4035d701f8da1fae8",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p161-162.mp3": {
+    "bytes": 1471724,
+    "mime": "audio/mpeg",
+    "sha256": "cd16e5ff7830ae04d011419ed7d62f64f6bcc3cd6b38cd39403fe73f2883b2ef",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p163-164.mp3": {
+    "bytes": 2185196,
+    "mime": "audio/mpeg",
+    "sha256": "1314c93e00992a54b9c3da5295d0262fd9b5bf3291f8553788b7905beafdde2a",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p165-166.mp3": {
+    "bytes": 2161964,
+    "mime": "audio/mpeg",
+    "sha256": "b7895a5d7f856ca02cf193b2846c297c5b056adcaabf7b4babc53cf37f5f1d6e",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p167-168.mp3": {
+    "bytes": 2380076,
+    "mime": "audio/mpeg",
+    "sha256": "c4a2cba1ad992c704f480c279c6c60e78058d822b247c94a94999d5fdcdb7a14",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p169-170.mp3": {
+    "bytes": 2113580,
+    "mime": "audio/mpeg",
+    "sha256": "40b8a55e579eb6af6a35ffb19bea1bd3bba20bf2789243de28055a4b4180bfe7",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p171-172.mp3": {
+    "bytes": 1695212,
+    "mime": "audio/mpeg",
+    "sha256": "b66e190b4b2eafcadc926aa56406409a9c7c9143fd7ad140e1656c2ae36815bb",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p173-174.mp3": {
+    "bytes": 2394668,
+    "mime": "audio/mpeg",
+    "sha256": "361e5a155dc90198db6405a85ebfad9a8d5996291b65f0c6dd38800f5641be5c",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p175-176.mp3": {
+    "bytes": 1685228,
+    "mime": "audio/mpeg",
+    "sha256": "edc644e396cf77cecbac9423c96ebd221dd6cf919103dd99e1f26ff519ccb148",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p177-178.mp3": {
+    "bytes": 2464172,
+    "mime": "audio/mpeg",
+    "sha256": "6ab05207506c54215a7b6737f710de304ad5f199ddb1b57aca9e6913cdc15de0",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p179-180.mp3": {
+    "bytes": 1496876,
+    "mime": "audio/mpeg",
+    "sha256": "ee50a4e04b8120764fa229ffe4842dd4e2828958b05d6cab87c0ccdee16ea6c3",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p181-182.mp3": {
+    "bytes": 2246060,
+    "mime": "audio/mpeg",
+    "sha256": "a1cdda8e10cc45c336d2c5ce7d5df8b39f73b6d61c781fd9d38629a73c988160",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p183-184.mp3": {
+    "bytes": 2577644,
+    "mime": "audio/mpeg",
+    "sha256": "6c04afd326c079cef36b172630c7b2fafe3f5a09b5f61d7c74789fda4a620c67",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p185-186.mp3": {
+    "bytes": 1839788,
+    "mime": "audio/mpeg",
+    "sha256": "83d44810b0ca4139109ee489c2e5ed944dcfc9cdc8840df6ae2932f9fa54aa89",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p187-188.mp3": {
+    "bytes": 1310636,
+    "mime": "audio/mpeg",
+    "sha256": "f0836faf5c769b0c2bfe057d2910d9608e0a91a5ae7818992aa05729c351ea2e",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p189-190.mp3": {
+    "bytes": 1672172,
+    "mime": "audio/mpeg",
+    "sha256": "6208ef6d9ec73da089e0b41f01925093974e0fd8f204e6534e8d65d44378a3f7",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch06-p191-192.mp3": {
+    "bytes": 2589356,
+    "mime": "audio/mpeg",
+    "sha256": "82346959a341fa71ab9667ea054e0158d5d653ad3c18fe4e655de4c92d9198e2",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch07-p195-196.mp3": {
+    "bytes": 1302956,
+    "mime": "audio/mpeg",
+    "sha256": "bae908c9b25e3cd66eb6abeb69ea47f227909a12778d5baf818fd8731c6ab40d",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch07-p197-198.mp3": {
+    "bytes": 1416236,
+    "mime": "audio/mpeg",
+    "sha256": "18f34cff724f44369dc9fc5dcb80b34a66ae3a65e9e3d081b3722a2b2507bda6",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch07-p199-200.mp3": {
+    "bytes": 1478060,
+    "mime": "audio/mpeg",
+    "sha256": "cc71a86384ffce12805649498dcc9197df625b53713bcafd7615d23b8b99689f",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch07-p201-202.mp3": {
+    "bytes": 1164908,
+    "mime": "audio/mpeg",
+    "sha256": "0fa7e3300c17b085c0d75c35675ccadb6c018062315dcdbdcd9d4de1a056f3ed",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch07-p203-203.mp3": {
+    "bytes": 465068,
+    "mime": "audio/mpeg",
+    "sha256": "91153d60879c133dee778ba7fd209f5209b9fbf9f5326bb2fb6064cbcc082335",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch08-p207-208.mp3": {
+    "bytes": 3420332,
+    "mime": "audio/mpeg",
+    "sha256": "6dc6c6f7b513aaff687dcc0b8233ee1a7931dbbda2e2b54f8ade01a08722e1ce",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch08-p209-210.mp3": {
+    "bytes": 2768108,
+    "mime": "audio/mpeg",
+    "sha256": "f57cd1ad4e59b37525201a878e106adad78698bdb2acb8c3e23f7541f1b92ddc",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch08-p211-212.mp3": {
+    "bytes": 1073708,
+    "mime": "audio/mpeg",
+    "sha256": "76d92a14ba77ecdea0f6dfb67afbcc713d4daa5c3cb6f24b0e5ba276c26fa1ce",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch08-p213-214.mp3": {
+    "bytes": 2661932,
+    "mime": "audio/mpeg",
+    "sha256": "9f3e769d04ed360ff1adc5f6850527f9c962ded50e099affd8928c50892b97b4",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch08-p215-216.mp3": {
+    "bytes": 1816364,
+    "mime": "audio/mpeg",
+    "sha256": "cad82405c1594087a9bd4c32ced4f123000db6568fb1bff64b81a7267caf24b4",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch08-p217-218.mp3": {
+    "bytes": 880940,
+    "mime": "audio/mpeg",
+    "sha256": "d4aa244b03b565e84c7d195f8d6e03d4746832694053935a249428cc1a230e86",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch08-p219-220.mp3": {
+    "bytes": 625196,
+    "mime": "audio/mpeg",
+    "sha256": "a60a228d47d2c896f9c2f03a63fa45db0abf2926735b19d3024a28a84796ee50",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch08-p221-222.mp3": {
+    "bytes": 457580,
+    "mime": "audio/mpeg",
+    "sha256": "46e49c7891ea6ad104c76b118fb87a0c82b4d1eeb5e19b4f7c9ccd45281f3d0d",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch08-p223-224.mp3": {
+    "bytes": 1922540,
+    "mime": "audio/mpeg",
+    "sha256": "19635c4f998a778edc58f55b82db4863adf1ff7c3dbc76207dfedec8f6fc456f",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch08-p225-226.mp3": {
+    "bytes": 375212,
+    "mime": "audio/mpeg",
+    "sha256": "c0f8ce328b3c68436cf20a32d8b6a956230bbc204f038eb15abc18c6680829d9",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch08-p227-228.mp3": {
+    "bytes": 573548,
+    "mime": "audio/mpeg",
+    "sha256": "7ea77bcd69538f3b0c149005d9f3424a8bf901d8d6236bedb73d50dbf1347978",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch08-p229-230.mp3": {
+    "bytes": 860780,
+    "mime": "audio/mpeg",
+    "sha256": "9d14430340756a02280a395857b82ce67ff9c74a996abf3c481c6b745b124ffe",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch08-p231-232.mp3": {
+    "bytes": 1521068,
+    "mime": "audio/mpeg",
+    "sha256": "3dade7695f4ea208a6c1c37554d9139cbd7644e5db29db8c3dfae5dc3b66d4e9",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch09-p235-236.mp3": {
+    "bytes": 2169068,
+    "mime": "audio/mpeg",
+    "sha256": "4cb9b666cf3b22e2e2c1cfe98385b0187846f2c01b092d25d972ad4f8d7c9fef",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch09-p237-237.mp3": {
+    "bytes": 1023212,
+    "mime": "audio/mpeg",
+    "sha256": "f24fa70967d8b174d2f16fe34f00951477fdc7f5385c166cc92297c3fce2e9b4",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch10-p239-239.mp3": {
+    "bytes": 1470380,
+    "mime": "audio/mpeg",
+    "sha256": "40df4e1c437204f392ce4f12edd6bd58a19328c0fadb087c54a5265e84bc87c6",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p242-243.mp3": {
+    "bytes": 1688492,
+    "mime": "audio/mpeg",
+    "sha256": "ae34d8e6a1a0e88cea9011bab546cb07b295174123a7b76f2f76407c4a30af25",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p244-245.mp3": {
+    "bytes": 1858028,
+    "mime": "audio/mpeg",
+    "sha256": "af52834dd1e7a4561950e2727521541a51f08a6d4d3b4df66398dc8ac963dc8f",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p246-247.mp3": {
+    "bytes": 2752556,
+    "mime": "audio/mpeg",
+    "sha256": "616ae490ff2b26ce2e809cd33e0dd20f3b5af2530fe2625927ddc94072341c1d",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p248-249.mp3": {
+    "bytes": 3586604,
+    "mime": "audio/mpeg",
+    "sha256": "2ebbe1b943bd3856ff35f59bfd7c75b729e315067a8809347729e23e5be43fba",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p250-251.mp3": {
+    "bytes": 3555884,
+    "mime": "audio/mpeg",
+    "sha256": "2d222a4df92c98d558a0b9a27de5cf96b5a9d36c0205aeffb46cabf9d19e177c",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p252-253.mp3": {
+    "bytes": 1680812,
+    "mime": "audio/mpeg",
+    "sha256": "909171faad6d8f7ab4fe4b59a9641a084eaf04e7a49af228290a8f094ed46983",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p254-255.mp3": {
+    "bytes": 1824620,
+    "mime": "audio/mpeg",
+    "sha256": "963b26265dba3efd686c675809e9df9657724ef1d2252a8837b1faabbf65c090",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p256-257.mp3": {
+    "bytes": 1904492,
+    "mime": "audio/mpeg",
+    "sha256": "4977017ab4da75b8d7cd22558b75d40cc7f679549f3ad4dbfd17425318a3d9d5",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p258-259.mp3": {
+    "bytes": 3129260,
+    "mime": "audio/mpeg",
+    "sha256": "e447fd1696e33f18e4a181b7fe2a4cd5489b2b83a37a5dfcaba007078cd98ea7",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p260-261.mp3": {
+    "bytes": 3696236,
+    "mime": "audio/mpeg",
+    "sha256": "2d7a057b03534b0030f3915315688df4fb88c98e7e0297b1e4725a467cd60a28",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p262-263.mp3": {
+    "bytes": 3006956,
+    "mime": "audio/mpeg",
+    "sha256": "1744c8a959db7692df9b7a830b78c4f17d951144a8049d98b4591c9bee82d864",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p264-265.mp3": {
+    "bytes": 1874156,
+    "mime": "audio/mpeg",
+    "sha256": "56b2b1a1066ac008178422277fe1b1f200d24e6d903b5fb89aef11650aa8b609",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p266-267.mp3": {
+    "bytes": 1940012,
+    "mime": "audio/mpeg",
+    "sha256": "b45a64550fcefe21ba84c2f89f45abab5dd7865b4d3c029edb699e896a1804ad",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p268-269.mp3": {
+    "bytes": 3163244,
+    "mime": "audio/mpeg",
+    "sha256": "1ee02947dffa46c3a8f94b9af2ddcaf42f9545bc0d3f0c9adcae055e4b16ddc1",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p270-271.mp3": {
+    "bytes": 3750188,
+    "mime": "audio/mpeg",
+    "sha256": "95c579dc4ac0db222d734e81da4b6935553ec25c146e9f48dc12dd9d3148cc58",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p272-273.mp3": {
+    "bytes": 2488940,
+    "mime": "audio/mpeg",
+    "sha256": "534f0bf9b1e3b2250d597b5131ef29b5350d0873a3818ff72fdd8b1f426f98bd",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p274-275.mp3": {
+    "bytes": 1903148,
+    "mime": "audio/mpeg",
+    "sha256": "16d29c048a3d014519d5a4e8aa715797c563ecf2f9391191287078b3b8b26ca9",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p276-277.mp3": {
+    "bytes": 952172,
+    "mime": "audio/mpeg",
+    "sha256": "40e9afb41291a447ab80eacd5d06fd2a79c692f683d499285eb1a7e83f90635a",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p278-279.mp3": {
+    "bytes": 1890092,
+    "mime": "audio/mpeg",
+    "sha256": "fb9c4df5947944e355e538209c3d50168cac5d08dbe73177b70480bb28c5f343",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p280-281.mp3": {
+    "bytes": 1903916,
+    "mime": "audio/mpeg",
+    "sha256": "1df86baba46c87a42919a7fd016f771e4ac1f6f2c5606120cbbab52dca939e5d",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p282-283.mp3": {
+    "bytes": 1926764,
+    "mime": "audio/mpeg",
+    "sha256": "f6d1ef7969a94b5af0cc85021d605cab25cf2669b3732116dd5d2aa8d85a160a",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p284-285.mp3": {
+    "bytes": 1879148,
+    "mime": "audio/mpeg",
+    "sha256": "44ddba912177b114aefaf1003c8ebc9a9ac0b53c0c99ad2177ee27b083e74c30",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p286-287.mp3": {
+    "bytes": 1866668,
+    "mime": "audio/mpeg",
+    "sha256": "7e26bbaec9d93f2daa96db09dc79078cc67ebed34146ce160a407939d5e284ac",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p288-289.mp3": {
+    "bytes": 1887596,
+    "mime": "audio/mpeg",
+    "sha256": "8494ab46d67672040ec4d5ab7d9a403f623e82d771e1ea4d3a3b4103397764d8",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p290-291.mp3": {
+    "bytes": 1780460,
+    "mime": "audio/mpeg",
+    "sha256": "d231c8f0209da3d1561f2f18d6effbe12baac433e32d689c9224a3a6e550b9c4",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p292-293.mp3": {
+    "bytes": 1823468,
+    "mime": "audio/mpeg",
+    "sha256": "0b40445e4d3ea20df9cf84e289334e6c0869624c1f7e7b7390a03458be062c47",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p294-295.mp3": {
+    "bytes": 1846124,
+    "mime": "audio/mpeg",
+    "sha256": "2a6039be0a6e436e0a672a5341902e8f3c94c7f3f235b0e72b7d7b69c8949636",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p296-297.mp3": {
+    "bytes": 3845804,
+    "mime": "audio/mpeg",
+    "sha256": "a74a1e16e47c67012d1b74a1bce3239aec8f9554f00493d2047eda90155af169",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p298-299.mp3": {
+    "bytes": 3425900,
+    "mime": "audio/mpeg",
+    "sha256": "19ec5b77319467a650e81bec6236e550489b164ae09a73924803f47a969461c1",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p300-301.mp3": {
+    "bytes": 2342636,
+    "mime": "audio/mpeg",
+    "sha256": "5823768815d728fcc6f74fabd479ca199ce77bc718ef05e2658529848af53081",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p302-303.mp3": {
+    "bytes": 2030060,
+    "mime": "audio/mpeg",
+    "sha256": "a0214c69d6956b1e3acfcb6c6fc83729dbf3a8b5089b4453823e6bb9d011224e",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch11-p304-304.mp3": {
+    "bytes": 608492,
+    "mime": "audio/mpeg",
+    "sha256": "563bbd41e05734376198b6435a69a445d8af3acc4befcdcd873cb2fad437e775",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch12-p307-308.mp3": {
+    "bytes": 2977580,
+    "mime": "audio/mpeg",
+    "sha256": "1765e863865a12b69097913b1d7a7a1fa370c4969cb139d970768a9a31809f49",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch12-p309-310.mp3": {
+    "bytes": 3071276,
+    "mime": "audio/mpeg",
+    "sha256": "efefc9a16a959696af948d603ed1798effe1bf5e24681a72f422bac3b538b190",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch12-p311-312.mp3": {
+    "bytes": 3171884,
+    "mime": "audio/mpeg",
+    "sha256": "dafb140937735945510567e1d6d3d59782bdcee462116b09aed0b9046799624c",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch12-p313-314.mp3": {
+    "bytes": 2484332,
+    "mime": "audio/mpeg",
+    "sha256": "f31ef79448e72a8eed38e36d9da225f1be732069e5d9d6b0c993b02ce8ea56d5",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch12-p315-316.mp3": {
+    "bytes": 2205164,
+    "mime": "audio/mpeg",
+    "sha256": "6b052e03e146bbb390aa6a66f320e20399570113f0dfe0b7044b9987c8a27c44",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch12-p317-318.mp3": {
+    "bytes": 3476588,
+    "mime": "audio/mpeg",
+    "sha256": "314a323ef8da3794f3a5ab00196e93add1e88f9593497461f47fd9a9e6dd13bf",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch12-p319-320.mp3": {
+    "bytes": 3583532,
+    "mime": "audio/mpeg",
+    "sha256": "6b5385a41109ce2cbd372eec886bc8522fd1265fba28054c7b09d0c6b2cea183",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch12-p321-322.mp3": {
+    "bytes": 3590444,
+    "mime": "audio/mpeg",
+    "sha256": "335fa8d47e394600c291c814d8bb5eb7b9e2c292f1b37b091c611e062390e40c",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "wanglu-audio/material-wanglu-ch12-p323-323.mp3": {
+    "bytes": 1758764,
+    "mime": "audio/mpeg",
+    "sha256": "34ca66d703d27879c4a57c0645991fceeb445b48ff7c08b9046ca804bc56d6a9",
+    "source": "王陆听写 · 同页词序合成练习音",
+    "access": "class"
+  },
+  "listening/sls-dec14/28f47128-9e00-41a7-b498-f2649d74b07e.mp3": {
+    "bytes": 3702956,
+    "mime": "audio/mpeg",
+    "sha256": "ddcc8037b6cfe09683e9603d9466b756e6c36b3e46aaceb6d90894989a356ca6",
+    "source": "SLS · Notes on a Part-Time Society",
+    "access": "classroom"
+  },
+  "listening/sls-dec14/3d33755b-fcf4-4624-b5bf-6fa71ce44748.mp3": {
+    "bytes": 3077420,
+    "mime": "audio/mpeg",
+    "sha256": "9a4f7a90bc421d2514a4033e2b8693ba6dc6bdbab06a05abbcb433ef588ef593",
+    "source": "SLS · Charity Art Sale",
+    "access": "classroom"
+  }
+}

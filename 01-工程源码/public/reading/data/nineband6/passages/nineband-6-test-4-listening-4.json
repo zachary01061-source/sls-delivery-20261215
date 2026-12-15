@@ -1,0 +1,233 @@
+{
+  "id": "nineband-6-test-4-listening-4",
+  "title": "九分达人听力6 · Test 4 · Part 4 · Organic Farming",
+  "titleCn": "九分达人听力6 · Test 4 · Part 4",
+  "subject": "listening",
+  "part": 4,
+  "duration": 626,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 4,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 4,
+    "part": 4
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    42,
+    43
+  ],
+  "sourcePrintedPages": [
+    26,
+    27
+  ],
+  "sourceAnswerPage": 205,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t4p4.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 505.390667,
+    "sizeBytes": 12141079,
+    "sha256": "c55bf8223d193ee381290531a3b975f98956ebc6f86701e6bb1f6fd8a4ec5700",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 505.390667,
+  "types": [
+    "笔记填空题",
+    "单项选择题"
+  ],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part4_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 31–37\n\nComplete the notes below.\n\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "31",
+          "sourceSlot": 31,
+          "sourceSlotNumber": "31",
+          "prompt": "Organic farming is [31] ______.",
+          "answers": [
+            "sustainable"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 2,
+          "sourceNumber": "32",
+          "sourceSlot": 32,
+          "sourceSlotNumber": "32",
+          "prompt": "It can boost the [32] ______ of organic food products.",
+          "answers": [
+            "sales"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 3,
+          "sourceNumber": "33",
+          "sourceSlot": 33,
+          "sourceSlotNumber": "33",
+          "prompt": "It can save necessary [33] ______ for producing pesticides and fertilisers.",
+          "answers": [
+            "energy"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 4,
+          "sourceNumber": "34",
+          "sourceSlot": 34,
+          "sourceSlotNumber": "34",
+          "prompt": "[34] ______ which double in number may attack organic vegetables.",
+          "answers": [
+            "insects"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 5,
+          "sourceNumber": "35",
+          "sourceSlot": 35,
+          "sourceSlotNumber": "35",
+          "prompt": "Production of organic vegetables such as tomatoes and [35] ______ is 40% lower.",
+          "answers": [
+            "potatoes"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 6,
+          "sourceNumber": "36",
+          "sourceSlot": 36,
+          "sourceSlotNumber": "36",
+          "prompt": "Winter weed production is [36] ______ lower than it used to be.",
+          "answers": [
+            "10%",
+            "10 percent"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 7,
+          "sourceNumber": "37",
+          "sourceSlot": 37,
+          "sourceSlotNumber": "37",
+          "prompt": "Production of organic products for animals including organic [37] ______ keeps the same.",
+          "answers": [
+            "grass"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        }
+      ],
+      "contextHtml": "<h3>Organic Farming</h3><h4>Advantages</h4><p>Organic farming is [31] ______.</p><p>It can boost the [32] ______ of organic food products.</p><p>It can save necessary [33] ______ for producing pesticides and fertilisers.</p><h4>Comparison with traditional farming</h4><p>[34] ______ which double in number may attack organic vegetables.</p><p>Production of organic vegetables such as tomatoes and [35] ______ is 40% lower.</p><p>Winter weed production is [36] ______ lower than it used to be.</p><p>Production of organic products for animals including organic [37] ______ keeps the same.</p>",
+      "id": "g1"
+    },
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单项选择题",
+      "instruction": "Questions 38–40\n\nChoose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "id": 8,
+          "sourceNumber": "38",
+          "sourceSlot": 38,
+          "sourceSlotNumber": "38",
+          "prompt": "What happened to organic farming in India?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "Yields increased."
+            },
+            {
+              "value": "B",
+              "text": "Farmers were reluctant to accept it."
+            },
+            {
+              "value": "C",
+              "text": "Farmers could apply it successfully by following instructions."
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "sourceNumber": "39",
+          "sourceSlot": 39,
+          "sourceSlotNumber": "39",
+          "prompt": "Conclusion in an international organic farming review focuses on",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "whether people are interested in organic farming."
+            },
+            {
+              "value": "B",
+              "text": "comparing different methods of organic farming in different countries."
+            },
+            {
+              "value": "C",
+              "text": "whether organic farming is beneficial to wildlife."
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "sourceNumber": "40",
+          "sourceSlot": 40,
+          "sourceSlotNumber": "40",
+          "prompt": "According to the speaker, what is the main advantage of organic farming?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "It depends on consumers."
+            },
+            {
+              "value": "B",
+              "text": "It can produce food of more nutritional value."
+            },
+            {
+              "value": "C",
+              "text": "It can protect the environment."
+            }
+          ]
+        }
+      ],
+      "id": "g2"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t4p4-01.webp\" alt=\"Test 4 Part 4 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t4p4-02.webp\" alt=\"Test 4 Part 4 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t4p4-03.webp\" alt=\"Test 4 Part 4 英文听力原文，第 3 页\"></p>",
+  "sourceTranscriptPages": [
+    148,
+    149,
+    150
+  ]
+}

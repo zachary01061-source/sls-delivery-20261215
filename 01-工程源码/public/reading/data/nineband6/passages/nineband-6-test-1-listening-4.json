@@ -1,0 +1,186 @@
+{
+  "id": "nineband-6-test-1-listening-4",
+  "title": "九分达人听力6 · Test 1 · Part 4 · Nanotechnology and Its Applications",
+  "titleCn": "九分达人听力6 · Test 1 · Part 4",
+  "subject": "listening",
+  "part": 4,
+  "duration": 561,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 1,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 1,
+    "part": 4
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    23
+  ],
+  "sourcePrintedPages": [
+    7
+  ],
+  "sourceAnswerPage": 202,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t1p4.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 440.2345,
+    "sizeBytes": 10575316,
+    "sha256": "5f6ac56782832cf0b396a19416016ddfcaead07775c42164cc42d8e26eaf194e",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 440.2345,
+  "types": [
+    "笔记填空题"
+  ],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part4_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 31–40\n\nComplete the notes below.\n\nWrite ONE WORD ONLY for each answer.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "31",
+          "sourceSlot": 31,
+          "sourceSlotNumber": "31",
+          "prompt": "The development in nanotechnology is the result of a new type of [31] ______.",
+          "answers": [
+            "microscope"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 2,
+          "sourceNumber": "32",
+          "sourceSlot": 32,
+          "sourceSlotNumber": "32",
+          "prompt": "People are worried that nanotech products are [32] ______.",
+          "answers": [
+            "unnatural"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 3,
+          "sourceNumber": "33",
+          "sourceSlot": 33,
+          "sourceSlotNumber": "33",
+          "prompt": "The availability of [33] ______ in our diet (e.g. in potatoes) is greatly improved.",
+          "answers": [
+            "iron"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 4,
+          "sourceNumber": "34",
+          "sourceSlot": 34,
+          "sourceSlotNumber": "34",
+          "prompt": "The packaging cost of [34] ______ is particularly reduced.",
+          "answers": [
+            "chocolate"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 5,
+          "sourceNumber": "35",
+          "sourceSlot": 35,
+          "sourceSlotNumber": "35",
+          "prompt": "Nanotechnology can increase the [35] ______ of food.",
+          "answers": [
+            "flavour",
+            "flavor"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceNumber": "36",
+          "sourceSlot": 36,
+          "sourceSlotNumber": "36",
+          "prompt": "The efficiency of [36] ______ is increased.",
+          "answers": [
+            "fertilisers",
+            "fertilizers"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceNumber": "37",
+          "sourceSlot": 37,
+          "sourceSlotNumber": "37",
+          "prompt": "Nanotubes allow more [37] ______ to enter veins.",
+          "answers": [
+            "drugs"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 8,
+          "sourceNumber": "38",
+          "sourceSlot": 38,
+          "sourceSlotNumber": "38",
+          "prompt": "As the most popular material, [38] ______ is used to kill bacteria.",
+          "answers": [
+            "silver"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 9,
+          "sourceNumber": "39",
+          "sourceSlot": 39,
+          "sourceSlotNumber": "39",
+          "prompt": "Nanotechnology is also helpful in [39] ______ loss programs.",
+          "answers": [
+            "weight"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 10,
+          "sourceNumber": "40",
+          "sourceSlot": 40,
+          "sourceSlotNumber": "40",
+          "prompt": "Nanoparticles protect skin from the [40] ______ and help to improve the ability against aging.",
+          "answers": [
+            "sun"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        }
+      ],
+      "contextHtml": "<h3>Nanotechnology and Its Applications</h3><h4>About Nanotechnology</h4><p>It is a study on the scale of nanometre.</p><p>The development in nanotechnology is the result of a new type of [31] ______.</p><p>People are worried that nanotech products are [32] ______.</p><h4>Food and Household</h4><p>The availability of [33] ______ in our diet (e.g. in potatoes) is greatly improved.</p><p>The packaging cost of [34] ______ is particularly reduced.</p><p>Nanotechnology can increase the [35] ______ of food.</p><p>Nanotechnology can be used to make new types of furniture.</p><h4>Agriculture</h4><p>The efficiency of [36] ______ is increased.</p><h4>Health and Medicine</h4><p>Nanotubes allow more [37] ______ to enter veins.</p><p>As the most popular material, [38] ______ is used to kill bacteria.</p><p>Nanotechnology is also helpful in [39] ______ loss programs.</p><h4>Cosmetics</h4><p>Nanoparticles protect skin from the [40] ______ and help to improve the ability against aging.</p><p>Nanotechnology helps to deliver effective elements to the skin.</p>",
+      "id": "g1"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t1p4-01.webp\" alt=\"Test 1 Part 4 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t1p4-02.webp\" alt=\"Test 1 Part 4 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t1p4-03.webp\" alt=\"Test 1 Part 4 英文听力原文，第 3 页\"></p>",
+  "sourceTranscriptPages": [
+    76,
+    77,
+    78
+  ]
+}

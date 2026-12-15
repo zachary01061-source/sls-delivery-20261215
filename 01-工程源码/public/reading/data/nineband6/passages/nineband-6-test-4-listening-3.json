@@ -1,0 +1,554 @@
+{
+  "id": "nineband-6-test-4-listening-3",
+  "title": "九分达人听力6 · Test 4 · Part 3 · Talking About the Job Market for Graduates",
+  "titleCn": "九分达人听力6 · Test 4 · Part 3",
+  "subject": "listening",
+  "part": 3,
+  "duration": 608,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 4,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 4,
+    "part": 3
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    40,
+    41
+  ],
+  "sourcePrintedPages": [
+    24,
+    25
+  ],
+  "sourceAnswerPage": 205,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t4p3.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 487.862667,
+    "sizeBytes": 11720407,
+    "sha256": "9636ec8dd9aed39e3c28056c4bdfca0b08f58272721ddd4d4be219ee01959179",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 487.862667,
+  "types": [
+    "多项选择题",
+    "笔记填空题"
+  ],
+  "groups": [
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多项选择题",
+      "instruction": "Questions 21–22\n\nChoose TWO letters, A–E.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "21",
+          "sourceSlot": 21,
+          "sourceSlotNumber": "21",
+          "prompt": "Which TWO aspects should people just graduating from secondary schools emphasise?",
+          "answers": [
+            "A",
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "degree of motivation"
+            },
+            {
+              "value": "B",
+              "text": "practical experience"
+            },
+            {
+              "value": "C",
+              "text": "eagerness to learn"
+            },
+            {
+              "value": "D",
+              "text": "educational qualifications"
+            },
+            {
+              "value": "E",
+              "text": "other areas of interests outside work"
+            }
+          ],
+          "setId": "jfd6-t4-p3-q21-22",
+          "blockId": "jfd6-t4-p3-q21-22"
+        },
+        {
+          "id": 2,
+          "sourceNumber": "22",
+          "sourceSlot": 22,
+          "sourceSlotNumber": "22",
+          "prompt": "Which TWO aspects should people just graduating from secondary schools emphasise?",
+          "answers": [
+            "A",
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "degree of motivation"
+            },
+            {
+              "value": "B",
+              "text": "practical experience"
+            },
+            {
+              "value": "C",
+              "text": "eagerness to learn"
+            },
+            {
+              "value": "D",
+              "text": "educational qualifications"
+            },
+            {
+              "value": "E",
+              "text": "other areas of interests outside work"
+            }
+          ],
+          "setId": "jfd6-t4-p3-q21-22",
+          "blockId": "jfd6-t4-p3-q21-22"
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "degree of motivation"
+        },
+        {
+          "value": "B",
+          "text": "practical experience"
+        },
+        {
+          "value": "C",
+          "text": "eagerness to learn"
+        },
+        {
+          "value": "D",
+          "text": "educational qualifications"
+        },
+        {
+          "value": "E",
+          "text": "other areas of interests outside work"
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多项选择题",
+      "instruction": "Questions 23–24\n\nChoose TWO letters, A–E.",
+      "questions": [
+        {
+          "id": 3,
+          "sourceNumber": "23",
+          "sourceSlot": 23,
+          "sourceSlotNumber": "23",
+          "prompt": "Which TWO of the following are mentioned about women who returned to work after raising children?",
+          "answers": [
+            "C",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "They have limited working time."
+            },
+            {
+              "value": "B",
+              "text": "They are more expensive to retrain."
+            },
+            {
+              "value": "C",
+              "text": "They are very mature."
+            },
+            {
+              "value": "D",
+              "text": "They lack confidence."
+            },
+            {
+              "value": "E",
+              "text": "They have difficulty in re-adjusting to work."
+            }
+          ],
+          "setId": "jfd6-t4-p3-q23-24",
+          "blockId": "jfd6-t4-p3-q23-24"
+        },
+        {
+          "id": 4,
+          "sourceNumber": "24",
+          "sourceSlot": 24,
+          "sourceSlotNumber": "24",
+          "prompt": "Which TWO of the following are mentioned about women who returned to work after raising children?",
+          "answers": [
+            "C",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "They have limited working time."
+            },
+            {
+              "value": "B",
+              "text": "They are more expensive to retrain."
+            },
+            {
+              "value": "C",
+              "text": "They are very mature."
+            },
+            {
+              "value": "D",
+              "text": "They lack confidence."
+            },
+            {
+              "value": "E",
+              "text": "They have difficulty in re-adjusting to work."
+            }
+          ],
+          "setId": "jfd6-t4-p3-q23-24",
+          "blockId": "jfd6-t4-p3-q23-24"
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "They have limited working time."
+        },
+        {
+          "value": "B",
+          "text": "They are more expensive to retrain."
+        },
+        {
+          "value": "C",
+          "text": "They are very mature."
+        },
+        {
+          "value": "D",
+          "text": "They lack confidence."
+        },
+        {
+          "value": "E",
+          "text": "They have difficulty in re-adjusting to work."
+        }
+      ],
+      "id": "g2"
+    },
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多项选择题",
+      "instruction": "Questions 25–26\n\nChoose TWO letters, A–E.",
+      "questions": [
+        {
+          "id": 5,
+          "sourceNumber": "25",
+          "sourceSlot": 25,
+          "sourceSlotNumber": "25",
+          "prompt": "Which TWO types of people do employers always avoid hiring?",
+          "answers": [
+            "C",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "people who have worked for a rival company"
+            },
+            {
+              "value": "B",
+              "text": "people who have worked for their previous company for a long time"
+            },
+            {
+              "value": "C",
+              "text": "people who were sacked by a previous company"
+            },
+            {
+              "value": "D",
+              "text": "people who have been unemployed for a long time"
+            },
+            {
+              "value": "E",
+              "text": "people who quit their job because it was unsuitable"
+            }
+          ],
+          "setId": "jfd6-t4-p3-q25-26",
+          "blockId": "jfd6-t4-p3-q25-26"
+        },
+        {
+          "id": 6,
+          "sourceNumber": "26",
+          "sourceSlot": 26,
+          "sourceSlotNumber": "26",
+          "prompt": "Which TWO types of people do employers always avoid hiring?",
+          "answers": [
+            "C",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "people who have worked for a rival company"
+            },
+            {
+              "value": "B",
+              "text": "people who have worked for their previous company for a long time"
+            },
+            {
+              "value": "C",
+              "text": "people who were sacked by a previous company"
+            },
+            {
+              "value": "D",
+              "text": "people who have been unemployed for a long time"
+            },
+            {
+              "value": "E",
+              "text": "people who quit their job because it was unsuitable"
+            }
+          ],
+          "setId": "jfd6-t4-p3-q25-26",
+          "blockId": "jfd6-t4-p3-q25-26"
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "people who have worked for a rival company"
+        },
+        {
+          "value": "B",
+          "text": "people who have worked for their previous company for a long time"
+        },
+        {
+          "value": "C",
+          "text": "people who were sacked by a previous company"
+        },
+        {
+          "value": "D",
+          "text": "people who have been unemployed for a long time"
+        },
+        {
+          "value": "E",
+          "text": "people who quit their job because it was unsuitable"
+        }
+      ],
+      "id": "g3"
+    },
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多项选择题",
+      "instruction": "Questions 27–29\n\nChoose THREE letters, A–G.",
+      "questions": [
+        {
+          "id": 7,
+          "sourceNumber": "27",
+          "sourceSlot": 27,
+          "sourceSlotNumber": "27",
+          "prompt": "Which THREE factors are mentioned as reasons why people avoid hiring retrenched workers?",
+          "answers": [
+            "A",
+            "C",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "lack of experience relevant to new industries"
+            },
+            {
+              "value": "B",
+              "text": "higher costs of employment"
+            },
+            {
+              "value": "C",
+              "text": "comparatively old age"
+            },
+            {
+              "value": "D",
+              "text": "lack of work experience"
+            },
+            {
+              "value": "E",
+              "text": "the difficulty of retraining"
+            },
+            {
+              "value": "F",
+              "text": "the reputation of the previous company"
+            },
+            {
+              "value": "G",
+              "text": "previous skills which are useless"
+            }
+          ],
+          "setId": "jfd6-t4-p3-q27-29",
+          "blockId": "jfd6-t4-p3-q27-29"
+        },
+        {
+          "id": 8,
+          "sourceNumber": "28",
+          "sourceSlot": 28,
+          "sourceSlotNumber": "28",
+          "prompt": "Which THREE factors are mentioned as reasons why people avoid hiring retrenched workers?",
+          "answers": [
+            "A",
+            "C",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "lack of experience relevant to new industries"
+            },
+            {
+              "value": "B",
+              "text": "higher costs of employment"
+            },
+            {
+              "value": "C",
+              "text": "comparatively old age"
+            },
+            {
+              "value": "D",
+              "text": "lack of work experience"
+            },
+            {
+              "value": "E",
+              "text": "the difficulty of retraining"
+            },
+            {
+              "value": "F",
+              "text": "the reputation of the previous company"
+            },
+            {
+              "value": "G",
+              "text": "previous skills which are useless"
+            }
+          ],
+          "setId": "jfd6-t4-p3-q27-29",
+          "blockId": "jfd6-t4-p3-q27-29"
+        },
+        {
+          "id": 9,
+          "sourceNumber": "29",
+          "sourceSlot": 29,
+          "sourceSlotNumber": "29",
+          "prompt": "Which THREE factors are mentioned as reasons why people avoid hiring retrenched workers?",
+          "answers": [
+            "A",
+            "C",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "lack of experience relevant to new industries"
+            },
+            {
+              "value": "B",
+              "text": "higher costs of employment"
+            },
+            {
+              "value": "C",
+              "text": "comparatively old age"
+            },
+            {
+              "value": "D",
+              "text": "lack of work experience"
+            },
+            {
+              "value": "E",
+              "text": "the difficulty of retraining"
+            },
+            {
+              "value": "F",
+              "text": "the reputation of the previous company"
+            },
+            {
+              "value": "G",
+              "text": "previous skills which are useless"
+            }
+          ],
+          "setId": "jfd6-t4-p3-q27-29",
+          "blockId": "jfd6-t4-p3-q27-29"
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "lack of experience relevant to new industries"
+        },
+        {
+          "value": "B",
+          "text": "higher costs of employment"
+        },
+        {
+          "value": "C",
+          "text": "comparatively old age"
+        },
+        {
+          "value": "D",
+          "text": "lack of work experience"
+        },
+        {
+          "value": "E",
+          "text": "the difficulty of retraining"
+        },
+        {
+          "value": "F",
+          "text": "the reputation of the previous company"
+        },
+        {
+          "value": "G",
+          "text": "previous skills which are useless"
+        }
+      ],
+      "id": "g4"
+    },
+    {
+      "type": "text",
+      "sourceType": "text",
+      "label": "笔记填空题",
+      "instruction": "Question 30\n\nComplete the notes below.\n\nWrite ONE WORD ONLY for the answer.",
+      "questions": [
+        {
+          "id": 10,
+          "sourceNumber": "30",
+          "sourceSlot": 30,
+          "sourceSlotNumber": "30",
+          "prompt": "applicants’ inappropriate [30] ______ and appearance",
+          "answers": [
+            "clothes"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        }
+      ],
+      "contextHtml": "<h3>Reasons for rejection during the application process</h3><p>unsuitable experience and skills</p><p>applicants’ inappropriate [30] ______ and appearance</p><p>poor social skills</p>",
+      "id": "g5"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t4p3-01.webp\" alt=\"Test 4 Part 3 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t4p3-02.webp\" alt=\"Test 4 Part 3 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t4p3-03.webp\" alt=\"Test 4 Part 3 英文听力原文，第 3 页\"></p><p><img src=\"assets/nineband6/transcript-t4p3-04.webp\" alt=\"Test 4 Part 3 英文听力原文，第 4 页\"></p>",
+  "sourceTranscriptPages": [
+    141,
+    142,
+    143,
+    144
+  ]
+}

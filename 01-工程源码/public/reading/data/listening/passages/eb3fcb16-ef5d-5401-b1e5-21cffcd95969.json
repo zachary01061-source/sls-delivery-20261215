@@ -1,0 +1,176 @@
+{
+  "id": "eb3fcb16-ef5d-5401-b1e5-21cffcd95969",
+  "title": "九分达人听力7 · Test 6 · Part 1 · Enquiry about Childcare Centre",
+  "titleCn": "九分达人听力7 · Test 6 · Part 1",
+  "subject": "listening",
+  "part": 1,
+  "duration": 589,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 6,
+    "part": 1
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    44
+  ],
+  "sourcePrintedPages": [
+    35
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part1_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 1–10\n\nComplete the notes below.\n\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "contextHtml": "<h3>Enquiry about Childcare Centre</h3><h4>About the Fees</h4><ul><li>For short-day caring: $[1] ______ for children under 2 years old.</li><li>Meals aren’t included.</li><li>There are [2] ______ hours of free caring (one week).</li></ul><h4>About the Centre</h4><ul><li>The centre has its own playground and offers outdoor [3] ______.</li><li>Teachers in the centre have experience in [4] ______ teaching.</li><li>Like other centres, it has a weekly [5] ______.</li><li>The earliest month child can join is [6] ______.</li></ul><h4>About the Staff</h4><ul><li>For some activities, the staff need to bring [7] ______, sunglasses and sun cream.</li><li>They also should bring a [8] ______ for each child.</li><li>All staff have to provide a medical [9] ______ from the doctor.</li></ul><h4>Contact Details</h4><ul><li>Address: No. 75, [10] ______ Avenue, Walkley</li><li>Phone number: 4789 6354</li></ul>",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 1,
+          "sourceNumber": "1",
+          "sourceSlotNumber": "1",
+          "prompt": "For short-day caring: $[1] ______ for children under 2 years old.",
+          "answers": [
+            "37.50"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 2,
+          "sourceSlot": 2,
+          "sourceNumber": "2",
+          "sourceSlotNumber": "2",
+          "prompt": "There are [2] ______ hours of free caring (one week).",
+          "answers": [
+            "20"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 3,
+          "sourceSlot": 3,
+          "sourceNumber": "3",
+          "sourceSlotNumber": "3",
+          "prompt": "The centre has its own playground and offers outdoor [3] ______.",
+          "answers": [
+            "programmes",
+            "programs"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 4,
+          "sourceSlot": 4,
+          "sourceNumber": "4",
+          "sourceSlotNumber": "4",
+          "prompt": "Teachers in the centre have experience in [4] ______ teaching.",
+          "answers": [
+            "primary school"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 5,
+          "sourceSlot": 5,
+          "sourceNumber": "5",
+          "sourceSlotNumber": "5",
+          "prompt": "Like other centres, it has a weekly [5] ______.",
+          "answers": [
+            "report"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 6,
+          "sourceSlot": 6,
+          "sourceNumber": "6",
+          "sourceSlotNumber": "6",
+          "prompt": "The earliest month child can join is [6] ______.",
+          "answers": [
+            "September"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 7,
+          "sourceSlot": 7,
+          "sourceNumber": "7",
+          "sourceSlotNumber": "7",
+          "prompt": "For some activities, the staff need to bring [7] ______, sunglasses and sun cream.",
+          "answers": [
+            "aprons"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 8,
+          "sourceSlot": 8,
+          "sourceNumber": "8",
+          "sourceSlotNumber": "8",
+          "prompt": "They also should bring a [8] ______ for each child.",
+          "answers": [
+            "family photo"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 9,
+          "sourceSlot": 9,
+          "sourceNumber": "9",
+          "sourceSlotNumber": "9",
+          "prompt": "All staff have to provide a medical [9] ______ from the doctor.",
+          "answers": [
+            "certificate"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 10,
+          "sourceSlot": 10,
+          "sourceNumber": "10",
+          "sourceSlotNumber": "10",
+          "prompt": "Address: No. 75, [10] ______ Avenue, Walkley",
+          "answers": [
+            "Calliope"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        }
+      ],
+      "id": "g1"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-6-part-1.mp3",
+    "durationSeconds": 468.715102,
+    "sizeBytes": 7499902,
+    "sha256": "07f1307e550939dd9f5c789ecff006e805fae16a92bd34de7599d010c0c86f57",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 468.715102,
+  "types": [
+    "笔记填空题"
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "798473bd-44fb-54a1-96c5-61f2d9369037",
+  "title": "九分达人听力7 · Test 6 · Part 4 · The Effects of Digital Technology on Education",
+  "titleCn": "九分达人听力7 · Test 6 · Part 4",
+  "subject": "listening",
+  "part": 4,
+  "duration": 605,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 6,
+    "part": 4
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    48,
+    49
+  ],
+  "sourcePrintedPages": [
+    39,
+    40
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单选题",
+      "instruction": "Questions 31–33\n\nChoose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 31,
+          "sourceNumber": "31",
+          "sourceSlotNumber": "31",
+          "prompt": "What impact does Marc Prensky believe digital technology has had on young people?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "It has altered their thinking patterns."
+            },
+            {
+              "value": "B",
+              "text": "It has harmed their physical development."
+            },
+            {
+              "value": "C",
+              "text": "It has limited their brain capacity."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "sourceSlot": 32,
+          "sourceNumber": "32",
+          "sourceSlotNumber": "32",
+          "prompt": "“Digital immigrants” tend to access computers",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "using their native language."
+            },
+            {
+              "value": "B",
+              "text": "less efficiently than young people."
+            },
+            {
+              "value": "C",
+              "text": "for less important information."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "sourceSlot": 33,
+          "sourceNumber": "33",
+          "sourceSlotNumber": "33",
+          "prompt": "What example is given of having a “digital accent”?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "having less effective typing skills"
+            },
+            {
+              "value": "B",
+              "text": "doing things the old-fashioned way"
+            },
+            {
+              "value": "C",
+              "text": "being unable to understand instructions"
+            }
+          ]
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "matching",
+      "sourceType": "matching",
+      "label": "匹配题",
+      "instruction": "Questions 34–40\n\nWhich theorist makes each of the following points?\n\nWrite the correct letter, A, B or C, next to Questions 34–40.",
+      "heading": "Points made",
+      "options": [
+        {
+          "value": "A",
+          "text": "Allen"
+        },
+        {
+          "value": "B",
+          "text": "James"
+        },
+        {
+          "value": "C",
+          "text": "Vander"
+        }
+      ],
+      "questions": [
+        {
+          "id": 4,
+          "sourceSlot": 34,
+          "sourceNumber": "34",
+          "sourceSlotNumber": "34",
+          "prompt": "Current teaching methods don’t work.",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "id": 5,
+          "sourceSlot": 35,
+          "sourceNumber": "35",
+          "sourceSlotNumber": "35",
+          "prompt": "Many students don’t understand computers.",
+          "answers": [
+            "C"
+          ]
+        },
+        {
+          "id": 6,
+          "sourceSlot": 36,
+          "sourceNumber": "36",
+          "sourceSlotNumber": "36",
+          "prompt": "Computer technology doesn’t interest all students.",
+          "answers": [
+            "A"
+          ]
+        },
+        {
+          "id": 7,
+          "sourceSlot": 37,
+          "sourceNumber": "37",
+          "sourceSlotNumber": "37",
+          "prompt": "Students can still learn the traditional way.",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "id": 8,
+          "sourceSlot": 38,
+          "sourceNumber": "38",
+          "sourceSlotNumber": "38",
+          "prompt": "Students still need to learn research skills.",
+          "answers": [
+            "A"
+          ]
+        },
+        {
+          "id": 9,
+          "sourceSlot": 39,
+          "sourceNumber": "39",
+          "sourceSlotNumber": "39",
+          "prompt": "We should use computer games to teach.",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "id": 10,
+          "sourceSlot": 40,
+          "sourceNumber": "40",
+          "sourceSlotNumber": "40",
+          "prompt": "Computers can’t replace educators.",
+          "answers": [
+            "C"
+          ]
+        }
+      ],
+      "id": "g2"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-6-part-4.mp3",
+    "durationSeconds": 484.832653,
+    "sizeBytes": 7757783,
+    "sha256": "635857ee9e850ac0f4f7efff66d39d6dd160989e7d212b4c5f817f450442be0a",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 484.832653,
+  "types": [
+    "单选题",
+    "匹配题"
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "id": "3fb5b2c3-bcfb-5783-946f-e443eebee52b",
+  "title": "九分达人听力7 · Test 4 · Part 2 · Hobson Park in New Zealand",
+  "titleCn": "九分达人听力7 · Test 4 · Part 2",
+  "subject": "listening",
+  "part": 2,
+  "duration": 577,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 4,
+    "part": 2
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    32,
+    33
+  ],
+  "sourcePrintedPages": [
+    22,
+    23
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单选题",
+      "instruction": "Questions 11–16\n\nChoose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 11,
+          "sourceNumber": "11",
+          "sourceSlotNumber": "11",
+          "prompt": "The park was originally the site of",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "a forest."
+            },
+            {
+              "value": "B",
+              "text": "a lake."
+            },
+            {
+              "value": "C",
+              "text": "a volcano."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "sourceSlot": 12,
+          "sourceNumber": "12",
+          "sourceSlotNumber": "12",
+          "prompt": "The two chiefs met in the area to",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "trade."
+            },
+            {
+              "value": "B",
+              "text": "end the fight."
+            },
+            {
+              "value": "C",
+              "text": "celebrate their victory."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "sourceSlot": 13,
+          "sourceNumber": "13",
+          "sourceSlotNumber": "13",
+          "prompt": "The park was founded in",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "1840."
+            },
+            {
+              "value": "B",
+              "text": "1842."
+            },
+            {
+              "value": "C",
+              "text": "1942."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "sourceSlot": 14,
+          "sourceNumber": "14",
+          "sourceSlotNumber": "14",
+          "prompt": "The area used for testing is the",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "duck pond."
+            },
+            {
+              "value": "B",
+              "text": "formal gardens."
+            },
+            {
+              "value": "C",
+              "text": "iron bridge."
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "sourceSlot": 15,
+          "sourceNumber": "15",
+          "sourceSlotNumber": "15",
+          "prompt": "Who provided the artwork to the village?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "the city council"
+            },
+            {
+              "value": "B",
+              "text": "local residents"
+            },
+            {
+              "value": "C",
+              "text": "local museum"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "sourceSlot": 16,
+          "sourceNumber": "16",
+          "sourceSlotNumber": "16",
+          "prompt": "What is special about the Temperate House?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "it saves a large number of endangered New Zealand plants"
+            },
+            {
+              "value": "B",
+              "text": "it accommodates newly discovered plants"
+            },
+            {
+              "value": "C",
+              "text": "it collects plants from around the world"
+            }
+          ]
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "matching",
+      "sourceType": "map",
+      "label": "地图题",
+      "instruction": "Questions 17–20\n\nLabel the map below.\n\nWrite the correct letter, A–G, next to Questions 17–20.",
+      "heading": "Hobson Park",
+      "image": "assets/jiufendaren7/test-4-part-2-map.webp",
+      "options": [
+        {
+          "value": "A",
+          "text": "A"
+        },
+        {
+          "value": "B",
+          "text": "B"
+        },
+        {
+          "value": "C",
+          "text": "C"
+        },
+        {
+          "value": "D",
+          "text": "D"
+        },
+        {
+          "value": "E",
+          "text": "E"
+        },
+        {
+          "value": "F",
+          "text": "F"
+        },
+        {
+          "value": "G",
+          "text": "G"
+        }
+      ],
+      "questions": [
+        {
+          "id": 7,
+          "sourceSlot": 17,
+          "sourceNumber": "17",
+          "sourceSlotNumber": "17",
+          "prompt": "Plant nursery",
+          "answers": [
+            "E"
+          ]
+        },
+        {
+          "id": 8,
+          "sourceSlot": 18,
+          "sourceNumber": "18",
+          "sourceSlotNumber": "18",
+          "prompt": "Pine tree hill",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "id": 9,
+          "sourceSlot": 19,
+          "sourceNumber": "19",
+          "sourceSlotNumber": "19",
+          "prompt": "Eagle mountain",
+          "answers": [
+            "G"
+          ]
+        },
+        {
+          "id": 10,
+          "sourceSlot": 20,
+          "sourceNumber": "20",
+          "sourceSlotNumber": "20",
+          "prompt": "Food kiosk",
+          "answers": [
+            "D"
+          ]
+        }
+      ],
+      "id": "g2"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-4-part-2.mp3",
+    "durationSeconds": 456.542041,
+    "sizeBytes": 7305133,
+    "sha256": "c4c6ddca801896f3e816d79dcbac0e24cfc2c97d2e53679372dce1d08deaae63",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 456.542041,
+  "types": [
+    "单选题",
+    "地图题"
+  ]
+}

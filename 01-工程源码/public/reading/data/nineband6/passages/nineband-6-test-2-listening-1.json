@@ -1,0 +1,186 @@
+{
+  "id": "nineband-6-test-2-listening-1",
+  "title": "九分达人听力6 · Test 2 · Part 1 · Tour Booking Enquiry",
+  "titleCn": "九分达人听力6 · Test 2 · Part 1",
+  "subject": "listening",
+  "part": 1,
+  "duration": 556,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 2,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 2,
+    "part": 1
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    25
+  ],
+  "sourcePrintedPages": [
+    9
+  ],
+  "sourceAnswerPage": 203,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t2p1.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 435.93075,
+    "sizeBytes": 10473492,
+    "sha256": "166e97d58f99835c639f16d5fdfdc61a14c4ba11015572a6cb4182e3b0951add",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 435.93075,
+  "types": [
+    "笔记填空题"
+  ],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part1_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 1–10\n\nComplete the notes below.\n\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "1",
+          "sourceSlot": 1,
+          "sourceSlotNumber": "1",
+          "prompt": "Type of holiday: [1] ______",
+          "answers": [
+            "surfing"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 2,
+          "sourceNumber": "2",
+          "sourceSlot": 2,
+          "sourceSlotNumber": "2",
+          "prompt": "meal: including [2] ______",
+          "answers": [
+            "breakfast"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 3,
+          "sourceNumber": "3",
+          "sourceSlot": 3,
+          "sourceSlotNumber": "3",
+          "prompt": "facilities: a pool, a nightclub and a [3] ______",
+          "answers": [
+            "gym"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 4,
+          "sourceNumber": "4",
+          "sourceSlot": 4,
+          "sourceSlotNumber": "4",
+          "prompt": "prices: reduce from €[4] ______ to €315",
+          "answers": [
+            "360"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 5,
+          "sourceNumber": "5",
+          "sourceSlot": 5,
+          "sourceSlotNumber": "5",
+          "prompt": "stay in a [5] ______ room",
+          "answers": [
+            "shared"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 6,
+          "sourceNumber": "6",
+          "sourceSlot": 6,
+          "sourceSlotNumber": "6",
+          "prompt": "rental for one week: €[6] ______",
+          "answers": [
+            "75"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 7,
+          "sourceNumber": "7",
+          "sourceSlot": 7,
+          "sourceSlotNumber": "7",
+          "prompt": "[7] ______ cover: €30",
+          "answers": [
+            "basic"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 8,
+          "sourceNumber": "8",
+          "sourceSlot": 8,
+          "sourceSlotNumber": "8",
+          "prompt": "premier cover: €[8] ______",
+          "answers": [
+            "42.50",
+            "42.5"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 9,
+          "sourceNumber": "9",
+          "sourceSlot": 9,
+          "sourceSlotNumber": "9",
+          "prompt": "the cheapest way of going to the airport: by [9] ______",
+          "answers": [
+            "taxi"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 10,
+          "sourceNumber": "10",
+          "sourceSlot": 10,
+          "sourceSlotNumber": "10",
+          "prompt": "pay by [10] ______: no extra fee",
+          "answers": [
+            "cheque",
+            "check"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        }
+      ],
+      "contextHtml": "<h3>Tour Booking Enquiry</h3><p>Type of holiday: [1] ______</p><h4>Hotel</h4><p>meal: including [2] ______</p><p>facilities: a pool, a nightclub and a [3] ______</p><p>prices: reduce from €[4] ______ to €315</p><h4>Self-catering Apartment</h4><p>stay in a [5] ______ room</p><h4>Equipment Rental</h4><p>rental for one week: €[6] ______</p><h4>Types of Insurance</h4><p>[7] ______ cover: €30</p><p>premier cover: €[8] ______</p><h4>Transport</h4><p>the cheapest way of going to the airport: by [9] ______</p><h4>Payment Method</h4><p>pay by [10] ______: no extra fee</p>",
+      "id": "g1"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t2p1-01.webp\" alt=\"Test 2 Part 1 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t2p1-02.webp\" alt=\"Test 2 Part 1 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t2p1-03.webp\" alt=\"Test 2 Part 1 英文听力原文，第 3 页\"></p>",
+  "sourceTranscriptPages": [
+    83,
+    84,
+    85
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "id": "8dd84d24-1e63-505c-b032-777ea20d2a6f",
+  "title": "九分达人听力7 · Test 5 · Part 2 · Muna Island",
+  "titleCn": "九分达人听力7 · Test 5 · Part 2",
+  "subject": "listening",
+  "part": 2,
+  "duration": 567,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 5,
+    "part": 2
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    39,
+    40
+  ],
+  "sourcePrintedPages": [
+    29,
+    30
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单选题",
+      "instruction": "Questions 11–20\n\nChoose the correct letter, A, B or C.",
+      "heading": "Muna Island",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 11,
+          "sourceNumber": "11",
+          "sourceSlotNumber": "11",
+          "prompt": "How much should visitors tip taxi drivers on the island?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "as much as they feel right"
+            },
+            {
+              "value": "B",
+              "text": "no tip at all"
+            },
+            {
+              "value": "C",
+              "text": "10% tip"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "sourceSlot": 12,
+          "sourceNumber": "12",
+          "sourceSlotNumber": "12",
+          "prompt": "What is mentioned about the medical service on the island?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "It will be charged."
+            },
+            {
+              "value": "B",
+              "text": "Visitors should contact their insurance company."
+            },
+            {
+              "value": "C",
+              "text": "Visitors have to find the hotel doctor."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "sourceSlot": 13,
+          "sourceNumber": "13",
+          "sourceSlotNumber": "13",
+          "prompt": "The tour guide says the tap water",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "contains no mineral."
+            },
+            {
+              "value": "B",
+              "text": "is unsafe."
+            },
+            {
+              "value": "C",
+              "text": "has an unusual taste."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "sourceSlot": 14,
+          "sourceNumber": "14",
+          "sourceSlotNumber": "14",
+          "prompt": "What point is made about bottled water?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "It is expensive."
+            },
+            {
+              "value": "B",
+              "text": "The bottle is not always sealed."
+            },
+            {
+              "value": "C",
+              "text": "It isn’t sold everywhere."
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "sourceSlot": 15,
+          "sourceNumber": "15",
+          "sourceSlotNumber": "15",
+          "prompt": "What feature is mentioned about the bus on the island?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "frequent"
+            },
+            {
+              "value": "B",
+              "text": "not punctual"
+            },
+            {
+              "value": "C",
+              "text": "not comfortable"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "sourceSlot": 16,
+          "sourceNumber": "16",
+          "sourceSlotNumber": "16",
+          "prompt": "How can visitors know the destination of the bus on the island?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "find it in front of the bus"
+            },
+            {
+              "value": "B",
+              "text": "check it with the driver"
+            },
+            {
+              "value": "C",
+              "text": "find it at the bus stop"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "sourceSlot": 17,
+          "sourceNumber": "17",
+          "sourceSlotNumber": "17",
+          "prompt": "What does the tour guide advise visitors to do before renting a car?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "find a taxi company"
+            },
+            {
+              "value": "B",
+              "text": "go to the hotel reception"
+            },
+            {
+              "value": "C",
+              "text": "compare the price in advance"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "sourceSlot": 18,
+          "sourceNumber": "18",
+          "sourceSlotNumber": "18",
+          "prompt": "When they rent a car, it’s important for visitors to know",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "the mileage is limited."
+            },
+            {
+              "value": "B",
+              "text": "what is included in the price."
+            },
+            {
+              "value": "C",
+              "text": "fuel is included in the price."
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "sourceSlot": 19,
+          "sourceNumber": "19",
+          "sourceSlotNumber": "19",
+          "prompt": "How can visitors find a taxi easily?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "call the taxi company"
+            },
+            {
+              "value": "B",
+              "text": "look for a taxi in advance"
+            },
+            {
+              "value": "C",
+              "text": "stop a taxi on the street"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "sourceSlot": 20,
+          "sourceNumber": "20",
+          "sourceSlotNumber": "20",
+          "prompt": "What is suggested by the tour guide about the taxi fee?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "make sure no extra money is asked"
+            },
+            {
+              "value": "B",
+              "text": "check what is included in the fee"
+            },
+            {
+              "value": "C",
+              "text": "agree the price with the driver in advance"
+            }
+          ]
+        }
+      ],
+      "id": "g1"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-5-part-2.mp3",
+    "durationSeconds": 446.275918,
+    "sizeBytes": 7140875,
+    "sha256": "5a1793012475017e64114917924fe344312b510cf9a4547d0426fc4f35b3e410",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 446.275918,
+  "types": [
+    "单选题"
+  ]
+}

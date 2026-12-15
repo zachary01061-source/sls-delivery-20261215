@@ -1,0 +1,200 @@
+{
+  "id": "9d6036b0-767e-5c30-8cdc-803ae5366d6d",
+  "title": "九分达人听力7 · Test 5 · Part 3 · Possible Course Change",
+  "titleCn": "九分达人听力7 · Test 5 · Part 3",
+  "subject": "listening",
+  "part": 3,
+  "duration": 545,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 5,
+    "part": 3
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    41
+  ],
+  "sourcePrintedPages": [
+    31
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "text",
+      "label": "笔记填空题",
+      "instruction": "Questions 21–24\n\nComplete the notes below.\n\nWrite NO MORE THAN THREE WORDS for each answer.",
+      "contextHtml": "<h3>Possible Course Change</h3><p>Name of student: Sally Layman</p><p>Current course: [21] ______</p><p>Time started: [22] ______</p><p>Courses interested in: 1st choice [23] ______<br>2nd choice [24] ______</p>",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 21,
+          "sourceNumber": "21",
+          "sourceSlotNumber": "21",
+          "prompt": "Current course: [21] ______",
+          "answers": [
+            "Economic History"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 2,
+          "sourceSlot": 22,
+          "sourceNumber": "22",
+          "sourceSlotNumber": "22",
+          "prompt": "Time started: [22] ______",
+          "answers": [
+            "last September"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 3,
+          "sourceSlot": 23,
+          "sourceNumber": "23",
+          "sourceSlotNumber": "23",
+          "prompt": "Courses interested in: 1st choice [23] ______",
+          "answers": [
+            "Politics"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 4,
+          "sourceSlot": 24,
+          "sourceNumber": "24",
+          "sourceSlotNumber": "24",
+          "prompt": "Courses interested in: 2nd choice [24] ______",
+          "answers": [
+            "Philosophy"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "text",
+      "sourceType": "table_fill",
+      "label": "表格填空题",
+      "instruction": "Questions 25–28\n\nComplete the table below.\n\nWrite NO MORE THAN THREE WORDS for each answer.",
+      "contextHtml": "<table><thead><tr><th>Problem</th><th>Strategies tried</th><th>Further strategies suggested</th></tr></thead><tbody><tr><td>Find [25] ______</td><td>Recording the lectures</td><td>Join other students in a [26] ______</td></tr><tr><td>[27] ______</td><td>Talking to the tutor</td><td>Arrange meetings in advance</td></tr><tr><td>Bad assignment</td><td>More background reading</td><td>[28] ______</td></tr></tbody></table>",
+      "questions": [
+        {
+          "id": 5,
+          "sourceSlot": 25,
+          "sourceNumber": "25",
+          "sourceSlotNumber": "25",
+          "prompt": "Problem: Find [25] ______",
+          "answers": [
+            "lectures difficult",
+            "lectures are difficult"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceSlot": 26,
+          "sourceNumber": "26",
+          "sourceSlotNumber": "26",
+          "prompt": "Further strategies suggested: Join other students in a [26] ______",
+          "answers": [
+            "discussion group"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceSlot": 27,
+          "sourceNumber": "27",
+          "sourceSlotNumber": "27",
+          "prompt": "Problem: [27] ______",
+          "answers": [
+            "aren't enough tutorials",
+            "not enough tutorials"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 8,
+          "sourceSlot": 28,
+          "sourceNumber": "28",
+          "sourceSlotNumber": "28",
+          "prompt": "Further strategies suggested for bad assignment: [28] ______",
+          "answers": [
+            "visit student services"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        }
+      ],
+      "id": "g2"
+    },
+    {
+      "type": "text",
+      "sourceType": "text",
+      "label": "笔记填空题",
+      "instruction": "Questions 29–30\n\nComplete the notes below.\n\nWrite NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+      "contextHtml": "<p>Date for next meeting: [29] ______ at 3.30 p.m.</p><p>Meet with: [30] ______</p>",
+      "questions": [
+        {
+          "id": 9,
+          "sourceSlot": 29,
+          "sourceNumber": "29",
+          "sourceSlotNumber": "29",
+          "prompt": "Date for next meeting: [29] ______ at 3.30 p.m.",
+          "answers": [
+            "17 February",
+            "17th February"
+          ],
+          "maxWords": 3,
+          "allowNumber": true
+        },
+        {
+          "id": 10,
+          "sourceSlot": 30,
+          "sourceNumber": "30",
+          "sourceSlotNumber": "30",
+          "prompt": "Meet with: [30] ______",
+          "answers": [
+            "senior adviser",
+            "senior advisor"
+          ],
+          "maxWords": 3,
+          "allowNumber": true
+        }
+      ],
+      "id": "g3"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-5-part-3.mp3",
+    "durationSeconds": 424.724898,
+    "sizeBytes": 6796059,
+    "sha256": "13d09acbabb6241b6f01538715b13290bf11d8ac5188b501f9a68149f8d97589",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 424.724898,
+  "types": [
+    "笔记填空题",
+    "表格填空题"
+  ]
+}

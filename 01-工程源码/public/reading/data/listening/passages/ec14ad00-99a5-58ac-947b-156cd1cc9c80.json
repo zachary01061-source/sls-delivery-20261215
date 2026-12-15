@@ -1,0 +1,195 @@
+{
+  "id": "ec14ad00-99a5-58ac-947b-156cd1cc9c80",
+  "title": "九分达人听力7 · Test 5 · Part 4 · Earth-sheltered Housing",
+  "titleCn": "九分达人听力7 · Test 5 · Part 4",
+  "subject": "listening",
+  "part": 4,
+  "duration": 612,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 5,
+    "part": 4
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    42,
+    43
+  ],
+  "sourcePrintedPages": [
+    32,
+    33
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part4_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 31–36\n\nComplete the notes below.\n\nWrite NO MORE THAN TWO WORDS for each answer.",
+      "contextHtml": "<h3>Earth-sheltered Housing</h3><h4>Advantages</h4><ul><li>Has a [31] ______ on the environment</li><li>Increased use of energy-efficient [32] ______ technologies</li><li>Can have a very long [33] ______</li><li>Easy to maintain</li><li>No noise from the [34] ______ outside (a big problem in many conventional homes)</li><li>Health benefits from advanced methods of [35] ______</li></ul><h4>Earth-sheltered housing in the UK</h4><ul><li>No longer difficult to get planning permission</li><li>More likely to get approval for development in [36] ______ areas</li><li>May replace mobile homes on the coast</li></ul>",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 31,
+          "sourceNumber": "31",
+          "sourceSlotNumber": "31",
+          "prompt": "Has a [31] ______ on the environment",
+          "answers": [
+            "low impact"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 2,
+          "sourceSlot": 32,
+          "sourceNumber": "32",
+          "sourceSlotNumber": "32",
+          "prompt": "Increased use of energy-efficient [32] ______ technologies",
+          "answers": [
+            "alternative"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 3,
+          "sourceSlot": 33,
+          "sourceNumber": "33",
+          "sourceSlotNumber": "33",
+          "prompt": "Can have a very long [33] ______",
+          "answers": [
+            "lifespan"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 4,
+          "sourceSlot": 34,
+          "sourceNumber": "34",
+          "sourceSlotNumber": "34",
+          "prompt": "No noise from the [34] ______ outside (a big problem in many conventional homes)",
+          "answers": [
+            "traffic"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 5,
+          "sourceSlot": 35,
+          "sourceNumber": "35",
+          "sourceSlotNumber": "35",
+          "prompt": "Health benefits from advanced methods of [35] ______",
+          "answers": [
+            "ventilation",
+            "ventilation systems"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceSlot": 36,
+          "sourceNumber": "36",
+          "sourceSlotNumber": "36",
+          "prompt": "More likely to get approval for development in [36] ______ areas",
+          "answers": [
+            "conservation"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "matching",
+      "sourceType": "matching",
+      "label": "匹配题",
+      "instruction": "Questions 37–40\n\nWhich UK projects have the following features?\n\nWrite the correct letter, A, B or C, next to Questions 37–40.",
+      "heading": "Features",
+      "options": [
+        {
+          "value": "A",
+          "text": "Mole Manor"
+        },
+        {
+          "value": "B",
+          "text": "Hockerton"
+        },
+        {
+          "value": "C",
+          "text": "both Mole Manor and Hockerton"
+        }
+      ],
+      "questions": [
+        {
+          "id": 7,
+          "sourceSlot": 37,
+          "sourceNumber": "37",
+          "sourceSlotNumber": "37",
+          "prompt": "favourable reaction",
+          "answers": [
+            "C"
+          ]
+        },
+        {
+          "id": 8,
+          "sourceSlot": 38,
+          "sourceNumber": "38",
+          "sourceSlotNumber": "38",
+          "prompt": "self-sufficiency in energy",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "id": 9,
+          "sourceSlot": 39,
+          "sourceNumber": "39",
+          "sourceSlotNumber": "39",
+          "prompt": "low building costs",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "id": 10,
+          "sourceSlot": 40,
+          "sourceNumber": "40",
+          "sourceSlotNumber": "40",
+          "prompt": "luxurious accommodating",
+          "answers": [
+            "A"
+          ]
+        }
+      ],
+      "id": "g2"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-5-part-4.mp3",
+    "durationSeconds": 491.598367,
+    "sizeBytes": 7866034,
+    "sha256": "985d896080ff290c27bdd46e7b45d0a0713a1c1505cde2d7ff648a44117d1ed7",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 491.598367,
+  "types": [
+    "笔记填空题",
+    "匹配题"
+  ]
+}

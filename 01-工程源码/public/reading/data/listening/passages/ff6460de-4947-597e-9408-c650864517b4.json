@@ -1,0 +1,290 @@
+{
+  "id": "ff6460de-4947-597e-9408-c650864517b4",
+  "title": "九分达人听力7 · Test 1 · Part 2 · Cycling Trip",
+  "titleCn": "九分达人听力7 · Test 1 · Part 2",
+  "subject": "listening",
+  "part": 2,
+  "duration": 566,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 1,
+    "part": 2
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    13,
+    14
+  ],
+  "sourcePrintedPages": [
+    2,
+    3
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "matching",
+      "sourceType": "map",
+      "label": "地图题",
+      "instruction": "Questions 11–14\n\nLabel the map below.\n\nWrite the correct letter, A–I, next to Questions 11–14.",
+      "heading": "The Elmsden Way",
+      "image": "assets/jiufendaren7/test-1-part-2-map.webp",
+      "options": [
+        {
+          "value": "A",
+          "text": "A"
+        },
+        {
+          "value": "B",
+          "text": "B"
+        },
+        {
+          "value": "C",
+          "text": "C"
+        },
+        {
+          "value": "D",
+          "text": "D"
+        },
+        {
+          "value": "E",
+          "text": "E"
+        },
+        {
+          "value": "F",
+          "text": "F"
+        },
+        {
+          "value": "G",
+          "text": "G"
+        },
+        {
+          "value": "H",
+          "text": "H"
+        },
+        {
+          "value": "I",
+          "text": "I"
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 11,
+          "sourceNumber": "11",
+          "sourceSlotNumber": "11",
+          "prompt": "rocks",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "id": 2,
+          "sourceSlot": 12,
+          "sourceNumber": "12",
+          "sourceSlotNumber": "12",
+          "prompt": "Corley nature reserve",
+          "answers": [
+            "E"
+          ]
+        },
+        {
+          "id": 3,
+          "sourceSlot": 13,
+          "sourceNumber": "13",
+          "sourceSlotNumber": "13",
+          "prompt": "Ashington china factory",
+          "answers": [
+            "F"
+          ]
+        },
+        {
+          "id": 4,
+          "sourceSlot": 14,
+          "sourceNumber": "14",
+          "sourceSlotNumber": "14",
+          "prompt": "Langton forest",
+          "answers": [
+            "I"
+          ]
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单选题",
+      "instruction": "Questions 15–20\n\nChoose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "id": 5,
+          "sourceSlot": 15,
+          "sourceNumber": "15",
+          "sourceSlotNumber": "15",
+          "prompt": "What warning does the speaker give about cycling on the Elmsden Way?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "The roads usually have heavy traffic."
+            },
+            {
+              "value": "B",
+              "text": "Bad weather can cause problems."
+            },
+            {
+              "value": "C",
+              "text": "There may be animals on the cycle path."
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "sourceSlot": 16,
+          "sourceNumber": "16",
+          "sourceSlotNumber": "16",
+          "prompt": "What does the speaker say about Elmsden Station?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "It is a very busy station."
+            },
+            {
+              "value": "B",
+              "text": "It has been modernized."
+            },
+            {
+              "value": "C",
+              "text": "It reopened recently."
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "sourceSlot": 17,
+          "sourceNumber": "17",
+          "sourceSlotNumber": "17",
+          "prompt": "In the Visitors’ Centre, people can",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "hire a bicycle."
+            },
+            {
+              "value": "B",
+              "text": "buy refreshments."
+            },
+            {
+              "value": "C",
+              "text": "learn about local history."
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "sourceSlot": 18,
+          "sourceNumber": "18",
+          "sourceSlotNumber": "18",
+          "prompt": "If cyclists want to travel between Elmsden and Langton by train,",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "they need to book in advance."
+            },
+            {
+              "value": "B",
+              "text": "they have to travel at the weekend."
+            },
+            {
+              "value": "C",
+              "text": "they must pay an additional charge for their bicycle."
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "sourceSlot": 19,
+          "sourceNumber": "19",
+          "sourceSlotNumber": "19",
+          "prompt": "What warning does the speaker give about walking to the River Elm?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "It can take a long time to get back."
+            },
+            {
+              "value": "B",
+              "text": "There is nowhere to leave bicycles."
+            },
+            {
+              "value": "C",
+              "text": "The waterfall is inaccessible on foot."
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "sourceSlot": 20,
+          "sourceNumber": "20",
+          "sourceSlotNumber": "20",
+          "prompt": "To find out about other cycle paths in the region, you can",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "look in the local newspaper."
+            },
+            {
+              "value": "B",
+              "text": "check the radio station website."
+            },
+            {
+              "value": "C",
+              "text": "ring up the national cycle network."
+            }
+          ]
+        }
+      ],
+      "id": "g2"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-1-part-2.mp3",
+    "durationSeconds": 445.779592,
+    "sizeBytes": 7132934,
+    "sha256": "ae8acb2e949a407c589e7702c7f7199f731fd05d4acc50db18dee5cf7b6b4266",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 445.779592,
+  "types": [
+    "地图题",
+    "单选题"
+  ]
+}

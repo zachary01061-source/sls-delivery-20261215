@@ -1,0 +1,184 @@
+{
+  "id": "nineband-6-test-2-listening-4",
+  "title": "九分达人听力6 · Test 2 · Part 4 · Research on Birds in Australia",
+  "titleCn": "九分达人听力6 · Test 2 · Part 4",
+  "subject": "listening",
+  "part": 4,
+  "duration": 607,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 2,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 2,
+    "part": 4
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    30
+  ],
+  "sourcePrintedPages": [
+    14
+  ],
+  "sourceAnswerPage": 203,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t2p4.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 486.402,
+    "sizeBytes": 11685350,
+    "sha256": "8185333ac7e56eaf7ccffb05618c2795ff7d44f20448ff8e324d42fede319bae",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 486.402,
+  "types": [
+    "笔记填空题"
+  ],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part4_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 31–40\n\nComplete the notes below.\n\nWrite ONE WORD ONLY for each answer.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "31",
+          "sourceSlot": 31,
+          "sourceSlotNumber": "31",
+          "prompt": "It aimed to study birds which were [31] ______ in cities.",
+          "answers": [
+            "protected"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 2,
+          "sourceNumber": "32",
+          "sourceSlot": 32,
+          "sourceSlotNumber": "32",
+          "prompt": "Researchers were able to [32] ______ rather than count the number of birds by some methods, such as random sampling.",
+          "answers": [
+            "estimate"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 3,
+          "sourceNumber": "33",
+          "sourceSlot": 33,
+          "sourceSlotNumber": "33",
+          "prompt": "Researchers studied bird’s companionship habits using a [33] ______ system.",
+          "answers": [
+            "mapping"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 4,
+          "sourceNumber": "34",
+          "sourceSlot": 34,
+          "sourceSlotNumber": "34",
+          "prompt": "Researchers attached tags to birds’ legs to identify their [34] ______ over time.",
+          "answers": [
+            "trends"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 5,
+          "sourceNumber": "35",
+          "sourceSlot": 35,
+          "sourceSlotNumber": "35",
+          "prompt": "Human activities such as [35] ______ had a negative effect on the reproduction of birds.",
+          "answers": [
+            "pollution"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceNumber": "36",
+          "sourceSlot": 36,
+          "sourceSlotNumber": "36",
+          "prompt": "to increase birds’ rate of [36] ______ in various ways",
+          "answers": [
+            "survival"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceNumber": "37",
+          "sourceSlot": 37,
+          "sourceSlotNumber": "37",
+          "prompt": "to reduce the dangers caused by [37] ______ farms, e.g., colliding with turbines",
+          "answers": [
+            "wind"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 8,
+          "sourceNumber": "38",
+          "sourceSlot": 38,
+          "sourceSlotNumber": "38",
+          "prompt": "Researchers monitored the [38] ______ of birds’ nocturnal callings during flight.",
+          "answers": [
+            "frequency"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 9,
+          "sourceNumber": "39",
+          "sourceSlot": 39,
+          "sourceSlotNumber": "39",
+          "prompt": "[39] ______ were taken to listen to birds’ sounds.",
+          "answers": [
+            "Recordings"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 10,
+          "sourceNumber": "40",
+          "sourceSlot": 40,
+          "sourceSlotNumber": "40",
+          "prompt": "Data could be collected through noise detection devices placed at a great [40] ______.",
+          "answers": [
+            "distance"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        }
+      ],
+      "contextHtml": "<h3>Research on birds in Australia</h3><h4>The study by Cunningham in 1995</h4><p>It aimed to study birds which were [31] ______ in cities.</p><h4>Methodology</h4><p>Researchers were able to [32] ______ rather than count the number of birds by some methods, such as random sampling.</p><p>Researchers studied bird’s companionship habits using a [33] ______ system.</p><p>Researchers attached tags to birds’ legs to identify their [34] ______ over time.</p><h4>Findings</h4><p>Birds tended to choose the same nesting site in which they were raised.</p><p>Human activities such as [35] ______ had a negative effect on the reproduction of birds.</p><h4>Measures taken by local organisations</h4><p>to increase birds’ rate of [36] ______ in various ways</p><p>to reduce the dangers caused by [37] ______ farms, e.g., colliding with turbines</p><h4>The study by Conway in 2006</h4><p>Researchers monitored the [38] ______ of birds’ nocturnal callings during flight.</p><p>[39] ______ were taken to listen to birds’ sounds.</p><p>Data could be collected through noise detection devices placed at a great [40] ______.</p>",
+      "id": "g1"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t2p4-01.webp\" alt=\"Test 2 Part 4 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t2p4-02.webp\" alt=\"Test 2 Part 4 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t2p4-03.webp\" alt=\"Test 2 Part 4 英文听力原文，第 3 页\"></p>",
+  "sourceTranscriptPages": [
+    100,
+    101,
+    102
+  ]
+}

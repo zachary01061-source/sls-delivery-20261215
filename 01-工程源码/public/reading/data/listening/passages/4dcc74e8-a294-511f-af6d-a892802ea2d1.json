@@ -1,0 +1,267 @@
+{
+  "id": "4dcc74e8-a294-511f-af6d-a892802ea2d1",
+  "title": "九分达人听力7 · Test 4 · Part 3 · Enquires on Internship",
+  "titleCn": "九分达人听力7 · Test 4 · Part 3",
+  "subject": "listening",
+  "part": 3,
+  "duration": 628,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 4,
+    "part": 3
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    34,
+    35
+  ],
+  "sourcePrintedPages": [
+    24,
+    25
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单选题",
+      "instruction": "Questions 21–25\n\nChoose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 21,
+          "sourceNumber": "21",
+          "sourceSlotNumber": "21",
+          "prompt": "What skills does Peter want to learn?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "how to organise ideas"
+            },
+            {
+              "value": "B",
+              "text": "how to handle data"
+            },
+            {
+              "value": "C",
+              "text": "how to write a business proposal"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "sourceSlot": 22,
+          "sourceNumber": "22",
+          "sourceSlotNumber": "22",
+          "prompt": "What is Peter’s main strength?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "he is a good leader"
+            },
+            {
+              "value": "B",
+              "text": "he can work long hours"
+            },
+            {
+              "value": "C",
+              "text": "he can communicate well with many people"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "sourceSlot": 23,
+          "sourceNumber": "23",
+          "sourceSlotNumber": "23",
+          "prompt": "What will the careers officer help Peter with?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "CV"
+            },
+            {
+              "value": "B",
+              "text": "personal statement"
+            },
+            {
+              "value": "C",
+              "text": "school application form"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "sourceSlot": 24,
+          "sourceNumber": "24",
+          "sourceSlotNumber": "24",
+          "prompt": "Why did Peter choose the IT business?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "to update his knowledge in the area"
+            },
+            {
+              "value": "B",
+              "text": "to be good at presentations"
+            },
+            {
+              "value": "C",
+              "text": "to prepare himself for lectures"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "sourceSlot": 25,
+          "sourceNumber": "25",
+          "sourceSlotNumber": "25",
+          "prompt": "What will Peter do for the next term?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "continue with the same language"
+            },
+            {
+              "value": "B",
+              "text": "change to another language"
+            },
+            {
+              "value": "C",
+              "text": "discontinue the language course"
+            }
+          ]
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "matching",
+      "sourceType": "matching",
+      "label": "匹配题",
+      "instruction": "Questions 26–30\n\nWhat job opportunities are the following companies offering?\n\nChoose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+      "heading": "Companies",
+      "options": [
+        {
+          "value": "A",
+          "text": "make business contacts"
+        },
+        {
+          "value": "B",
+          "text": "understand customer relations"
+        },
+        {
+          "value": "C",
+          "text": "learn time management"
+        },
+        {
+          "value": "D",
+          "text": "use a foreign language"
+        },
+        {
+          "value": "E",
+          "text": "travel to another country"
+        },
+        {
+          "value": "F",
+          "text": "receive financial training"
+        },
+        {
+          "value": "G",
+          "text": "learn project management"
+        }
+      ],
+      "questions": [
+        {
+          "id": 6,
+          "sourceSlot": 26,
+          "sourceNumber": "26",
+          "sourceSlotNumber": "26",
+          "prompt": "SAIC",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "id": 7,
+          "sourceSlot": 27,
+          "sourceNumber": "27",
+          "sourceSlotNumber": "27",
+          "prompt": "Gemini Technologies",
+          "answers": [
+            "C"
+          ]
+        },
+        {
+          "id": 8,
+          "sourceSlot": 28,
+          "sourceNumber": "28",
+          "sourceSlotNumber": "28",
+          "prompt": "Deloitte",
+          "answers": [
+            "F"
+          ]
+        },
+        {
+          "id": 9,
+          "sourceSlot": 29,
+          "sourceNumber": "29",
+          "sourceSlotNumber": "29",
+          "prompt": "Kearney",
+          "answers": [
+            "A"
+          ]
+        },
+        {
+          "id": 10,
+          "sourceSlot": 30,
+          "sourceNumber": "30",
+          "sourceSlotNumber": "30",
+          "prompt": "Vortex",
+          "answers": [
+            "D"
+          ]
+        }
+      ],
+      "id": "g2"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-4-part-3.mp3",
+    "durationSeconds": 507.533061,
+    "sizeBytes": 8120990,
+    "sha256": "195b30348f76c043b8364c833acded6cd2240107ce5ef9381b3c1e3c1266e8ab",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 507.533061,
+  "types": [
+    "单选题",
+    "匹配题"
+  ]
+}

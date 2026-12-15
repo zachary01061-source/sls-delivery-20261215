@@ -1,0 +1,323 @@
+{
+  "id": "nineband-6-test-3-listening-2",
+  "title": "九分达人听力6 · Test 3 · Part 2 · An Introduction to the Running Competition",
+  "titleCn": "九分达人听力6 · Test 3 · Part 2",
+  "subject": "listening",
+  "part": 2,
+  "duration": 507,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 3,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 3,
+    "part": 2
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    32,
+    33
+  ],
+  "sourcePrintedPages": [
+    16,
+    17
+  ],
+  "sourceAnswerPage": 204,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t3p2.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 386.868,
+    "sizeBytes": 9295757,
+    "sha256": "3d94260dcee2b69064e3ff931476725b83fdd000960e6d0097d864725b5b6266",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 386.868,
+  "types": [
+    "笔记填空题",
+    "多项选择题"
+  ],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "text",
+      "label": "笔记填空题",
+      "instruction": "Questions 11–17\n\nComplete the notes below.\n\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "11",
+          "sourceSlot": 11,
+          "sourceSlotNumber": "11",
+          "prompt": "Starting point: at the [11] ______ this year",
+          "answers": [
+            "castle"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 2,
+          "sourceNumber": "12",
+          "sourceSlot": 12,
+          "sourceSlotNumber": "12",
+          "prompt": "Distance: [12] ______",
+          "answers": [
+            "7 miles",
+            "seven miles"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 3,
+          "sourceNumber": "13",
+          "sourceSlot": 13,
+          "sourceSlotNumber": "13",
+          "prompt": "Prize: [13] ______ for the winner",
+          "answers": [
+            "sports equipment"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 4,
+          "sourceNumber": "14",
+          "sourceSlot": 14,
+          "sourceSlotNumber": "14",
+          "prompt": "Finishing point: at the [14] ______",
+          "answers": [
+            "station"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 5,
+          "sourceNumber": "15",
+          "sourceSlot": 15,
+          "sourceSlotNumber": "15",
+          "prompt": "Registration site: at the [15] ______",
+          "answers": [
+            "town hall"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 6,
+          "sourceNumber": "16",
+          "sourceSlot": 16,
+          "sourceSlotNumber": "16",
+          "prompt": "Age limit: people who are under [16] ______ are not allowed",
+          "answers": [
+            "16",
+            "sixteen"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 7,
+          "sourceNumber": "17",
+          "sourceSlot": 17,
+          "sourceSlotNumber": "17",
+          "prompt": "Need to bring: a [17] ______ and spare shoes",
+          "answers": [
+            "jacket"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        }
+      ],
+      "contextHtml": "<h3>Annual Running Competition</h3><p>Starting point: at the [11] ______ this year</p><p>Distance: [12] ______</p><p>Prize: [13] ______ for the winner</p><p>Finishing point: at the [14] ______</p><p>Registration site: at the [15] ______</p><p>Age limit: people who are under [16] ______ are not allowed</p><p>Need to bring: a [17] ______ and spare shoes</p>",
+      "id": "g1"
+    },
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多项选择题",
+      "instruction": "Questions 18–20\n\nChoose THREE letters, A–G.",
+      "questions": [
+        {
+          "id": 8,
+          "sourceNumber": "18",
+          "sourceSlot": 18,
+          "sourceSlotNumber": "18",
+          "prompt": "Which THREE of the following are given as the training advice by the speaker?",
+          "answers": [
+            "B",
+            "F",
+            "G"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "be careful of dogs"
+            },
+            {
+              "value": "B",
+              "text": "compete with a friend"
+            },
+            {
+              "value": "C",
+              "text": "run under all weather conditions"
+            },
+            {
+              "value": "D",
+              "text": "warm up before running"
+            },
+            {
+              "value": "E",
+              "text": "compete in groups"
+            },
+            {
+              "value": "F",
+              "text": "time yourself"
+            },
+            {
+              "value": "G",
+              "text": "run on various types of roads and paths"
+            }
+          ],
+          "setId": "jfd6-t3-p2-q18-20",
+          "blockId": "jfd6-t3-p2-q18-20"
+        },
+        {
+          "id": 9,
+          "sourceNumber": "19",
+          "sourceSlot": 19,
+          "sourceSlotNumber": "19",
+          "prompt": "Which THREE of the following are given as the training advice by the speaker?",
+          "answers": [
+            "B",
+            "F",
+            "G"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "be careful of dogs"
+            },
+            {
+              "value": "B",
+              "text": "compete with a friend"
+            },
+            {
+              "value": "C",
+              "text": "run under all weather conditions"
+            },
+            {
+              "value": "D",
+              "text": "warm up before running"
+            },
+            {
+              "value": "E",
+              "text": "compete in groups"
+            },
+            {
+              "value": "F",
+              "text": "time yourself"
+            },
+            {
+              "value": "G",
+              "text": "run on various types of roads and paths"
+            }
+          ],
+          "setId": "jfd6-t3-p2-q18-20",
+          "blockId": "jfd6-t3-p2-q18-20"
+        },
+        {
+          "id": 10,
+          "sourceNumber": "20",
+          "sourceSlot": 20,
+          "sourceSlotNumber": "20",
+          "prompt": "Which THREE of the following are given as the training advice by the speaker?",
+          "answers": [
+            "B",
+            "F",
+            "G"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "be careful of dogs"
+            },
+            {
+              "value": "B",
+              "text": "compete with a friend"
+            },
+            {
+              "value": "C",
+              "text": "run under all weather conditions"
+            },
+            {
+              "value": "D",
+              "text": "warm up before running"
+            },
+            {
+              "value": "E",
+              "text": "compete in groups"
+            },
+            {
+              "value": "F",
+              "text": "time yourself"
+            },
+            {
+              "value": "G",
+              "text": "run on various types of roads and paths"
+            }
+          ],
+          "setId": "jfd6-t3-p2-q18-20",
+          "blockId": "jfd6-t3-p2-q18-20"
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "be careful of dogs"
+        },
+        {
+          "value": "B",
+          "text": "compete with a friend"
+        },
+        {
+          "value": "C",
+          "text": "run under all weather conditions"
+        },
+        {
+          "value": "D",
+          "text": "warm up before running"
+        },
+        {
+          "value": "E",
+          "text": "compete in groups"
+        },
+        {
+          "value": "F",
+          "text": "time yourself"
+        },
+        {
+          "value": "G",
+          "text": "run on various types of roads and paths"
+        }
+      ],
+      "id": "g2"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t3p2-01.webp\" alt=\"Test 3 Part 2 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t3p2-02.webp\" alt=\"Test 3 Part 2 英文听力原文，第 2 页\"></p>",
+  "sourceTranscriptPages": [
+    112,
+    113
+  ]
+}

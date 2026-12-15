@@ -1,0 +1,187 @@
+{
+  "id": "nineband-6-test-6-listening-1",
+  "title": "九分达人听力6 · Test 6 · Part 1 · Enquiring About Fridge Maintenance",
+  "titleCn": "九分达人听力6 · Test 6 · Part 1",
+  "subject": "listening",
+  "part": 1,
+  "duration": 512,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 6,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 6,
+    "part": 1
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    53
+  ],
+  "sourcePrintedPages": [
+    37
+  ],
+  "sourceAnswerPage": 207,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t6p1.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 391.563,
+    "sizeBytes": 9410269,
+    "sha256": "6115ab68421975ce111769c65ce122a25393df58828984b7caaa2b8334fa2114",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 391.563,
+  "types": [
+    "笔记填空题"
+  ],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part1_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 1–10\n\nComplete the notes below.\n\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "1",
+          "sourceSlot": 1,
+          "sourceSlotNumber": "1",
+          "prompt": "Model: [1] ______ Mount",
+          "answers": [
+            "Top"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 2,
+          "sourceNumber": "2",
+          "sourceSlot": 2,
+          "sourceSlotNumber": "2",
+          "prompt": "Colour: [2] ______",
+          "answers": [
+            "silver"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 3,
+          "sourceNumber": "3",
+          "sourceSlot": 3,
+          "sourceSlotNumber": "3",
+          "prompt": "Date of purchase: [3] ______",
+          "answers": [
+            "January 12",
+            "January 12th",
+            "12 January",
+            "12th January"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 4,
+          "sourceNumber": "4",
+          "sourceSlot": 4,
+          "sourceSlotNumber": "4",
+          "prompt": "the non-stop [4] ______",
+          "answers": [
+            "alarm"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 5,
+          "sourceNumber": "5",
+          "sourceSlot": 5,
+          "sourceSlotNumber": "5",
+          "prompt": "[5] ______ degrees",
+          "answers": [
+            "10",
+            "ten"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 6,
+          "sourceNumber": "6",
+          "sourceSlot": 6,
+          "sourceSlotNumber": "6",
+          "prompt": "The repair shop: Ken’s Appliance (near to the [6] ______)",
+          "answers": [
+            "station"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 7,
+          "sourceNumber": "7",
+          "sourceSlot": 7,
+          "sourceSlotNumber": "7",
+          "prompt": "The customer needs to store food for her [7] ______ shop.",
+          "answers": [
+            "sandwich"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 8,
+          "sourceNumber": "8",
+          "sourceSlot": 8,
+          "sourceSlotNumber": "8",
+          "prompt": "Total value of loss: $[8] ______",
+          "answers": [
+            "180"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 9,
+          "sourceNumber": "9",
+          "sourceSlot": 9,
+          "sourceSlotNumber": "9",
+          "prompt": "Ask the [9] ______ to call back.",
+          "answers": [
+            "manager"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 10,
+          "sourceNumber": "10",
+          "sourceSlot": 10,
+          "sourceSlotNumber": "10",
+          "prompt": "Replace the damaged [10] ______.",
+          "answers": [
+            "door"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        }
+      ],
+      "contextHtml": "<h3>Damaged Fridge Report</h3><p>Warranty: 3 years</p><p>Model: [1] ______ Mount</p><p>Colour: [2] ______</p><p>Date of purchase: [3] ______</p><h4>Problems</h4><p>the non-stop [4] ______</p><p>[5] ______ degrees</p><p>The repair shop: Ken’s Appliance (near to the [6] ______)</p><p>The customer needs to store food for her [7] ______ shop.</p><p>Total value of loss: $[8] ______</p><h4>Things to do</h4><p>Ask the [9] ______ to call back.</p><p>Replace the damaged [10] ______.</p>",
+      "id": "g1"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t6p1-01.webp\" alt=\"Test 6 Part 1 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t6p1-02.webp\" alt=\"Test 6 Part 1 英文听力原文，第 2 页\"></p>",
+  "sourceTranscriptPages": [
+    179,
+    180
+  ]
+}

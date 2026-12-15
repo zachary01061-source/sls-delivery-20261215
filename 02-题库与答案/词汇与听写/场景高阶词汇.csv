@@ -1,0 +1,1922 @@
+﻿场景,分类,ID,单词,释义,可接受替换,发音路径
+房屋租赁,人员,rent-1,landlord / landlady,(女)房东,landlady / landlord,01-工程源码/public/extra-vocab/pronunciations/fc7d474b.mp3
+房屋租赁,人员,rent-2,tenant,房客,,01-工程源码/public/extra-vocab/pronunciations/f9e185a5.mp3
+房屋租赁,人员,rent-3,agent/agency,中介,agency / agent,01-工程源码/public/extra-vocab/pronunciations/4fe7f1a6.mp3
+房屋租赁,人员,rent-4,host family,接待家庭,,01-工程源码/public/extra-vocab/pronunciations/4ad2dda1.mp3
+房屋租赁,人员,rent-5,guest,客人,,01-工程源码/public/extra-vocab/pronunciations/be5cdbf3.mp3
+房屋租赁,人员,rent-6,neighbor,邻居,neighbor / neighbour,01-工程源码/public/extra-vocab/pronunciations/32319b2b.mp3
+房屋租赁,费用,rent-7,rent,租金,,01-工程源码/public/extra-vocab/pronunciations/ed0026aa.mp3
+房屋租赁,费用,rent-8,deposit,押金,,01-工程源码/public/extra-vocab/pronunciations/28a1b7b5.mp3
+房屋租赁,费用,rent-9,utility bills,水电费,,01-工程源码/public/extra-vocab/pronunciations/6c8ca385.mp3
+房屋租赁,费用,rent-10,water / gas / electricity / telephone / laundry bill,水费、燃气费、电费、电话费或洗衣费账单,,01-工程源码/public/extra-vocab/pronunciations/70766a4d.mp3
+房屋租赁,费用,rent-11,weekly/monthly,每周的/每月的,monthly / weekly,01-工程源码/public/extra-vocab/pronunciations/fb694aae.mp3
+房屋租赁,费用,rent-12,refundable,可退回的,,01-工程源码/public/extra-vocab/pronunciations/6f0c578b.mp3
+房屋租赁,费用,rent-13,insurance,保险,,01-工程源码/public/extra-vocab/pronunciations/fa4900a7.mp3
+房屋租赁,费用,rent-14,contract,合同，合约,,01-工程源码/public/extra-vocab/pronunciations/2a5e5203.mp3
+房屋租赁,地理位置,rent-15,Location,位置,,01-工程源码/public/extra-vocab/pronunciations/0bf5a9a6.mp3
+房屋租赁,地理位置,rent-16,downtown / city center,市中心,city center / city centre / downtown,01-工程源码/public/extra-vocab/pronunciations/251a0b55.mp3
+房屋租赁,地理位置,rent-17,suburbs / outskirts,郊区,outskirts / suburbs,01-工程源码/public/extra-vocab/pronunciations/4ec8e93d.mp3
+房屋租赁,地理位置,rent-18,urban/rural area,市区/郊县,rural area / urban area,01-工程源码/public/extra-vocab/pronunciations/e4df1518.mp3
+房屋租赁,地理位置,rent-19,north,北,,01-工程源码/public/extra-vocab/pronunciations/daef9304.mp3
+房屋租赁,地理位置,rent-20,south,南,,01-工程源码/public/extra-vocab/pronunciations/0e272d7a.mp3
+房屋租赁,地理位置,rent-21,east,东,,01-工程源码/public/extra-vocab/pronunciations/0053723c.mp3
+房屋租赁,地理位置,rent-22,west,西,,01-工程源码/public/extra-vocab/pronunciations/eae949ae.mp3
+房屋租赁,地理位置,rent-23,northwest,西北,,01-工程源码/public/extra-vocab/pronunciations/f94a18f3.mp3
+房屋租赁,地理位置,rent-24,southwest,西南,,01-工程源码/public/extra-vocab/pronunciations/576e1911.mp3
+房屋租赁,地理位置,rent-25,northeast,东北,,01-工程源码/public/extra-vocab/pronunciations/088c6e51.mp3
+房屋租赁,地理位置,rent-26,southeast,东南,,01-工程源码/public/extra-vocab/pronunciations/482bc3b3.mp3
+房屋租赁,地理位置,rent-27,northern,北边的,,01-工程源码/public/extra-vocab/pronunciations/8d858f87.mp3
+房屋租赁,地理位置,rent-28,road/street/avenue,街道,avenue / road / street,01-工程源码/public/extra-vocab/pronunciations/3d1fcc9b.mp3
+房屋租赁,住宿类型,rent-29,Accommodation,住宿,,01-工程源码/public/extra-vocab/pronunciations/f581e68b.mp3
+房屋租赁,住宿类型,rent-30,property,房产,,01-工程源码/public/extra-vocab/pronunciations/d6b302c8.mp3
+房屋租赁,住宿类型,rent-31,guest house,招待所,,01-工程源码/public/extra-vocab/pronunciations/2f4af61f.mp3
+房屋租赁,住宿类型,rent-32,homestay,寄宿家庭,,01-工程源码/public/extra-vocab/pronunciations/b374b113.mp3
+房屋租赁,住宿类型,rent-33,flat / apartment,公寓,apartment / flat,01-工程源码/public/extra-vocab/pronunciations/ceeac39a.mp3
+房屋租赁,住宿类型,rent-34,studio apartment,单身公寓,,01-工程源码/public/extra-vocab/pronunciations/88871aa5.mp3
+房屋租赁,住宿类型,rent-35,single room,单人间,,01-工程源码/public/extra-vocab/pronunciations/44e8512c.mp3
+房屋租赁,住宿类型,rent-36,twin room,双人间（两个床）,,01-工程源码/public/extra-vocab/pronunciations/d05ea236.mp3
+房屋租赁,住宿类型,rent-37,triple room,三人间,,01-工程源码/public/extra-vocab/pronunciations/00fbc708.mp3
+房屋租赁,饮食,rent-38,refreshments/ snack,点心,refreshments / snack,01-工程源码/public/extra-vocab/pronunciations/0e71e251.mp3
+房屋租赁,饮食,rent-39,special food / dietary requirement,对于食物特殊要求,dietary requirement / dietary requirements / special food,01-工程源码/public/extra-vocab/pronunciations/a1f5f6c4.mp3
+房屋租赁,饮食,rent-40,food allergies/ be allergic to,对…食物过敏,be allergic to / food allergies / food allergy,01-工程源码/public/extra-vocab/pronunciations/b292b795.mp3
+房屋租赁,饮食,rent-41,vegetarian,素食主义者,,01-工程源码/public/extra-vocab/pronunciations/d2cc9629.mp3
+房屋租赁,饮食,rent-42,seafood,海鲜,,01-工程源码/public/extra-vocab/pronunciations/e56dfa40.mp3
+房屋租赁,饮食,rent-43,alcoholic beverages,含酒精的饮料,,01-工程源码/public/extra-vocab/pronunciations/8ba825ff.mp3
+房屋租赁,饮食,rent-44,mineral water,矿泉水,,01-工程源码/public/extra-vocab/pronunciations/192d92d2.mp3
+房屋租赁,饮食,rent-45,fruit juice,果汁,,01-工程源码/public/extra-vocab/pronunciations/fc5cd901.mp3
+房屋租赁,饮食,rent-46,no red meat,不吃红肉,,01-工程源码/public/extra-vocab/pronunciations/7eff15e4.mp3
+房屋租赁,饮食,rent-47,no nuts,不吃坚果,,01-工程源码/public/extra-vocab/pronunciations/6315eb76.mp3
+房屋租赁,饮食,rent-48,hot/cold buffet,热盘/冷盘自助餐,cold buffet / hot buffet,01-工程源码/public/extra-vocab/pronunciations/7e435d5c.mp3
+房屋租赁,饮食,rent-49,ingredients,食材,,01-工程源码/public/extra-vocab/pronunciations/08e69407.mp3
+房屋租赁,设施与设备,rent-50,Facility / Equipment / Apparatus,设备,,01-工程源码/public/extra-vocab/pronunciations/4ffabb78.mp3
+房屋租赁,设施与设备,rent-51,en suite,带独立卫浴设备的宿舍（注意读音）,,01-工程源码/public/extra-vocab/pronunciations/71f22b4a.mp3
+房屋租赁,设施与设备,rent-52,living room,客厅,,01-工程源码/public/extra-vocab/pronunciations/03b1d87b.mp3
+房屋租赁,设施与设备,rent-53,dining room,饭厅,,01-工程源码/public/extra-vocab/pronunciations/547125cb.mp3
+房屋租赁,设施与设备,rent-54,kitchen,厨房,,01-工程源码/public/extra-vocab/pronunciations/33e6572f.mp3
+房屋租赁,设施与设备,rent-55,kitchen-diner,兼作餐厅的厨房,,01-工程源码/public/extra-vocab/pronunciations/56603ec2.mp3
+房屋租赁,设施与设备,rent-56,lobby,大堂大厅,,01-工程源码/public/extra-vocab/pronunciations/1c5a0ed3.mp3
+房屋租赁,设施与设备,rent-57,lounge,公共休息室,,01-工程源码/public/extra-vocab/pronunciations/3ba2aa47.mp3
+房屋租赁,设施与设备,rent-58,entrance gate/hall,入口,entrance gate / entrance hall,01-工程源码/public/extra-vocab/pronunciations/f1425dae.mp3
+房屋租赁,设施与设备,rent-59,foyer,休息室、门厅,,01-工程源码/public/extra-vocab/pronunciations/3ab6bc1a.mp3
+房屋租赁,设施与设备,rent-60,bathroom,卫生间,,01-工程源码/public/extra-vocab/pronunciations/82138fe3.mp3
+房屋租赁,设施与设备,rent-61,balcony,阳台,,01-工程源码/public/extra-vocab/pronunciations/57102327.mp3
+房屋租赁,设施与设备,rent-62,garden,花园,,01-工程源码/public/extra-vocab/pronunciations/775718f4.mp3
+房屋租赁,设施与设备,rent-63,yard,庭院,,01-工程源码/public/extra-vocab/pronunciations/537b9519.mp3
+房屋租赁,设施与设备,rent-64,cloakroom,衣帽间,,01-工程源码/public/extra-vocab/pronunciations/1bbd4544.mp3
+房屋租赁,设施与设备,rent-65,study,书房,,01-工程源码/public/extra-vocab/pronunciations/ee4a05ee.mp3
+房屋租赁,设施与设备,rent-66,garage,车库,,01-工程源码/public/extra-vocab/pronunciations/94636d6c.mp3
+房屋租赁,设施与设备,rent-67,car park,停车场,car park / parking lot,01-工程源码/public/extra-vocab/pronunciations/a6b2e65f.mp3
+房屋租赁,设施与设备,rent-68,lift,电梯,elevator / lift,01-工程源码/public/extra-vocab/pronunciations/f6c75a7c.mp3
+房屋租赁,设施与设备,rent-69,back door,后门,,01-工程源码/public/extra-vocab/pronunciations/4a94ff5a.mp3
+房屋租赁,设施与设备,rent-70,code,密码,,01-工程源码/public/extra-vocab/pronunciations/f9316cf4.mp3
+房屋租赁,设施与设备,rent-71,refrigerator/fridge,冰箱,fridge / refrigerator,01-工程源码/public/extra-vocab/pronunciations/8539c14b.mp3
+房屋租赁,设施与设备,rent-72,water heater,热水器,,01-工程源码/public/extra-vocab/pronunciations/61c05dd5.mp3
+房屋租赁,设施与设备,rent-73,shower,淋浴,,01-工程源码/public/extra-vocab/pronunciations/f90cbb4b.mp3
+房屋租赁,设施与设备,rent-74,radiator,电暖炉,,01-工程源码/public/extra-vocab/pronunciations/4e0b615b.mp3
+房屋租赁,设施与设备,rent-75,microwave oven,微波炉,,01-工程源码/public/extra-vocab/pronunciations/be585af0.mp3
+房屋租赁,设施与设备,rent-76,stove,炉子,,01-工程源码/public/extra-vocab/pronunciations/b7dd15a2.mp3
+房屋租赁,设施与设备,rent-77,cooker,炉灶；炊具,,01-工程源码/public/extra-vocab/pronunciations/8cc576e2.mp3
+房屋租赁,设施与设备,rent-78,cook,厨师,,01-工程源码/public/extra-vocab/pronunciations/ef3e2929.mp3
+房屋租赁,设施与设备,rent-79,fire gate/exit,紧急出口,emergency exit / fire exit / fire gate,01-工程源码/public/extra-vocab/pronunciations/b28bf32c.mp3
+房屋租赁,设施与设备,rent-80,air conditioner / conditioning,空调,air conditioner / air conditioning,01-工程源码/public/extra-vocab/pronunciations/84591239.mp3
+房屋租赁,设施与设备,rent-81,heating,取暖,,01-工程源码/public/extra-vocab/pronunciations/4fde3045.mp3
+房屋租赁,设施与设备,rent-82,kitchen curtain,厨房窗帘,,01-工程源码/public/extra-vocab/pronunciations/7ef78a61.mp3
+房屋租赁,设施与设备,rent-83,cabinet,橱柜,,01-工程源码/public/extra-vocab/pronunciations/343e3473.mp3
+房屋租赁,设施与设备,rent-84,drawer,抽屉,,01-工程源码/public/extra-vocab/pronunciations/2ed36410.mp3
+房屋租赁,设施与设备,rent-85,cot,轻便小床,,01-工程源码/public/extra-vocab/pronunciations/fa8de109.mp3
+房屋租赁,设施与设备,rent-86,bed sheet/linen,床单,bed linen / bed sheet / bed sheets,01-工程源码/public/extra-vocab/pronunciations/790b0037.mp3
+房屋租赁,设施与设备,rent-87,blanket,毛毯,,01-工程源码/public/extra-vocab/pronunciations/fefb9588.mp3
+房屋租赁,设施与设备,rent-88,carpet,地毯,,01-工程源码/public/extra-vocab/pronunciations/de013252.mp3
+房屋租赁,设施与设备,rent-89,cushion,沙发靠垫,,01-工程源码/public/extra-vocab/pronunciations/8837f2c0.mp3
+房屋租赁,设施与设备,rent-90,towel,浴巾毛巾,,01-工程源码/public/extra-vocab/pronunciations/46c72e58.mp3
+房屋租赁,设施与设备,rent-91,closed-circuit TV / video surveillance,闭路电视/监控系统,closed-circuit tv / video surveillance,01-工程源码/public/extra-vocab/pronunciations/b6f0d1fb.mp3
+旅游出行,旅行安排,travel-1,travel agency,旅行社,,01-工程源码/public/extra-vocab/pronunciations/4778d94c.mp3
+旅游出行,旅行安排,travel-2,tour guide,导游,,01-工程源码/public/extra-vocab/pronunciations/36434cb7.mp3
+旅游出行,旅行安排,travel-3,guided tours,带导游的旅行,,01-工程源码/public/extra-vocab/pronunciations/dfb491d2.mp3
+旅游出行,旅行安排,travel-4,reserve/reservation,预定,book / booking / reservation / reserve,01-工程源码/public/extra-vocab/pronunciations/27291b4b.mp3
+旅游出行,旅行安排,travel-5,book/booking,预定,book / booking / reservation / reserve,01-工程源码/public/extra-vocab/pronunciations/c1948a38.mp3
+旅游出行,旅行安排,travel-6,recreation/ entertainment/ leisure,娱乐,entertainment / leisure / recreation,01-工程源码/public/extra-vocab/pronunciations/3acc4d79.mp3
+旅游出行,旅游景点,travel-7,Tourist Attraction,旅游景点,,01-工程源码/public/extra-vocab/pronunciations/ea646cd6.mp3
+旅游出行,旅游景点,travel-8,highlight,热点,,01-工程源码/public/extra-vocab/pronunciations/1c9ff127.mp3
+旅游出行,旅游景点,travel-9,rainforest,雨林,,01-工程源码/public/extra-vocab/pronunciations/04d6b76e.mp3
+旅游出行,旅游景点,travel-10,cave,洞穴,,01-工程源码/public/extra-vocab/pronunciations/9731fe58.mp3
+旅游出行,旅游景点,travel-11,fossil,化石,,01-工程源码/public/extra-vocab/pronunciations/53972c15.mp3
+旅游出行,旅游景点,travel-12,swamp / marsh,沼泽,marsh / swamp,01-工程源码/public/extra-vocab/pronunciations/0dbc6c0f.mp3
+旅游出行,旅游景点,travel-13,wetland,湿地,,01-工程源码/public/extra-vocab/pronunciations/a0f8e69a.mp3
+旅游出行,旅游景点,travel-14,desert,沙漠,,01-工程源码/public/extra-vocab/pronunciations/2cb41ebc.mp3
+旅游出行,旅游景点,travel-15,grassland,草原,,01-工程源码/public/extra-vocab/pronunciations/cce49454.mp3
+旅游出行,旅游景点,travel-16,bush,灌木丛,,01-工程源码/public/extra-vocab/pronunciations/6dfb7b43.mp3
+旅游出行,旅游景点,travel-17,waterfall,瀑布,,01-工程源码/public/extra-vocab/pronunciations/516fb2f9.mp3
+旅游出行,旅游景点,travel-18,viewpoint,观景点，制高点,,01-工程源码/public/extra-vocab/pronunciations/ae34536e.mp3
+旅游出行,旅游景点,travel-19,viewing shelter,观景棚,,01-工程源码/public/extra-vocab/pronunciations/ebe6ce5d.mp3
+旅游出行,旅游景点,travel-20,historic(al) interest,历史遗迹,historic interest / historical interest,01-工程源码/public/extra-vocab/pronunciations/a137aefe.mp3
+旅游出行,旅游景点,travel-21,castle,城堡,,01-工程源码/public/extra-vocab/pronunciations/9ac2a459.mp3
+旅游出行,旅游景点,travel-22,cathedral,大教堂,,01-工程源码/public/extra-vocab/pronunciations/0a94caaf.mp3
+旅游出行,旅游景点,travel-23,tower,塔,,01-工程源码/public/extra-vocab/pronunciations/54c74462.mp3
+旅游出行,旅游景点,travel-24,botanical garden,植物园,,01-工程源码/public/extra-vocab/pronunciations/941465ed.mp3
+旅游出行,旅游景点,travel-25,art gallery,画廊,,01-工程源码/public/extra-vocab/pronunciations/4991e3d0.mp3
+旅游出行,旅游景点,travel-26,museum,博物馆,,01-工程源码/public/extra-vocab/pronunciations/b4816015.mp3
+旅游出行,旅游景点,travel-27,ancient temple,古寺,,01-工程源码/public/extra-vocab/pronunciations/9b5b5644.mp3
+旅游出行,旅游景点,travel-28,theme park,主题公园,,01-工程源码/public/extra-vocab/pronunciations/7f42eafe.mp3
+旅游出行,旅游景点,travel-29,organic farm,有机农场,,01-工程源码/public/extra-vocab/pronunciations/6adb9d66.mp3
+旅游出行,旅游景点,travel-30,aquarium,水族馆,,01-工程源码/public/extra-vocab/pronunciations/9c9fa4aa.mp3
+旅游出行,旅游景点,travel-31,undersea worlds,海底世界,,01-工程源码/public/extra-vocab/pronunciations/66205391.mp3
+旅游出行,旅游景点,travel-32,amusement park,游乐园,,01-工程源码/public/extra-vocab/pronunciations/9f54023e.mp3
+旅游出行,旅游景点,travel-33,orchard,果园,,01-工程源码/public/extra-vocab/pronunciations/121a8fbc.mp3
+旅游出行,旅游景点,travel-34,beach / coast/ shore,沙滩、海滨,beach / coast / shore,01-工程源码/public/extra-vocab/pronunciations/f4b2c848.mp3
+旅游出行,旅游景点,travel-35,hot spring,温泉,,01-工程源码/public/extra-vocab/pronunciations/0624e699.mp3
+旅游出行,旅游景点,travel-36,water mill,水磨坊；水力磨坊,,01-工程源码/public/extra-vocab/pronunciations/cdb1c53a.mp3
+旅游出行,旅游景点,travel-37,dock,港口,,01-工程源码/public/extra-vocab/pronunciations/40eb5a9a.mp3
+旅游出行,旅游景点,travel-38,dam,水坝,,01-工程源码/public/extra-vocab/pronunciations/f04f34e1.mp3
+旅游出行,旅游景点,travel-39,footbridge,人行小桥,,01-工程源码/public/extra-vocab/pronunciations/00ff2c1c.mp3
+旅游出行,旅游景点,travel-40,Great Barrier Reef,大堡礁,,01-工程源码/public/extra-vocab/pronunciations/377af319.mp3
+旅游出行,旅游景点,travel-41,Stonehenge,巨石阵,,01-工程源码/public/extra-vocab/pronunciations/3f775cf9.mp3
+旅游出行,旅游景点,travel-42,Sydney Opera House,悉尼歌剧院,,01-工程源码/public/extra-vocab/pronunciations/056b53da.mp3
+旅游出行,旅游景点,travel-43,Tower of London,伦敦塔,,01-工程源码/public/extra-vocab/pronunciations/eba5b14f.mp3
+旅游出行,活动,travel-44,bushwalk,林中漫步,,01-工程源码/public/extra-vocab/pronunciations/81fc8c6e.mp3
+旅游出行,活动,travel-45,hiking,徒步旅行,,01-工程源码/public/extra-vocab/pronunciations/a5136f35.mp3
+旅游出行,活动,travel-46,trekking,跋涉,,01-工程源码/public/extra-vocab/pronunciations/c07d07d8.mp3
+旅游出行,活动,travel-47,camping,野营,,01-工程源码/public/extra-vocab/pronunciations/fac23644.mp3
+旅游出行,活动,travel-48,campsite,营地,,01-工程源码/public/extra-vocab/pronunciations/73e5ec4f.mp3
+旅游出行,活动,travel-49,cycling,骑自行车,,01-工程源码/public/extra-vocab/pronunciations/d3277542.mp3
+旅游出行,活动,travel-50,rock climbing / cliff walks,攀岩,cliff walk / cliff walks / rock climbing,01-工程源码/public/extra-vocab/pronunciations/9803451f.mp3
+旅游出行,活动,travel-51,voyage,"航行, 航海",,01-工程源码/public/extra-vocab/pronunciations/63e2fef0.mp3
+旅游出行,活动,travel-52,cruise,乘船巡游,,01-工程源码/public/extra-vocab/pronunciations/e596ee62.mp3
+旅游出行,活动,travel-53,excursion,远足,,01-工程源码/public/extra-vocab/pronunciations/0cda3d7f.mp3
+旅游出行,活动,travel-54,cycling,骑自行车,,01-工程源码/public/extra-vocab/pronunciations/d3277542.mp3
+旅游出行,活动,travel-55,hot air ballooning,乘坐热气球,,01-工程源码/public/extra-vocab/pronunciations/ad22dd49.mp3
+旅游出行,活动,travel-56,rafting,漂流,,01-工程源码/public/extra-vocab/pronunciations/b9108042.mp3
+旅游出行,活动,travel-57,skiing,滑雪,,01-工程源码/public/extra-vocab/pronunciations/827c0eca.mp3
+旅游出行,活动,travel-58,water skiing,滑水,,01-工程源码/public/extra-vocab/pronunciations/48ec6753.mp3
+旅游出行,活动,travel-59,rowing,划船，赛艇运动,,01-工程源码/public/extra-vocab/pronunciations/fb57ff5d.mp3
+旅游出行,穿着,travel-60,wear,穿着,,01-工程源码/public/extra-vocab/pronunciations/e4bc209e.mp3
+旅游出行,穿着,travel-61,walking boots,步行靴,,01-工程源码/public/extra-vocab/pronunciations/4bbef479.mp3
+旅游出行,穿着,travel-62,wading boots,涉水靴,,01-工程源码/public/extra-vocab/pronunciations/fa150f10.mp3
+旅游出行,穿着,travel-63,stout boots,结实的靴子,,01-工程源码/public/extra-vocab/pronunciations/ce2a8aef.mp3
+旅游出行,穿着,travel-64,comfortable clothes/trousers,舒适的衣服,comfortable clothes / comfortable trousers,01-工程源码/public/extra-vocab/pronunciations/f62eb613.mp3
+旅游出行,穿着,travel-65,sandal,凉鞋,,01-工程源码/public/extra-vocab/pronunciations/2de8167e.mp3
+旅游出行,穿着,travel-66,sun glasses,太阳眼镜,,01-工程源码/public/extra-vocab/pronunciations/c9567ca5.mp3
+旅游出行,穿着,travel-67,helmet,头盔,,01-工程源码/public/extra-vocab/pronunciations/8d7a7c20.mp3
+旅游出行,住宿,travel-68,accommodation,住宿,,01-工程源码/public/extra-vocab/pronunciations/f581e68b.mp3
+旅游出行,住宿,travel-69,hotel,宾馆,,01-工程源码/public/extra-vocab/pronunciations/7d8c66dd.mp3
+旅游出行,住宿,travel-70,motel,汽车旅馆,,01-工程源码/public/extra-vocab/pronunciations/c0e2fd2a.mp3
+旅游出行,住宿,travel-71,youth hostel,青年旅社,,01-工程源码/public/extra-vocab/pronunciations/2d08294b.mp3
+旅游出行,住宿,travel-72,B&B (bed and breakfast),民宿,b&b / bed and breakfast,01-工程源码/public/extra-vocab/pronunciations/bd173d18.mp3
+旅游出行,住宿,travel-73,cottage,小屋,,01-工程源码/public/extra-vocab/pronunciations/906022be.mp3
+旅游出行,娱乐,travel-74,Entertainment,娱乐,,01-工程源码/public/extra-vocab/pronunciations/063eeab9.mp3
+旅游出行,娱乐,travel-75,musical instrument,乐器,,01-工程源码/public/extra-vocab/pronunciations/955e2796.mp3
+旅游出行,娱乐,travel-76,keyboard,键盘,,01-工程源码/public/extra-vocab/pronunciations/4aa845f4.mp3
+旅游出行,娱乐,travel-77,piano,钢琴,,01-工程源码/public/extra-vocab/pronunciations/45e7afde.mp3
+旅游出行,娱乐,travel-78,pianist,钢琴家,,01-工程源码/public/extra-vocab/pronunciations/c67cfff3.mp3
+旅游出行,娱乐,travel-79,string instrument,弦乐器,,01-工程源码/public/extra-vocab/pronunciations/1cffbdb9.mp3
+旅游出行,娱乐,travel-80,violin,小提琴,,01-工程源码/public/extra-vocab/pronunciations/917807f0.mp3
+旅游出行,娱乐,travel-81,violinist,小提琴家,,01-工程源码/public/extra-vocab/pronunciations/6e7127e4.mp3
+旅游出行,娱乐,travel-82,cello,大提琴,,01-工程源码/public/extra-vocab/pronunciations/ed4aeb2e.mp3
+旅游出行,娱乐,travel-83,cellist,大提琴家,,01-工程源码/public/extra-vocab/pronunciations/2d87bfc3.mp3
+旅游出行,娱乐,travel-84,guitar,吉他,,01-工程源码/public/extra-vocab/pronunciations/af274f0f.mp3
+旅游出行,娱乐,travel-85,guitarist,吉他手,,01-工程源码/public/extra-vocab/pronunciations/a5707ac5.mp3
+旅游出行,娱乐,travel-86,flute,笛子,,01-工程源码/public/extra-vocab/pronunciations/b5ed4791.mp3
+旅游出行,娱乐,travel-87,drum,鼓,,01-工程源码/public/extra-vocab/pronunciations/c26f9aed.mp3
+旅游出行,娱乐,travel-88,pop,流行音乐,,01-工程源码/public/extra-vocab/pronunciations/51335fd0.mp3
+旅游出行,娱乐,travel-89,jazz,爵士乐,,01-工程源码/public/extra-vocab/pronunciations/153ddef0.mp3
+旅游出行,娱乐,travel-90,folk,民谣,,01-工程源码/public/extra-vocab/pronunciations/1e528193.mp3
+旅游出行,娱乐,travel-91,easy listening,轻音乐,,01-工程源码/public/extra-vocab/pronunciations/6e27d6be.mp3
+旅游出行,娱乐,travel-92,classical,古典音乐,,01-工程源码/public/extra-vocab/pronunciations/5d5ed62e.mp3
+旅游出行,娱乐,travel-93,live music,现场音乐,,01-工程源码/public/extra-vocab/pronunciations/cba772bc.mp3
+旅游出行,娱乐,travel-94,disco,跳舞厅,,01-工程源码/public/extra-vocab/pronunciations/017277d9.mp3
+旅游出行,娱乐,travel-95,pub,酒吧,,01-工程源码/public/extra-vocab/pronunciations/5b7283e4.mp3
+旅游出行,娱乐,travel-96,clubhouse,会所,,01-工程源码/public/extra-vocab/pronunciations/d43af033.mp3
+旅游出行,娱乐,travel-97,concert hall,音乐厅,,01-工程源码/public/extra-vocab/pronunciations/6c517e38.mp3
+旅游出行,娱乐,travel-98,opera house,歌剧院,,01-工程源码/public/extra-vocab/pronunciations/d1437a20.mp3
+旅游出行,娱乐,travel-99,karaoke bars,卡拉 OK,,01-工程源码/public/extra-vocab/pronunciations/76f939f1.mp3
+旅游出行,娱乐,travel-100,concert,音乐会,,01-工程源码/public/extra-vocab/pronunciations/b733df61.mp3
+旅游出行,娱乐,travel-101,cinema,电影院,,01-工程源码/public/extra-vocab/pronunciations/71e70b9a.mp3
+旅游出行,娱乐,travel-102,Studio Theatre,演播剧场,studio theater / studio theatre,01-工程源码/public/extra-vocab/pronunciations/97e80008.mp3
+旅游出行,娱乐,travel-103,theatre,剧院,theater / theatre,01-工程源码/public/extra-vocab/pronunciations/f539574c.mp3
+旅游出行,娱乐,travel-104,theatrical events,戏剧,,01-工程源码/public/extra-vocab/pronunciations/6cdf1215.mp3
+旅游出行,娱乐,travel-105,exhibition,展览,,01-工程源码/public/extra-vocab/pronunciations/22a56c58.mp3
+旅游出行,娱乐,travel-106,department stores,百货商场,,01-工程源码/public/extra-vocab/pronunciations/5ccef0c7.mp3
+旅游出行,交通,travel-107,vehicle,车辆,,01-工程源码/public/extra-vocab/pronunciations/71cd882f.mp3
+旅游出行,交通,travel-108,four-wheel drive,四驱车,,01-工程源码/public/extra-vocab/pronunciations/c0eb6007.mp3
+旅游出行,交通,travel-109,jeep,吉普车,,01-工程源码/public/extra-vocab/pronunciations/64809865.mp3
+旅游出行,交通,travel-110,minibus,中巴,,01-工程源码/public/extra-vocab/pronunciations/0e321abc.mp3
+旅游出行,交通,travel-111,coach,长途客车,,01-工程源码/public/extra-vocab/pronunciations/0ab55e51.mp3
+旅游出行,交通,travel-112,railway station,火车站,,01-工程源码/public/extra-vocab/pronunciations/b7a600f4.mp3
+旅游出行,交通,travel-113,Central Station,中央车站,,01-工程源码/public/extra-vocab/pronunciations/e6696fd2.mp3
+旅游出行,交通,travel-114,airport,机场,,01-工程源码/public/extra-vocab/pronunciations/96972cb0.mp3
+旅游出行,交通,travel-115,river cruise,游艇游览,,01-工程源码/public/extra-vocab/pronunciations/a8f2f114.mp3
+旅游出行,交通,travel-116,helicopter,直升飞机,,01-工程源码/public/extra-vocab/pronunciations/b38c6bf0.mp3
+旅游出行,交通,travel-117,shuttle bus,班车,,01-工程源码/public/extra-vocab/pronunciations/35368944.mp3
+旅游出行,交通,travel-118,cab / taxi,计程车,cab / taxi,01-工程源码/public/extra-vocab/pronunciations/f4743fb1.mp3
+会员与运动,会员类别,membership-1,sports club,健身俱乐部,,01-工程源码/public/extra-vocab/pronunciations/0355445a.mp3
+会员与运动,会员类别,membership-2,fitness center,健身俱乐部,fitness center / fitness centre,01-工程源码/public/extra-vocab/pronunciations/2458cab4.mp3
+会员与运动,会员类别,membership-3,gym,健身房,,01-工程源码/public/extra-vocab/pronunciations/3b51a480.mp3
+会员与运动,会员类别,membership-4,reception,前台,,01-工程源码/public/extra-vocab/pronunciations/1ea28e9e.mp3
+会员与运动,会员类别,membership-5,locker room,更衣室,,01-工程源码/public/extra-vocab/pronunciations/e45e8488.mp3
+会员与运动,会员类别,membership-6,keep-fit studio,健身室,,01-工程源码/public/extra-vocab/pronunciations/071e5b60.mp3
+会员与运动,会员类别,membership-7,dance studio,舞蹈教室,,01-工程源码/public/extra-vocab/pronunciations/aa4decea.mp3
+会员与运动,会员类别,membership-8,tennis court,网球场,,01-工程源码/public/extra-vocab/pronunciations/9b0e7079.mp3
+会员与运动,会员类别,membership-9,swimming pool,游泳池,,01-工程源码/public/extra-vocab/pronunciations/4dbe0626.mp3
+会员与运动,会员类别,membership-10,salad bar,沙拉吧,,01-工程源码/public/extra-vocab/pronunciations/457f0ba7.mp3
+会员与运动,工作人员,membership-11,receptionist,前台接待人员,,01-工程源码/public/extra-vocab/pronunciations/c10bd8d2.mp3
+会员与运动,工作人员,membership-12,coach/trainer,教练,coach / trainer,01-工程源码/public/extra-vocab/pronunciations/0ab55e51.mp3
+会员与运动,工作人员,membership-13,instructor,指导教练,,01-工程源码/public/extra-vocab/pronunciations/15ef9f9a.mp3
+会员与运动,工作人员,membership-14,dietician,饮食专家,,01-工程源码/public/extra-vocab/pronunciations/cc0cee29.mp3
+会员与运动,工作人员,membership-15,internal member,内部人员,,01-工程源码/public/extra-vocab/pronunciations/9afcc052.mp3
+会员与运动,工作人员,membership-16,external member,外部人员,,01-工程源码/public/extra-vocab/pronunciations/3b434188.mp3
+会员与运动,注册,membership-17,application form,申请表,,01-工程源码/public/extra-vocab/pronunciations/8144aa05.mp3
+会员与运动,注册,membership-18,reference number,档案号,,01-工程源码/public/extra-vocab/pronunciations/bb4a39db.mp3
+会员与运动,注册,membership-19,passport photo,护照照片,,01-工程源码/public/extra-vocab/pronunciations/ae833077.mp3
+会员与运动,注册,membership-20,documents for ID/ ID card,证明文件,documents for id / id card,01-工程源码/public/extra-vocab/pronunciations/03d60e23.mp3
+会员与运动,注册,membership-21,driver’s license,驾照,driver's licence / driver's license,01-工程源码/public/extra-vocab/pronunciations/26195210.mp3
+会员与运动,注册,membership-22,passport,护照,,01-工程源码/public/extra-vocab/pronunciations/604808e3.mp3
+会员与运动,注册,membership-23,student card,学生证,,01-工程源码/public/extra-vocab/pronunciations/2eeaae7e.mp3
+会员与运动,注册,membership-24,bank statement,银行对账单,,01-工程源码/public/extra-vocab/pronunciations/1db90c86.mp3
+会员与运动,注册,membership-25,"utility bills (water, electricity, phone, gas)",水、电、电话、燃气等公用事业账单,utility bills,01-工程源码/public/extra-vocab/pronunciations/6c8ca385.mp3
+会员与运动,注册,membership-26,reference letter from employer,雇主证明信,,01-工程源码/public/extra-vocab/pronunciations/5e939003.mp3
+会员与运动,注册,membership-27,joining fee,入会费,,01-工程源码/public/extra-vocab/pronunciations/70871a43.mp3
+会员与运动,注册,membership-28,annual fee,年费,,01-工程源码/public/extra-vocab/pronunciations/abc28fb6.mp3
+会员与运动,团队运动,membership-29,soccer/ football,足球,football / soccer,01-工程源码/public/extra-vocab/pronunciations/04a9735e.mp3
+会员与运动,团队运动,membership-30,beach volleyball,沙滩排球,,01-工程源码/public/extra-vocab/pronunciations/cf16a074.mp3
+会员与运动,团队运动,membership-31,basketball,篮球,,01-工程源码/public/extra-vocab/pronunciations/9e048c56.mp3
+会员与运动,团队运动,membership-32,baseball,棒球,,01-工程源码/public/extra-vocab/pronunciations/593c2c7d.mp3
+会员与运动,团队运动,membership-33,hockey,曲棍球,,01-工程源码/public/extra-vocab/pronunciations/71b89398.mp3
+会员与运动,团队运动,membership-34,handball,手球,,01-工程源码/public/extra-vocab/pronunciations/feb170e5.mp3
+会员与运动,球类活动,membership-35,golf,高尔夫,,01-工程源码/public/extra-vocab/pronunciations/ee66dab9.mp3
+会员与运动,球类活动,membership-36,badminton,羽毛球,,01-工程源码/public/extra-vocab/pronunciations/c70b0169.mp3
+会员与运动,球类活动,membership-37,table tennis,乒乓球,,01-工程源码/public/extra-vocab/pronunciations/9155ce1a.mp3
+会员与运动,球拍运动,membership-38,tennis,网球,,01-工程源码/public/extra-vocab/pronunciations/1c11f8a2.mp3
+会员与运动,球拍运动,membership-39,squash,壁球,,01-工程源码/public/extra-vocab/pronunciations/dbb27e14.mp3
+会员与运动,锻炼,membership-40,boxing,拳击,,01-工程源码/public/extra-vocab/pronunciations/55156e6e.mp3
+会员与运动,锻炼,membership-41,kick-boxing,搏击,,01-工程源码/public/extra-vocab/pronunciations/2f6becd5.mp3
+会员与运动,锻炼,membership-42,judo,柔道,,01-工程源码/public/extra-vocab/pronunciations/a850a6c1.mp3
+会员与运动,锻炼,membership-43,yoga,瑜伽,,01-工程源码/public/extra-vocab/pronunciations/fbce4c89.mp3
+会员与运动,锻炼,membership-44,jogging,慢跑,,01-工程源码/public/extra-vocab/pronunciations/d89026ac.mp3
+会员与运动,锻炼,membership-45,aerobics,有氧运动,,01-工程源码/public/extra-vocab/pronunciations/97ef5fd7.mp3
+会员与运动,锻炼,membership-46,stretch class,拉伸运动,,01-工程源码/public/extra-vocab/pronunciations/18aaed9e.mp3
+汽车,汽车,cars-1,make,牌子,,01-工程源码/public/extra-vocab/pronunciations/e18c56af.mp3
+汽车,汽车,cars-2,model,型号,,01-工程源码/public/extra-vocab/pronunciations/b08b665a.mp3
+汽车,汽车,cars-3,manufacturer,厂商,,01-工程源码/public/extra-vocab/pronunciations/df923eb0.mp3
+汽车,汽车,cars-4,engine size,发动机排量,,01-工程源码/public/extra-vocab/pronunciations/62eb0bd0.mp3
+汽车,汽车,cars-5,liter,升,liter / litre,01-工程源码/public/extra-vocab/pronunciations/2d109041.mp3
+汽车,汽车,cars-6,cc,立方厘米（排量单位）,,01-工程源码/public/extra-vocab/pronunciations/56299123.mp3
+汽车,汽车,cars-7,gear change,变速器,,01-工程源码/public/extra-vocab/pronunciations/7d23c55e.mp3
+汽车,汽车,cars-8,manual,手动挡,,01-工程源码/public/extra-vocab/pronunciations/219101e3.mp3
+汽车,汽车,cars-9,automatic,自动挡,,01-工程源码/public/extra-vocab/pronunciations/3cdb7ee4.mp3
+汽车,汽车,cars-10,top speed,最高速,,01-工程源码/public/extra-vocab/pronunciations/3527f99f.mp3
+汽车,汽车,cars-11,mileage,里程数,,01-工程源码/public/extra-vocab/pronunciations/d162efb3.mp3
+汽车,汽车,cars-12,instrument panel,仪表盘,,01-工程源码/public/extra-vocab/pronunciations/d88a98be.mp3
+汽车,汽车,cars-13,frame,车架,,01-工程源码/public/extra-vocab/pronunciations/d20a71a6.mp3
+汽车,汽车,cars-14,"wheel (front, rear)",车轮（前轮，后轮）,front wheel / rear wheel / wheel,01-工程源码/public/extra-vocab/pronunciations/1c324cfc.mp3
+汽车,汽车,cars-15,steering wheel,方向盘,,01-工程源码/public/extra-vocab/pronunciations/f8882aed.mp3
+汽车,汽车,cars-16,car bumper,保险杠,,01-工程源码/public/extra-vocab/pronunciations/249622cc.mp3
+汽车,汽车,cars-17,insurance company,保险公司,,01-工程源码/public/extra-vocab/pronunciations/09b6c87c.mp3
+汽车,汽车,cars-18,part exchange,部分抵换,,01-工程源码/public/extra-vocab/pronunciations/9f0b6419.mp3
+银行业务,付款,bank-1,cash,现金,,01-工程源码/public/extra-vocab/pronunciations/962530d2.mp3
+银行业务,付款,bank-2,check(cheque),支票,check / cheque,01-工程源码/public/extra-vocab/pronunciations/b3711c47.mp3
+银行业务,付款,bank-3,credit card,信用卡,,01-工程源码/public/extra-vocab/pronunciations/0c44c1a2.mp3
+银行业务,付款,bank-4,VISA / MASTER / American Express,维萨卡、万事达卡、美国运通卡,,01-工程源码/public/extra-vocab/pronunciations/c5c76498.mp3
+银行业务,货币,bank-5,foreign currency,外汇,,01-工程源码/public/extra-vocab/pronunciations/d01a81a2.mp3
+银行业务,货币,bank-6,exchange rate,汇率,,01-工程源码/public/extra-vocab/pronunciations/e9cdbfc2.mp3
+银行业务,货币,bank-7,pound,英镑（£）,,01-工程源码/public/extra-vocab/pronunciations/34095c15.mp3
+银行业务,货币,bank-8,dollar,元（$，如美元）,,01-工程源码/public/extra-vocab/pronunciations/f364bd3f.mp3
+银行业务,货币,bank-9,euro,欧元（€）,,01-工程源码/public/extra-vocab/pronunciations/7daab8f8.mp3
+银行业务,开立账户,bank-10,current account,活期账户,,01-工程源码/public/extra-vocab/pronunciations/92cf0151.mp3
+银行业务,开立账户,bank-11,deposit account,定期账户,,01-工程源码/public/extra-vocab/pronunciations/99b186da.mp3
+银行业务,开立账户,bank-12,joint account,联合账户,,01-工程源码/public/extra-vocab/pronunciations/293c4b2c.mp3
+银行业务,开立账户,bank-13,instant account,可即时存取的账户,,01-工程源码/public/extra-vocab/pronunciations/315c5469.mp3
+银行业务,开立账户,bank-14,select account,高级账户,,01-工程源码/public/extra-vocab/pronunciations/8b4e4052.mp3
+银行业务,开立账户,bank-15,opening sum,开户额,,01-工程源码/public/extra-vocab/pronunciations/43351458.mp3
+银行业务,开立账户,bank-16,identity security,身份认证,,01-工程源码/public/extra-vocab/pronunciations/50b0046f.mp3
+银行业务,开立账户,bank-17,bank statement,银行对账单,,01-工程源码/public/extra-vocab/pronunciations/1db90c86.mp3
+银行业务,交易,bank-18,deposit,存款,,01-工程源码/public/extra-vocab/pronunciations/28a1b7b5.mp3
+银行业务,交易,bank-19,withdraw (withdrawal),取款,withdraw / withdrawal,01-工程源码/public/extra-vocab/pronunciations/69aef597.mp3
+银行业务,交易,bank-20,overdraft/ overdraw,透支,overdraft / overdraw,01-工程源码/public/extra-vocab/pronunciations/e93328fa.mp3
+银行业务,交易,bank-21,balance,余额,,01-工程源码/public/extra-vocab/pronunciations/989a92eb.mp3
+银行业务,交易,bank-22,interest,利息,,01-工程源码/public/extra-vocab/pronunciations/c3516bd3.mp3
+银行业务,交易,bank-23,interest rate,利率,,01-工程源码/public/extra-vocab/pronunciations/a00076bb.mp3
+银行业务,交易,bank-24,teller,出纳,,01-工程源码/public/extra-vocab/pronunciations/17776095.mp3
+银行业务,交易,bank-25,transfer,转账,,01-工程源码/public/extra-vocab/pronunciations/e2857f86.mp3
+银行业务,交易,bank-26,loan,贷款,,01-工程源码/public/extra-vocab/pronunciations/ec07635b.mp3
+健康与健身,健康与健身,health-1,pressure,压力,,01-工程源码/public/extra-vocab/pronunciations/cfa8a3a2.mp3
+健康与健身,健康与健身,health-2,anxiety,焦虑,,01-工程源码/public/extra-vocab/pronunciations/e6c9b42b.mp3
+健康与健身,健康与健身,health-3,depression,抑郁,,01-工程源码/public/extra-vocab/pronunciations/18e821a1.mp3
+健康与健身,健康与健身,health-4,intention,意图,,01-工程源码/public/extra-vocab/pronunciations/bc0dd4bf.mp3
+健康与健身,健康与健身,health-5,unaware,未意识到的,,01-工程源码/public/extra-vocab/pronunciations/068e93dc.mp3
+健康与健身,健康与健身,health-6,upset,心烦的,,01-工程源码/public/extra-vocab/pronunciations/3a785bf0.mp3
+健康与健身,健康与健身,health-7,doctor,医生,,01-工程源码/public/extra-vocab/pronunciations/a1f02512.mp3
+健康与健身,健康与健身,health-8,dentist,牙医,,01-工程源码/public/extra-vocab/pronunciations/3f14f4e4.mp3
+健康与健身,健康与健身,health-9,surgeon,外科医生,,01-工程源码/public/extra-vocab/pronunciations/6c7650a4.mp3
+健康与健身,健康与健身,health-10,veterinarian,兽医,,01-工程源码/public/extra-vocab/pronunciations/a9ab0c95.mp3
+健康与健身,健康与健身,health-11,injection,注射,,01-工程源码/public/extra-vocab/pronunciations/9bf64102.mp3
+健康与健身,健康与健身,health-12,medication,药物；药物治疗,,01-工程源码/public/extra-vocab/pronunciations/4712beb2.mp3
+健康与健身,健康与健身,health-13,painkiller,止痛药,,01-工程源码/public/extra-vocab/pronunciations/62ad4de2.mp3
+健康与健身,健康与健身,health-14,antibiotic,抗生素,,01-工程源码/public/extra-vocab/pronunciations/2e2778eb.mp3
+健康与健身,健康与健身,health-15,vaccine,疫苗,,01-工程源码/public/extra-vocab/pronunciations/06527164.mp3
+健康与健身,健康与健身,health-16,vaccination,疫苗接种,,01-工程源码/public/extra-vocab/pronunciations/78080772.mp3
+健康与健身,健康与健身,health-17,prescription,处方,,01-工程源码/public/extra-vocab/pronunciations/9d86572d.mp3
+健康与健身,健康与健身,health-18,prescribe,开处方,,01-工程源码/public/extra-vocab/pronunciations/6009d7a4.mp3
+健康与健身,健康与健身,health-19,dosage,剂量,,01-工程源码/public/extra-vocab/pronunciations/5aba487c.mp3
+健康与健身,健康与健身,health-20,side effects,副作用,,01-工程源码/public/extra-vocab/pronunciations/e27f5adc.mp3
+健康与健身,健康与健身,health-21,chin,下巴,,01-工程源码/public/extra-vocab/pronunciations/8c384f51.mp3
+健康与健身,健康与健身,health-22,ankle,踝关节,,01-工程源码/public/extra-vocab/pronunciations/b636446c.mp3
+健康与健身,健康与健身,health-23,knee,膝盖,,01-工程源码/public/extra-vocab/pronunciations/385aba2a.mp3
+健康与健身,健康与健身,health-24,brain,大脑,,01-工程源码/public/extra-vocab/pronunciations/832891f3.mp3
+健康与健身,健康与健身,health-25,lung,肺,,01-工程源码/public/extra-vocab/pronunciations/03033a61.mp3
+健康与健身,健康与健身,health-26,waist,腰,,01-工程源码/public/extra-vocab/pronunciations/c9f43e03.mp3
+健康与健身,健康与健身,health-27,toe,脚趾,,01-工程源码/public/extra-vocab/pronunciations/9410be53.mp3
+健康与健身,健康与健身,health-28,elbow,肘部,,01-工程源码/public/extra-vocab/pronunciations/fed68570.mp3
+健康与健身,健康与健身,health-29,neck,脖子,,01-工程源码/public/extra-vocab/pronunciations/4bf95912.mp3
+健康与健身,健康与健身,health-30,eyeball,眼球,,01-工程源码/public/extra-vocab/pronunciations/ddf0fb8b.mp3
+健康与健身,健康与健身,health-31,belly,肚子,,01-工程源码/public/extra-vocab/pronunciations/944d0853.mp3
+健康与健身,健康与健身,health-32,wrist,手腕,,01-工程源码/public/extra-vocab/pronunciations/ad28c330.mp3
+健康与健身,健康与健身,health-33,palm,手掌,,01-工程源码/public/extra-vocab/pronunciations/894cbded.mp3
+健康与健身,健康与健身,health-34,finger,手指,,01-工程源码/public/extra-vocab/pronunciations/9ea5de9c.mp3
+健康与健身,健康与健身,health-35,fingernail,指甲,,01-工程源码/public/extra-vocab/pronunciations/a33d4d28.mp3
+健康与健身,健康与健身,health-36,disease,疾病,,01-工程源码/public/extra-vocab/pronunciations/9e7e7a65.mp3
+健康与健身,健康与健身,health-37,stomachache,胃疼,,01-工程源码/public/extra-vocab/pronunciations/a47f8f61.mp3
+健康与健身,健康与健身,health-38,flu,流感,,01-工程源码/public/extra-vocab/pronunciations/c3f1692e.mp3
+健康与健身,健康与健身,health-39,sick,恶心的,,01-工程源码/public/extra-vocab/pronunciations/31b23887.mp3
+健康与健身,健康与健身,health-40,allergic,对...过敏的,,01-工程源码/public/extra-vocab/pronunciations/befbd8a4.mp3
+健康与健身,健康与健身,health-41,yellow fever,黄热病,,01-工程源码/public/extra-vocab/pronunciations/96a7a0b7.mp3
+健康与健身,健康与健身,health-42,bad eyesight,视力欠佳,,01-工程源码/public/extra-vocab/pronunciations/63390a86.mp3
+健康与健身,健康与健身,health-43,diet,伙食,,01-工程源码/public/extra-vocab/pronunciations/483325bf.mp3
+健康与健身,健康与健身,health-44,scar,伤痕,,01-工程源码/public/extra-vocab/pronunciations/d8e8196c.mp3
+健康与健身,健康与健身,health-45,headache,头疼,,01-工程源码/public/extra-vocab/pronunciations/e40ddc70.mp3
+健康与健身,健康与健身,health-46,have a cold,感冒,,01-工程源码/public/extra-vocab/pronunciations/e2b3688a.mp3
+健康与健身,健康与健身,health-47,heart disease,心脏病,,01-工程源码/public/extra-vocab/pronunciations/21ac56e9.mp3
+健康与健身,健康与健身,health-48,insomnia,失眠症,,01-工程源码/public/extra-vocab/pronunciations/ed6ce1cd.mp3
+健康与健身,健康与健身,health-49,back pain,背疼,,01-工程源码/public/extra-vocab/pronunciations/00365cba.mp3
+健康与健身,健康与健身,health-50,sports injury,运动受伤,,01-工程源码/public/extra-vocab/pronunciations/166058a9.mp3
+健康与健身,健康与健身,health-51,ignorance of body,对身体的忽视,,01-工程源码/public/extra-vocab/pronunciations/01ef7d3c.mp3
+健康与健身,健康与健身,health-52,life expectancy,寿命,,01-工程源码/public/extra-vocab/pronunciations/55e0bf9f.mp3
+健康与健身,健康与健身,health-53,be allergic to seafood,对海鲜过敏,,01-工程源码/public/extra-vocab/pronunciations/ffa59479.mp3
+健康与健身,健康与健身,health-54,chest infection,胸腔感染,,01-工程源码/public/extra-vocab/pronunciations/fc6dbd8f.mp3
+健康与健身,健康与健身,health-55,food allergies,食物过敏症,,01-工程源码/public/extra-vocab/pronunciations/b292b795.mp3
+健康与健身,健康与健身,health-56,fitness level,健康水平,,01-工程源码/public/extra-vocab/pronunciations/bae0610d.mp3
+健康与健身,健康与健身,health-57,cater for,供应伙食,,01-工程源码/public/extra-vocab/pronunciations/5e9ce5ab.mp3
+健康与健身,健康与健身,health-58,disabled,残疾的,,01-工程源码/public/extra-vocab/pronunciations/33f36f05.mp3
+课程与教学,教职人员,course-1,Faculty,师资,,01-工程源码/public/extra-vocab/pronunciations/1f16eebf.mp3
+课程与教学,教职人员,course-2,tutor,导师,,01-工程源码/public/extra-vocab/pronunciations/49bd309f.mp3
+课程与教学,教职人员,course-3,lecturer,讲师,,01-工程源码/public/extra-vocab/pronunciations/8cb3ef59.mp3
+课程与教学,教职人员,course-4,counselor,顾问,counsellor / counselor,01-工程源码/public/extra-vocab/pronunciations/15358d3d.mp3
+课程与教学,教职人员,course-5,principal,校长,,01-工程源码/public/extra-vocab/pronunciations/cfa1ba29.mp3
+课程与教学,教职人员,course-6,director,主任,,01-工程源码/public/extra-vocab/pronunciations/fc038921.mp3
+课程与教学,教职人员,course-7,staff,员工,,01-工程源码/public/extra-vocab/pronunciations/675ca4d1.mp3
+课程与教学,教职人员,course-8,Principal,校长,,01-工程源码/public/extra-vocab/pronunciations/cfa1ba29.mp3
+课程与教学,教职人员,course-9,Dean,系主任,,01-工程源码/public/extra-vocab/pronunciations/afdf21b5.mp3
+课程与教学,教职人员,course-10,Secretary,秘书,,01-工程源码/public/extra-vocab/pronunciations/835af36d.mp3
+课程与教学,教职人员,course-11,Coordinator,协调员,,01-工程源码/public/extra-vocab/pronunciations/13bead31.mp3
+课程与教学,教职人员,course-12,candidate,候选人，求职者,,01-工程源码/public/extra-vocab/pronunciations/7812e25a.mp3
+课程与教学,教职人员,course-13,applicant,申请者,,01-工程源码/public/extra-vocab/pronunciations/53244ac1.mp3
+课程与教学,教职人员,course-14,representative,代表，代理人,,01-工程源码/public/extra-vocab/pronunciations/5dcfee04.mp3
+课程与教学,课堂与课程,course-15,orientation,新生入学，新生报到,,01-工程源码/public/extra-vocab/pronunciations/c545bc21.mp3
+课程与教学,课堂与课程,course-16,enroll,报名参加,,01-工程源码/public/extra-vocab/pronunciations/b8067665.mp3
+课程与教学,课堂与课程,course-17,session,（一节）课,,01-工程源码/public/extra-vocab/pronunciations/c35f4cf7.mp3
+课程与教学,课堂与课程,course-18,tutorial,辅导课,,01-工程源码/public/extra-vocab/pronunciations/3661182f.mp3
+课程与教学,课堂与课程,course-19,lecture,讲座,,01-工程源码/public/extra-vocab/pronunciations/43c18e91.mp3
+课程与教学,课堂与课程,course-20,seminar,研讨会,,01-工程源码/public/extra-vocab/pronunciations/cf5bceb0.mp3
+课程与教学,课堂与课程,course-21,group discussion,小组讨论,,01-工程源码/public/extra-vocab/pronunciations/b2ae9014.mp3
+课程与教学,课堂与课程,course-22,workshop,讨论会,,01-工程源码/public/extra-vocab/pronunciations/d568180c.mp3
+课程与教学,课堂与课程,course-23,diploma course,文凭课程,,01-工程源码/public/extra-vocab/pronunciations/ee82a7d2.mp3
+课程与教学,课堂与课程,course-24,modular course,模块课程,,01-工程源码/public/extra-vocab/pronunciations/2854f01e.mp3
+课程与教学,课堂与课程,course-25,training session,培训课程,,01-工程源码/public/extra-vocab/pronunciations/ae7da4e7.mp3
+课程与教学,课堂与课程,course-26,refresher course,补习课程,,01-工程源码/public/extra-vocab/pronunciations/e0c839a4.mp3
+课程与教学,课堂与课程,course-27,intensive course,强化课程,,01-工程源码/public/extra-vocab/pronunciations/20d629ed.mp3
+课程与教学,课堂与课程,course-28,studies,研究,,01-工程源码/public/extra-vocab/pronunciations/b3e86c36.mp3
+课程与教学,课堂与课程,course-29,semester/term,学期,semester / term,01-工程源码/public/extra-vocab/pronunciations/d0a6278f.mp3
+课程与教学,课堂与课程,course-30,course outline,课程大纲,,01-工程源码/public/extra-vocab/pronunciations/eed99c6e.mp3
+课程与教学,课堂与课程,course-31,handout(s),讲义,handout / handouts,01-工程源码/public/extra-vocab/pronunciations/2a161764.mp3
+课程与教学,课堂与课程,course-32,orientation week,学习指导周（开学第一周）,,01-工程源码/public/extra-vocab/pronunciations/9a0895f3.mp3
+课程与教学,学科,course-33,Biology,生物,,01-工程源码/public/extra-vocab/pronunciations/9d74b89c.mp3
+课程与教学,学科,course-34,Biophysics,生物物理学,,01-工程源码/public/extra-vocab/pronunciations/764ba836.mp3
+课程与教学,学科,course-35,Cartography,绘图法,,01-工程源码/public/extra-vocab/pronunciations/e6cee3c7.mp3
+课程与教学,学科,course-36,Economics,经济学,,01-工程源码/public/extra-vocab/pronunciations/72e4cfed.mp3
+课程与教学,学科,course-37,Education,教育,,01-工程源码/public/extra-vocab/pronunciations/90ab5b95.mp3
+课程与教学,学科,course-38,Finance,金融,,01-工程源码/public/extra-vocab/pronunciations/953445ed.mp3
+课程与教学,学科,course-39,Geography,地理,,01-工程源码/public/extra-vocab/pronunciations/c3e70699.mp3
+课程与教学,学科,course-40,Mathematics,数学,,01-工程源码/public/extra-vocab/pronunciations/c8e88d9d.mp3
+课程与教学,学科,course-41,Marketing,市场营销,,01-工程源码/public/extra-vocab/pronunciations/e82bd96f.mp3
+课程与教学,学科,course-42,Politics,政治,,01-工程源码/public/extra-vocab/pronunciations/61cf450e.mp3
+课程与教学,学科,course-43,Sociology,社会学,,01-工程源码/public/extra-vocab/pronunciations/1ab58901.mp3
+课程与教学,学科,course-44,Statistics,统计学,,01-工程源码/public/extra-vocab/pronunciations/cd3d6c0a.mp3
+课程与教学,学科,course-45,Social Science,社会科学,,01-工程源码/public/extra-vocab/pronunciations/e59f8d0c.mp3
+课程与教学,学科,course-46,Topography,地形学,,01-工程源码/public/extra-vocab/pronunciations/668c51b6.mp3
+课程与教学,课程名称,course-47,Advanced English Studies,高级英语研究,,01-工程源码/public/extra-vocab/pronunciations/9cf2545e.mp3
+课程与教学,课程名称,course-48,General English,普通英语,,01-工程源码/public/extra-vocab/pronunciations/8666072f.mp3
+课程与教学,课程名称,course-49,Academic English,学术英语,,01-工程源码/public/extra-vocab/pronunciations/ff7c6416.mp3
+课程与教学,课程名称,course-50,Gender Studies,性别研究,,01-工程源码/public/extra-vocab/pronunciations/da5f80d1.mp3
+课程与教学,课程名称,course-51,Second Language Acquisition,第二语言习得,,01-工程源码/public/extra-vocab/pronunciations/3d092336.mp3
+课程与教学,教育与学历,course-52,primary school,小学,,01-工程源码/public/extra-vocab/pronunciations/fd679e2f.mp3
+课程与教学,教育与学历,course-53,secondary school,初中,,01-工程源码/public/extra-vocab/pronunciations/1bfc2497.mp3
+课程与教学,教育与学历,course-54,undergraduate,本科生；本科的,,01-工程源码/public/extra-vocab/pronunciations/bec56dc4.mp3
+课程与教学,教育与学历,course-55,postgraduate,研究生,,01-工程源码/public/extra-vocab/pronunciations/b6ed6dd6.mp3
+课程与教学,教育与学历,course-56,Bachelor,学士,,01-工程源码/public/extra-vocab/pronunciations/bcd8a34b.mp3
+课程与教学,教育与学历,course-57,Master,硕士,,01-工程源码/public/extra-vocab/pronunciations/ca8dbf33.mp3
+课程与教学,教育与学历,course-58,Doctor,博士,,01-工程源码/public/extra-vocab/pronunciations/a1f02512.mp3
+课程与教学,国家、地区与语言,course-59,Australia,澳大利亚,,01-工程源码/public/extra-vocab/pronunciations/151d1fc9.mp3
+课程与教学,国家、地区与语言,course-60,Queensland,昆士兰州,,01-工程源码/public/extra-vocab/pronunciations/f70dc52f.mp3
+课程与教学,国家、地区与语言,course-61,New South Wales,新南威尔士州,,01-工程源码/public/extra-vocab/pronunciations/055b4e90.mp3
+课程与教学,国家、地区与语言,course-62,Portuguese,葡萄牙语；葡萄牙的,,01-工程源码/public/extra-vocab/pronunciations/5e3b293c.mp3
+课程与教学,国家、地区与语言,course-63,Spanish,西班牙语；西班牙的,,01-工程源码/public/extra-vocab/pronunciations/ddae7abb.mp3
+课程与教学,国家、地区与语言,course-64,Latin America,拉丁美洲,,01-工程源码/public/extra-vocab/pronunciations/4afc2e0d.mp3
+课业与研究,课程作业,assignment-1,assignment,作业,,01-工程源码/public/extra-vocab/pronunciations/0ab739f0.mp3
+课业与研究,课程作业,assignment-2,essay,论文,,01-工程源码/public/extra-vocab/pronunciations/8178276c.mp3
+课业与研究,课程作业,assignment-3,report,报告,,01-工程源码/public/extra-vocab/pronunciations/19bb34eb.mp3
+课业与研究,课程作业,assignment-4,case study,案例分析,,01-工程源码/public/extra-vocab/pronunciations/fef602bc.mp3
+课业与研究,课程作业,assignment-5,project,项目,,01-工程源码/public/extra-vocab/pronunciations/f4bd82be.mp3
+课业与研究,课程作业,assignment-6,presentation,演示，报告,,01-工程源码/public/extra-vocab/pronunciations/13606519.mp3
+课业与研究,课程作业,assignment-7,dissertation,学位论文,,01-工程源码/public/extra-vocab/pronunciations/78e66536.mp3
+课业与研究,课程作业,assignment-8,experiment,实验,,01-工程源码/public/extra-vocab/pronunciations/a5625552.mp3
+课业与研究,课程作业,assignment-9,written work,书面作业,,01-工程源码/public/extra-vocab/pronunciations/a5a5366d.mp3
+课业与研究,作业要求,assignment-10,deadline,最后期限,,01-工程源码/public/extra-vocab/pronunciations/473c0cb5.mp3
+课业与研究,作业要求,assignment-11,extension,延期,,01-工程源码/public/extra-vocab/pronunciations/badf029a.mp3
+课业与研究,作业要求,assignment-12,submit/hand in,上交,hand in / submit,01-工程源码/public/extra-vocab/pronunciations/f7eb0225.mp3
+课业与研究,作业要求,assignment-13,length/word limit,篇幅/字数限制,length limit / word limit,01-工程源码/public/extra-vocab/pronunciations/0466b29a.mp3
+课业与研究,作业要求,assignment-14,title,标题,,01-工程源码/public/extra-vocab/pronunciations/9865b509.mp3
+课业与研究,作业要求,assignment-15,chapter/section,章，节,chapter / section,01-工程源码/public/extra-vocab/pronunciations/29f4e852.mp3
+课业与研究,作业要求,assignment-16,bibliography,参考书目,,01-工程源码/public/extra-vocab/pronunciations/8bff0c69.mp3
+课业与研究,作业要求,assignment-17,draft,初稿,,01-工程源码/public/extra-vocab/pronunciations/b576858c.mp3
+课业与研究,作业要求,assignment-18,typos,拼写错误,,01-工程源码/public/extra-vocab/pronunciations/ffc8bfb4.mp3
+课业与研究,作业要求,assignment-19,layout,排版,,01-工程源码/public/extra-vocab/pronunciations/cac17cff.mp3
+课业与研究,作业要求,assignment-20,contents page,目录,,01-工程源码/public/extra-vocab/pronunciations/cbd5ac5a.mp3
+课业与研究,作业要求,assignment-21,subheadings,副标题,,01-工程源码/public/extra-vocab/pronunciations/7dadedc2.mp3
+课业与研究,作业要求,assignment-22,formatting,格式,,01-工程源码/public/extra-vocab/pronunciations/633d728e.mp3
+课业与研究,作业要求,assignment-23,numbering,编码,,01-工程源码/public/extra-vocab/pronunciations/cf4892a8.mp3
+课业与研究,作业要求,assignment-24,page numbers,页码,,01-工程源码/public/extra-vocab/pronunciations/963b2414.mp3
+课业与研究,作业要求,assignment-25,headers,页眉,,01-工程源码/public/extra-vocab/pronunciations/d665d9e9.mp3
+课业与研究,作业要求,assignment-26,footers,页脚,,01-工程源码/public/extra-vocab/pronunciations/f7bd8ed3.mp3
+课业与研究,作业要求,assignment-27,bullet points,要点列举,,01-工程源码/public/extra-vocab/pronunciations/1fc83ff0.mp3
+课业与研究,作业要求,assignment-28,checklist,清单，一览表,,01-工程源码/public/extra-vocab/pronunciations/e418134f.mp3
+课业与研究,研究方法,assignment-29,study,研究,,01-工程源码/public/extra-vocab/pronunciations/ee4a05ee.mp3
+课业与研究,研究方法,assignment-30,branch,分支,,01-工程源码/public/extra-vocab/pronunciations/b6873945.mp3
+课业与研究,研究方法,assignment-31,identify,鉴定，验明,,01-工程源码/public/extra-vocab/pronunciations/b570d41d.mp3
+课业与研究,研究方法,assignment-32,research,研究,,01-工程源码/public/extra-vocab/pronunciations/62dbcecc.mp3
+课业与研究,研究方法,assignment-33,investigation,调查,,01-工程源码/public/extra-vocab/pronunciations/039c1ef9.mp3
+课业与研究,研究方法,assignment-34,survey,调查,,01-工程源码/public/extra-vocab/pronunciations/5d222127.mp3
+课业与研究,研究方法,assignment-35,"data, statistics, figure",数据,data / figure / statistics,01-工程源码/public/extra-vocab/pronunciations/d872e2a5.mp3
+课业与研究,研究方法,assignment-36,questionnaire,问卷调查,,01-工程源码/public/extra-vocab/pronunciations/37e96daa.mp3
+课业与研究,研究方法,assignment-37,response rate,回复率,,01-工程源码/public/extra-vocab/pronunciations/263bb348.mp3
+课业与研究,研究方法,assignment-38,Interview,采访,,01-工程源码/public/extra-vocab/pronunciations/4f104694.mp3
+课业与研究,研究方法,assignment-39,telephone interview,电话采访,,01-工程源码/public/extra-vocab/pronunciations/4c071e24.mp3
+课业与研究,研究方法,assignment-40,face-to-face interview,面对面的采访,,01-工程源码/public/extra-vocab/pronunciations/73e1cec3.mp3
+课业与研究,研究方法,assignment-41,taped interview,录音采访,,01-工程源码/public/extra-vocab/pronunciations/ec4b81b0.mp3
+课业与研究,研究方法,assignment-42,observation,观察,,01-工程源码/public/extra-vocab/pronunciations/8268f3ed.mp3
+课业与研究,评估,assignment-43,review,批改,,01-工程源码/public/extra-vocab/pronunciations/225772e1.mp3
+课业与研究,评估,assignment-44,evaluation,评估,,01-工程源码/public/extra-vocab/pronunciations/6cf4a25f.mp3
+课业与研究,评估,assignment-45,marking criteria,评分标准,,01-工程源码/public/extra-vocab/pronunciations/e10655c5.mp3
+课业与研究,评估,assignment-46,feedback,反馈,,01-工程源码/public/extra-vocab/pronunciations/3684a602.mp3
+课业与研究,评估,assignment-47,oral / written test,口（笔）试,oral test / written test,01-工程源码/public/extra-vocab/pronunciations/0585c33f.mp3
+课业与研究,评估,assignment-48,placement test,分级考试,,01-工程源码/public/extra-vocab/pronunciations/7ec47ae4.mp3
+图书馆,借阅与资料,library-1,Loan,借阅；借出物,,01-工程源码/public/extra-vocab/pronunciations/ec07635b.mp3
+图书馆,借阅与资料,library-2,reference book,参考书,,01-工程源码/public/extra-vocab/pronunciations/50f23943.mp3
+图书馆,借阅与资料,library-3,fiction,小说,,01-工程源码/public/extra-vocab/pronunciations/f41adfe3.mp3
+图书馆,借阅与资料,library-4,textbooks,教材,,01-工程源码/public/extra-vocab/pronunciations/8ae69840.mp3
+图书馆,借阅与资料,library-5,periodical,期刊,,01-工程源码/public/extra-vocab/pronunciations/3a6ce931.mp3
+图书馆,借阅与资料,library-6,current / back issue,现（过）刊,back issue / current issue,01-工程源码/public/extra-vocab/pronunciations/96d5be25.mp3
+图书馆,借阅与资料,library-7,journal,学术期刊,,01-工程源码/public/extra-vocab/pronunciations/c1875f78.mp3
+图书馆,借阅与资料,library-8,"newspaper (local, national)",报纸（地方或全国性报纸）,,01-工程源码/public/extra-vocab/pronunciations/20093d88.mp3
+图书馆,借阅与资料,library-9,magazine,杂志,,01-工程源码/public/extra-vocab/pronunciations/87729ba3.mp3
+图书馆,借阅与资料,library-10,category,种类,,01-工程源码/public/extra-vocab/pronunciations/cf2f4271.mp3
+图书馆,借阅与资料,library-11,publisher,出版人，出版方,,01-工程源码/public/extra-vocab/pronunciations/ae48717f.mp3
+图书馆,借阅与资料,library-12,press,出版社,,01-工程源码/public/extra-vocab/pronunciations/01fcf9b4.mp3
+图书馆,借阅与资料,library-13,author,作者,,01-工程源码/public/extra-vocab/pronunciations/4f7aba56.mp3
+图书馆,借阅与资料,library-14,multimedia materials,多媒体资料,,01-工程源码/public/extra-vocab/pronunciations/f4544808.mp3
+图书馆,借阅与资料,library-15,audio-visual materials,音像材料,,01-工程源码/public/extra-vocab/pronunciations/510aa87e.mp3
+图书馆,借阅与资料,library-16,video,录像,,01-工程源码/public/extra-vocab/pronunciations/cef90b6c.mp3
+图书馆,借阅与资料,library-17,cassette,磁带,,01-工程源码/public/extra-vocab/pronunciations/776ce8b9.mp3
+图书馆,借阅与资料,library-18,tape,录像带,,01-工程源码/public/extra-vocab/pronunciations/ea4ab745.mp3
+图书馆,借阅流程,library-19,borrowing/loan period,借阅期限,borrowing period / loan period,01-工程源码/public/extra-vocab/pronunciations/ab2c0679.mp3
+图书馆,借阅流程,library-20,due date,还书日,,01-工程源码/public/extra-vocab/pronunciations/fa0e394b.mp3
+图书馆,借阅流程,library-21,overdue,过期,,01-工程源码/public/extra-vocab/pronunciations/82dea08b.mp3
+图书馆,借阅流程,library-22,fines,罚款,,01-工程源码/public/extra-vocab/pronunciations/32a3eaba.mp3
+图书馆,借阅流程,library-23,renew,续借,,01-工程源码/public/extra-vocab/pronunciations/f4667bee.mp3
+图书馆,借阅流程,library-24,recall,召回或催还借出的馆藏,,01-工程源码/public/extra-vocab/pronunciations/5a81bdb0.mp3
+图书馆,图书馆设施,library-25,CD-ROM,只读光盘,,01-工程源码/public/extra-vocab/pronunciations/8b3ac881.mp3
+图书馆,图书馆设施,library-26,database,数据库,,01-工程源码/public/extra-vocab/pronunciations/a165ddb8.mp3
+图书馆,图书馆设施,library-27,Internet access,网络接入,,01-工程源码/public/extra-vocab/pronunciations/54c22e6e.mp3
+图书馆,图书馆设施,library-28,laptop,笔记本电脑,,01-工程源码/public/extra-vocab/pronunciations/5b9dcc2d.mp3
+图书馆,图书馆设施,library-29,scanner,扫描仪,,01-工程源码/public/extra-vocab/pronunciations/9310da45.mp3
+图书馆,图书馆设施,library-30,photocopier,复印机,,01-工程源码/public/extra-vocab/pronunciations/77ca282d.mp3
+图书馆,图书馆设施,library-31,laser printer,激光打印机,,01-工程源码/public/extra-vocab/pronunciations/5b1a9d90.mp3
+图书馆,图书馆设施,library-32,microscope,显微镜,,01-工程源码/public/extra-vocab/pronunciations/a35b7ef1.mp3
+校园设施,校园设施,campus-1,equipment room,器材室,,01-工程源码/public/extra-vocab/pronunciations/331c1f4a.mp3
+校园设施,校园设施,campus-2,media room,媒体室,,01-工程源码/public/extra-vocab/pronunciations/9e526106.mp3
+校园设施,校园设施,campus-3,resources room,资源室,,01-工程源码/public/extra-vocab/pronunciations/6525639d.mp3
+校园设施,校园设施,campus-4,computer center,计算机中心,computer center / computer centre,01-工程源码/public/extra-vocab/pronunciations/0c563151.mp3
+校园设施,校园设施,campus-5,laboratory,实验室,,01-工程源码/public/extra-vocab/pronunciations/b59799e0.mp3
+校园设施,校园设施,campus-6,main hall,大厅，礼堂,,01-工程源码/public/extra-vocab/pronunciations/f9fc9e03.mp3
+校园设施,校园设施,campus-7,lecture room,阶梯教室,,01-工程源码/public/extra-vocab/pronunciations/f10b6114.mp3
+校园设施,校园设施,campus-8,lecture theater,演讲厅,lecture theater / lecture theatre,01-工程源码/public/extra-vocab/pronunciations/cd675b80.mp3
+校园设施,校园设施,campus-9,drama theater,剧院,drama theater / drama theatre,01-工程源码/public/extra-vocab/pronunciations/f1701619.mp3
+校园设施,校园设施,campus-10,cafeteria,自助小餐厅,,01-工程源码/public/extra-vocab/pronunciations/41e90d4d.mp3
+校园设施,校园设施,campus-11,dining room,食堂,,01-工程源码/public/extra-vocab/pronunciations/547125cb.mp3
+校园设施,校园设施,campus-12,diner,饭馆,,01-工程源码/public/extra-vocab/pronunciations/c9015977.mp3
+校园设施,校园设施,campus-13,hall（s） of residence,宿舍,,01-工程源码/public/extra-vocab/pronunciations/37e0b5f3.mp3
+校园设施,校园设施,campus-14,living quarters,居住区,,01-工程源码/public/extra-vocab/pronunciations/cd968f0d.mp3
+校园设施,校园设施,campus-15,student health center,医务室,student health center / student health centre,01-工程源码/public/extra-vocab/pronunciations/f05388d7.mp3
+校园设施,校园设施,campus-16,insurance center,保险中心,insurance center / insurance centre,01-工程源码/public/extra-vocab/pronunciations/370ee044.mp3
+校园设施,校园设施,campus-17,refectory,自助餐厅,,01-工程源码/public/extra-vocab/pronunciations/8fc1e0c2.mp3
+校园设施,校园设施,campus-18,cafeteria,自助餐厅,,01-工程源码/public/extra-vocab/pronunciations/41e90d4d.mp3
+校园设施,校园设施,campus-19,campus,校园,,01-工程源码/public/extra-vocab/pronunciations/922a3880.mp3
+校园设施,校园设施,campus-20,common room,(英)师生公用的休息室,,01-工程源码/public/extra-vocab/pronunciations/b441bba7.mp3
+校园设施,校园设施,campus-21,nursery,托儿所,,01-工程源码/public/extra-vocab/pronunciations/5e904ee3.mp3
+校园设施,校园设施,campus-22,child care center,托儿所,child care center / child care centre,01-工程源码/public/extra-vocab/pronunciations/7d267f7f.mp3
+校园设施,校园设施,campus-23,counseling center,咨询中心,counseling center / counseling centre / counselling center / counselling centre,01-工程源码/public/extra-vocab/pronunciations/fa1cef01.mp3
+校园设施,校园设施,campus-24,dorm/dormitory,宿舍,dorm / dormitory / hall of residence / halls of residence,01-工程源码/public/extra-vocab/pronunciations/3ec2096d.mp3
+校园设施,校园设施,campus-25,parking lot,停车场,car park / parking lot,01-工程源码/public/extra-vocab/pronunciations/a88733c8.mp3
+校园设施,校园设施,campus-26,parking regulations,停车规定,,01-工程源码/public/extra-vocab/pronunciations/7ae0d386.mp3
+校园设施,校园设施,campus-27,teaching building,教学楼/教室楼,,01-工程源码/public/extra-vocab/pronunciations/3957443e.mp3
+校园设施,校园设施,campus-28,administrating office /admin office,行政办公室,admin office / administrating office / administration office / administrative office,01-工程源码/public/extra-vocab/pronunciations/70ddd82b.mp3
+校园设施,校园设施,campus-29,student union,学生会,,01-工程源码/public/extra-vocab/pronunciations/afb85627.mp3
+校园设施,校园设施,campus-30,society,学生社团,,01-工程源码/public/extra-vocab/pronunciations/a9752cc5.mp3
+校园设施,校园设施,campus-31,club,学生俱乐部,,01-工程源码/public/extra-vocab/pronunciations/6d072a8d.mp3
+经济,经济,economics-1,overheads,经费,,01-工程源码/public/extra-vocab/pronunciations/89836332.mp3
+经济,经济,economics-2,outlay,经费,,01-工程源码/public/extra-vocab/pronunciations/23130713.mp3
+经济,经济,economics-3,investment,投资,,01-工程源码/public/extra-vocab/pronunciations/75cdce8c.mp3
+经济,经济,economics-4,capital,资本,,01-工程源码/public/extra-vocab/pronunciations/e12037ab.mp3
+经济,经济,economics-5,strike,罢工,,01-工程源码/public/extra-vocab/pronunciations/25b4af4f.mp3
+经济,经济,economics-6,takeover,收购,,01-工程源码/public/extra-vocab/pronunciations/b43299ec.mp3
+经济,经济,economics-7,issue,发行,,01-工程源码/public/extra-vocab/pronunciations/ba4d2440.mp3
+经济,经济,economics-8,stock,股票,,01-工程源码/public/extra-vocab/pronunciations/c20c8395.mp3
+经济,经济,economics-9,share,股份,,01-工程源码/public/extra-vocab/pronunciations/a9c9fc38.mp3
+经济,经济,economics-10,stock market,股市,,01-工程源码/public/extra-vocab/pronunciations/7f9a4c9b.mp3
+经济,经济,economics-11,market share,市场份额,,01-工程源码/public/extra-vocab/pronunciations/f2ff919a.mp3
+经济,经济,economics-12,outlet,商店,,01-工程源码/public/extra-vocab/pronunciations/1e1d8c90.mp3
+经济,经济,economics-13,chain,连锁,,01-工程源码/public/extra-vocab/pronunciations/60b4a3d6.mp3
+经济,经济,economics-14,retail,零售,,01-工程源码/public/extra-vocab/pronunciations/8abcc8a2.mp3
+经济,经济,economics-15,wholesale,批发,,01-工程源码/public/extra-vocab/pronunciations/9e0543ff.mp3
+经济,经济,economics-16,distributer,分销商,,01-工程源码/public/extra-vocab/pronunciations/a60583e4.mp3
+经济,经济,economics-17,marketing,市场营销,,01-工程源码/public/extra-vocab/pronunciations/e82bd96f.mp3
+经济,经济,economics-18,campaign,宣传或营销活动,,01-工程源码/public/extra-vocab/pronunciations/bed023b3.mp3
+经济,经济,economics-19,advertising,广告,,01-工程源码/public/extra-vocab/pronunciations/8b49c769.mp3
+经济,经济,economics-20,sales,销售额,,01-工程源码/public/extra-vocab/pronunciations/869c16b7.mp3
+经济,经济,economics-21,profit,利润,,01-工程源码/public/extra-vocab/pronunciations/b5a63c47.mp3
+经济,经济,economics-22,product,产品,,01-工程源码/public/extra-vocab/pronunciations/e548412c.mp3
+经济,经济,economics-23,production,生产,,01-工程源码/public/extra-vocab/pronunciations/0094fd1a.mp3
+经济,经济,economics-24,manufacture,生产,,01-工程源码/public/extra-vocab/pronunciations/d972b4e2.mp3
+经济,经济,economics-25,manufacturer,制造商,,01-工程源码/public/extra-vocab/pronunciations/df923eb0.mp3
+经济,经济,economics-26,storehouse/warehouse,仓库,storehouse / warehouse,01-工程源码/public/extra-vocab/pronunciations/e9c19fae.mp3
+经济,经济,economics-27,competition,竞争,,01-工程源码/public/extra-vocab/pronunciations/3ea18438.mp3
+经济,经济,economics-28,cooperation,合作,,01-工程源码/public/extra-vocab/pronunciations/af64ef34.mp3
+经济,经济,economics-29,interest rates,利率,,01-工程源码/public/extra-vocab/pronunciations/a8bafcd8.mp3
+经济,经济,economics-30,training,培训,,01-工程源码/public/extra-vocab/pronunciations/7b9b7437.mp3
+经济,经济,economics-31,favorable terms,优惠的条款,,01-工程源码/public/extra-vocab/pronunciations/7930a040.mp3
+经济,经济,economics-32,innovation,创新,,01-工程源码/public/extra-vocab/pronunciations/fde2324a.mp3
+经济,经济,economics-33,outdated,落后的,,01-工程源码/public/extra-vocab/pronunciations/af29ebcd.mp3
+经济,经济,economics-34,machinery,机器（总称）,,01-工程源码/public/extra-vocab/pronunciations/0ea03597.mp3
+经济,经济,economics-35,management team/ layers,管理层,management layers / management team,01-工程源码/public/extra-vocab/pronunciations/ac087173.mp3
+经济,经济,economics-36,employer,雇主,,01-工程源码/public/extra-vocab/pronunciations/04b6fc84.mp3
+经济,经济,economics-37,employee,雇员,,01-工程源码/public/extra-vocab/pronunciations/13b71421.mp3
+经济,经济,economics-38,staff,员工,,01-工程源码/public/extra-vocab/pronunciations/675ca4d1.mp3
+经济,经济,economics-39,applicant,申请者,,01-工程源码/public/extra-vocab/pronunciations/53244ac1.mp3
+经济,经济,economics-40,corporate,公司的；企业的,,01-工程源码/public/extra-vocab/pronunciations/8570b804.mp3
+经济,经济,economics-41,organization,组织,organisation / organization,01-工程源码/public/extra-vocab/pronunciations/b66efbea.mp3
+经济,经济,economics-42,corporate crime,企业犯罪,,01-工程源码/public/extra-vocab/pronunciations/94847052.mp3
+经济,经济,economics-43,embezzlement,盗用，侵吞,,01-工程源码/public/extra-vocab/pronunciations/ce4564c5.mp3
+经济,经济,economics-44,fraud,诈骗,,01-工程源码/public/extra-vocab/pronunciations/02d027a1.mp3
+经济,经济,economics-45,import,进口,,01-工程源码/public/extra-vocab/pronunciations/112a90d4.mp3
+经济,经济,economics-46,export,出口,,01-工程源码/public/extra-vocab/pronunciations/fb080cb3.mp3
+生物,生物,biology-1,species,物种,,01-工程源码/public/extra-vocab/pronunciations/c037b379.mp3
+生物,生物,biology-2,sub-species,亚种,,01-工程源码/public/extra-vocab/pronunciations/46e08bd6.mp3
+生物,生物,biology-3,gene pool,基因库,,01-工程源码/public/extra-vocab/pronunciations/0ffbfa6e.mp3
+生物,生物,biology-4,ancestor,祖先,,01-工程源码/public/extra-vocab/pronunciations/92343da0.mp3
+生物,生物,biology-5,descend,传承,,01-工程源码/public/extra-vocab/pronunciations/3fd9f805.mp3
+生物,生物,biology-6,breed,繁殖,,01-工程源码/public/extra-vocab/pronunciations/d86f2671.mp3
+生物,生物,biology-7,rear,养育,,01-工程源码/public/extra-vocab/pronunciations/d8dfb383.mp3
+生物,生物,biology-8,extinction,灭绝,,01-工程源码/public/extra-vocab/pronunciations/3f71f8f2.mp3
+生物,生物,biology-9,endanger,濒危,,01-工程源码/public/extra-vocab/pronunciations/66af91c9.mp3
+生物,生物,biology-10,threaten,威胁,,01-工程源码/public/extra-vocab/pronunciations/a17256c6.mp3
+生物,生物,biology-11,eradicate,灭绝,,01-工程源码/public/extra-vocab/pronunciations/ca030b35.mp3
+生物,生物,biology-12,infest,感染,,01-工程源码/public/extra-vocab/pronunciations/5a845a28.mp3
+生物,生物,biology-13,introduced animals,外来动物,,01-工程源码/public/extra-vocab/pronunciations/a91c696f.mp3
+生物,生物,biology-14,wildlife reserve,野生动物保护区,,01-工程源码/public/extra-vocab/pronunciations/1c628853.mp3
+生物,生物,biology-15,nature reserve,自然保护区,,01-工程源码/public/extra-vocab/pronunciations/8190fa82.mp3
+生物,生物,biology-16,sanctuary,保护区,,01-工程源码/public/extra-vocab/pronunciations/edf5ac69.mp3
+生物,生物,biology-17,refuge,保护区,,01-工程源码/public/extra-vocab/pronunciations/55d57529.mp3
+生物,生物,biology-18,habitat,栖息地,,01-工程源码/public/extra-vocab/pronunciations/f8c81f90.mp3
+生物,生物,biology-19,prohibit,禁止,,01-工程源码/public/extra-vocab/pronunciations/42d52ae6.mp3
+生物,生物,biology-20,quarantine service,检疫局,,01-工程源码/public/extra-vocab/pronunciations/47230126.mp3
+生物,生物,biology-21,creature,生物,,01-工程源码/public/extra-vocab/pronunciations/22ad1198.mp3
+生物,生物,biology-22,parasite,寄生虫,,01-工程源码/public/extra-vocab/pronunciations/ef7cf0e0.mp3
+生物,生物,biology-23,mite(s),螨虫,mite / mites,01-工程源码/public/extra-vocab/pronunciations/7aa37f50.mp3
+生物,生物,biology-24,pest,害虫,,01-工程源码/public/extra-vocab/pronunciations/bdf28679.mp3
+生物,生物,biology-25,insect,昆虫,,01-工程源码/public/extra-vocab/pronunciations/ccce80a1.mp3
+生物,生物,biology-26,honey bee,蜜蜂,,01-工程源码/public/extra-vocab/pronunciations/633e6b28.mp3
+生物,生物,biology-27,reptile,爬行动物,,01-工程源码/public/extra-vocab/pronunciations/1c8c37f4.mp3
+生物,生物,biology-28,snake,蛇,,01-工程源码/public/extra-vocab/pronunciations/aff5e25b.mp3
+生物,生物,biology-29,ostrich,鸵鸟,,01-工程源码/public/extra-vocab/pronunciations/218148db.mp3
+生物,生物,biology-30,falcon,猎鹰,,01-工程源码/public/extra-vocab/pronunciations/c1abeea8.mp3
+生物,生物,biology-31,pigeon,鸽子,,01-工程源码/public/extra-vocab/pronunciations/76fb2937.mp3
+生物,生物,biology-32,owl,猫头鹰,,01-工程源码/public/extra-vocab/pronunciations/a715b2e5.mp3
+生物,生物,biology-33,dinosaur,恐龙,,01-工程源码/public/extra-vocab/pronunciations/774a915a.mp3
+生物,生物,biology-34,mammal,哺乳动物,,01-工程源码/public/extra-vocab/pronunciations/61c8af28.mp3
+生物,生物,biology-35,lion,狮子,,01-工程源码/public/extra-vocab/pronunciations/f2dead7f.mp3
+生物,生物,biology-36,whale,鲸鱼,,01-工程源码/public/extra-vocab/pronunciations/670001f6.mp3
+生物,生物,biology-37,crow,乌鸦,,01-工程源码/public/extra-vocab/pronunciations/93630b5e.mp3
+生物,生物,biology-38,dolphin,海豚,,01-工程源码/public/extra-vocab/pronunciations/0f93019f.mp3
+生物,生物,biology-39,shark,鲨鱼,,01-工程源码/public/extra-vocab/pronunciations/a7c9f912.mp3
+生物,生物,biology-40,kiwi,几维鸟,,01-工程源码/public/extra-vocab/pronunciations/bffdf499.mp3
+生物,生物,biology-41,ostrich,鸵鸟,,01-工程源码/public/extra-vocab/pronunciations/218148db.mp3
+生物,生物,biology-42,penguin,企鹅,,01-工程源码/public/extra-vocab/pronunciations/2efc387f.mp3
+生物,生物,biology-43,pollinate,授粉,,01-工程源码/public/extra-vocab/pronunciations/e9e0d4a5.mp3
+生物,生物,biology-44,flora,植物群,,01-工程源码/public/extra-vocab/pronunciations/b9ef5c75.mp3
+生物,生物,biology-45,sting,（昆虫）叮咬,,01-工程源码/public/extra-vocab/pronunciations/cd08a4de.mp3
+生物,生物,biology-46,sense of smell,嗅觉,,01-工程源码/public/extra-vocab/pronunciations/b6e0ed25.mp3
+生物,生物,biology-47,vision,视觉，视野,,01-工程源码/public/extra-vocab/pronunciations/17c64e29.mp3
+生物,生物,biology-48,eye-sight,视力,,01-工程源码/public/extra-vocab/pronunciations/2c40adae.mp3
+生物,生物,biology-49,skeleton,骨骼,,01-工程源码/public/extra-vocab/pronunciations/b14c976e.mp3
+生物,生物,biology-50,limbs,四肢,,01-工程源码/public/extra-vocab/pronunciations/31ce0bae.mp3
+生物,生物,biology-51,hoof,蹄子,,01-工程源码/public/extra-vocab/pronunciations/a1ccf299.mp3
+生物,生物,biology-52,horn,角,,01-工程源码/public/extra-vocab/pronunciations/a7fc5a40.mp3
+生物,生物,biology-53,hair/fur,皮毛,fur / hair,01-工程源码/public/extra-vocab/pronunciations/d4b676b9.mp3
+生物,生物,biology-54,skin/hide,兽皮,hide / skin,01-工程源码/public/extra-vocab/pronunciations/336b65b8.mp3
+生物,生物,biology-55,leather,皮革,,01-工程源码/public/extra-vocab/pronunciations/92b18d26.mp3
+生物,生物,biology-56,mane,鬃毛,,01-工程源码/public/extra-vocab/pronunciations/d5977cbe.mp3
+生物,生物,biology-57,pouch,育儿袋,,01-工程源码/public/extra-vocab/pronunciations/1a2509a4.mp3
+生物,生物,biology-58,scale,鱼鳞,,01-工程源码/public/extra-vocab/pronunciations/82971c71.mp3
+生物,生物,biology-59,tail,尾巴,,01-工程源码/public/extra-vocab/pronunciations/0f39a863.mp3
+生物,生物,biology-60,fin(s),鱼鳍,fin / fins,01-工程源码/public/extra-vocab/pronunciations/c8e4a51a.mp3
+生物,生物,biology-61,beak,喙,,01-工程源码/public/extra-vocab/pronunciations/a1527088.mp3
+生物,生物,biology-62,feather,羽毛,,01-工程源码/public/extra-vocab/pronunciations/41375928.mp3
+生物,生物,biology-63,wings,翅膀,,01-工程源码/public/extra-vocab/pronunciations/18fa64cb.mp3
+生物,生物,biology-64,flightless,不会飞的,,01-工程源码/public/extra-vocab/pronunciations/11e84756.mp3
+生物,生物,biology-65,chick,雏鸟,,01-工程源码/public/extra-vocab/pronunciations/f697ec5b.mp3
+生物,生物,biology-66,hatch,孵化,,01-工程源码/public/extra-vocab/pronunciations/5ee4e081.mp3
+生物,生物,biology-67,pellet(s),坚硬小球，团粒,pellet / pellets,01-工程源码/public/extra-vocab/pronunciations/12917cdf.mp3
+农业,农业,agriculture-1,produce,农产品,,01-工程源码/public/extra-vocab/pronunciations/f6485bef.mp3
+农业,农业,agriculture-2,livestock,牲畜,,01-工程源码/public/extra-vocab/pronunciations/68f8c7a3.mp3
+农业,农业,agriculture-3,poultry,家禽,,01-工程源码/public/extra-vocab/pronunciations/760860d2.mp3
+农业,农业,agriculture-4,fish stock,养鱼业,,01-工程源码/public/extra-vocab/pronunciations/a6726551.mp3
+农业,农业,agriculture-5,cattle,牛群,,01-工程源码/public/extra-vocab/pronunciations/6df0dd6e.mp3
+农业,农业,agriculture-6,herd,（兽）群,,01-工程源码/public/extra-vocab/pronunciations/203b6438.mp3
+农业,农业,agriculture-7,crops,农作物,,01-工程源码/public/extra-vocab/pronunciations/21f2cd6c.mp3
+农业,农业,agriculture-8,cereal crops,谷物,,01-工程源码/public/extra-vocab/pronunciations/cab732ca.mp3
+农业,农业,agriculture-9,wheat,小麦,,01-工程源码/public/extra-vocab/pronunciations/043cb490.mp3
+农业,农业,agriculture-10,barley,大麦,,01-工程源码/public/extra-vocab/pronunciations/153be794.mp3
+农业,农业,agriculture-11,grain,谷粒,,01-工程源码/public/extra-vocab/pronunciations/9560744c.mp3
+农业,农业,agriculture-12,farmland,农地,,01-工程源码/public/extra-vocab/pronunciations/96a08e78.mp3
+农业,农业,agriculture-13,plough,犁；耕地,,01-工程源码/public/extra-vocab/pronunciations/493ae15a.mp3
+农业,农业,agriculture-14,cultivation,耕作,,01-工程源码/public/extra-vocab/pronunciations/dc06353f.mp3
+农业,农业,agriculture-15,husbandry,农业，耕作,,01-工程源码/public/extra-vocab/pronunciations/2b61719d.mp3
+农业,农业,agriculture-16,animal husbandry,畜牧,,01-工程源码/public/extra-vocab/pronunciations/1ae672db.mp3
+农业,农业,agriculture-17,irrigation,灌溉,,01-工程源码/public/extra-vocab/pronunciations/6ea7fe81.mp3
+农业,农业,agriculture-18,pot,罐子,,01-工程源码/public/extra-vocab/pronunciations/5533661c.mp3
+农业,农业,agriculture-19,pottery,陶器,,01-工程源码/public/extra-vocab/pronunciations/ba0abb42.mp3
+农业,农业,agriculture-20,clay,粘土,,01-工程源码/public/extra-vocab/pronunciations/4a250888.mp3
+农业,农业,agriculture-21,stone age,石器时代,,01-工程源码/public/extra-vocab/pronunciations/b26ab5b1.mp3
+农业,农业,agriculture-22,Neolithic,新石器时代的,,01-工程源码/public/extra-vocab/pronunciations/de039c42.mp3
+农业,农业,agriculture-23,hunter-gatherer,狩猎和采集者,,01-工程源码/public/extra-vocab/pronunciations/79947072.mp3
+农业,农业,agriculture-24,dwellings,居住地,,01-工程源码/public/extra-vocab/pronunciations/0771e9fa.mp3
+农业,农业,agriculture-25,dweller,居民,dweller / inhabitant / resident,01-工程源码/public/extra-vocab/pronunciations/1f7629e8.mp3
+农业,农业,agriculture-26,inhabitant,居民,dweller / inhabitant / resident,01-工程源码/public/extra-vocab/pronunciations/13d08255.mp3
+农业,农业,agriculture-27,craftsman,工匠,,01-工程源码/public/extra-vocab/pronunciations/027b410a.mp3
+农业,农业,agriculture-28,carpenter,木匠,,01-工程源码/public/extra-vocab/pronunciations/e272d977.mp3
+农业,农业,agriculture-29,merchant,商人,merchant / trader,01-工程源码/public/extra-vocab/pronunciations/1a2d0ed5.mp3
+农业,农业,agriculture-30,money-lender,借贷者,,01-工程源码/public/extra-vocab/pronunciations/1954c518.mp3
+农业,农业,agriculture-31,water wheel,水车,,01-工程源码/public/extra-vocab/pronunciations/29df787f.mp3
+农业,农业,agriculture-32,water mill,水磨坊,,01-工程源码/public/extra-vocab/pronunciations/cdb1c53a.mp3
+农业,农业,agriculture-33,quarry,采石场,,01-工程源码/public/extra-vocab/pronunciations/86a933a1.mp3
+农业,农业,agriculture-34,cottage,农舍,,01-工程源码/public/extra-vocab/pronunciations/906022be.mp3
+农业,农业,agriculture-35,stables,马厩,,01-工程源码/public/extra-vocab/pronunciations/cfb7107f.mp3
+农业,农业,agriculture-36,iron forge,打铁铺，锻铁厂,,01-工程源码/public/extra-vocab/pronunciations/4fe33114.mp3
+农业,农业,agriculture-37,furnace,熔炉,,01-工程源码/public/extra-vocab/pronunciations/42bc02a3.mp3
+农业,农业,agriculture-38,grinding shop,磨坊,,01-工程源码/public/extra-vocab/pronunciations/6a163c7d.mp3
+农业,农业,agriculture-39,engine room,发动机房,,01-工程源码/public/extra-vocab/pronunciations/9c8c4d9e.mp3
+农业,农业,agriculture-40,steam engine,蒸汽机,,01-工程源码/public/extra-vocab/pronunciations/91c95917.mp3
+农业,农业,agriculture-41,industry,工业,,01-工程源码/public/extra-vocab/pronunciations/129abbbf.mp3
+环境,环境,environment-1,incineration plants,垃圾焚化场,,01-工程源码/public/extra-vocab/pronunciations/a0ecb6b2.mp3
+环境,环境,environment-2,landfill sites,垃圾填埋场,,01-工程源码/public/extra-vocab/pronunciations/46dd4aa5.mp3
+环境,环境,environment-3,carbon dioxide emission,二氧化碳排放,,01-工程源码/public/extra-vocab/pronunciations/691a46eb.mp3
+环境,环境,environment-4,greenhouse effect,温室效应,,01-工程源码/public/extra-vocab/pronunciations/50740e71.mp3
+环境,环境,environment-5,greenhouse gas,温室气体,,01-工程源码/public/extra-vocab/pronunciations/fb8a794d.mp3
+环境,环境,environment-6,contamination,污染,,01-工程源码/public/extra-vocab/pronunciations/fa8f5b65.mp3
+环境,环境,environment-7,contaminant,污染物,,01-工程源码/public/extra-vocab/pronunciations/7324fde1.mp3
+环境,环境,environment-8,fuel,燃料,,01-工程源码/public/extra-vocab/pronunciations/0568738d.mp3
+环境,环境,environment-9,coal,煤,,01-工程源码/public/extra-vocab/pronunciations/f439b3da.mp3
+环境,环境,environment-10,firewood,柴火,,01-工程源码/public/extra-vocab/pronunciations/7260bb1c.mp3
+环境,环境,environment-11,fossil fuels,矿物燃料,,01-工程源码/public/extra-vocab/pronunciations/7e04a080.mp3
+环境,环境,environment-12,Ozone layer,臭氧层,,01-工程源码/public/extra-vocab/pronunciations/a039c095.mp3
+环境,环境,environment-13,carbon fuels,含碳燃料,,01-工程源码/public/extra-vocab/pronunciations/d69d00b9.mp3
+环境,环境,environment-14,recycling,回收再利用,,01-工程源码/public/extra-vocab/pronunciations/47d72c79.mp3
+环境,环境,environment-15,household waste,家庭垃圾,,01-工程源码/public/extra-vocab/pronunciations/84d80324.mp3
+环境,环境,environment-16,soil conditioner,土壤调节剂,,01-工程源码/public/extra-vocab/pronunciations/3fa472e0.mp3
+环境,环境,environment-17,recycling containers,回收容器,,01-工程源码/public/extra-vocab/pronunciations/c4b6a41f.mp3
+环境,环境,environment-18,raw materials,原始材料,,01-工程源码/public/extra-vocab/pronunciations/845f76cb.mp3
+环境,环境,environment-19,virgin materials,原材料,,01-工程源码/public/extra-vocab/pronunciations/dc19302e.mp3
+环境,环境,environment-20,drop-off sites,回收站,,01-工程源码/public/extra-vocab/pronunciations/48136b28.mp3
+环境,环境,environment-21,bring banks,社区分类回收点,,01-工程源码/public/extra-vocab/pronunciations/27843fa8.mp3
+环境,环境,environment-22,toughened glass,强化玻璃,,01-工程源码/public/extra-vocab/pronunciations/b106439e.mp3
+环境,环境,environment-23,plastic bags,塑料袋,,01-工程源码/public/extra-vocab/pronunciations/01531142.mp3
+环境,环境,environment-24,water filtration,水过滤,,01-工程源码/public/extra-vocab/pronunciations/0008050a.mp3
+环境,环境,environment-25,fiberglass manufacture,玻璃纤维制造,,01-工程源码/public/extra-vocab/pronunciations/67ee2a9a.mp3
+环境,环境,environment-26,crushed glass,碎玻璃,,01-工程源码/public/extra-vocab/pronunciations/183d476d.mp3
+环境,环境,environment-27,polystyrene cups,聚苯乙烯杯子,,01-工程源码/public/extra-vocab/pronunciations/2ded52a0.mp3
+环境,环境,environment-28,temperature,温度,,01-工程源码/public/extra-vocab/pronunciations/e9f2a935.mp3
+环境,环境,environment-29,humid,潮湿,,01-工程源码/public/extra-vocab/pronunciations/57610944.mp3
+环境,环境,environment-30,humidity,潮湿,,01-工程源码/public/extra-vocab/pronunciations/25c5b9a0.mp3
+环境,环境,environment-31,landscape,风景，地形,,01-工程源码/public/extra-vocab/pronunciations/20b9b4f2.mp3
+环境,环境,environment-32,vegetation,植被,,01-工程源码/public/extra-vocab/pronunciations/2fe44b4d.mp3
+环境,环境,environment-33,climate change,气候变化,,01-工程源码/public/extra-vocab/pronunciations/849dc28c.mp3
+环境,环境,environment-34,windy,有风的,,01-工程源码/public/extra-vocab/pronunciations/1af8295a.mp3
+环境,环境,environment-35,inland,内陆的,,01-工程源码/public/extra-vocab/pronunciations/2d5b2ebf.mp3
+环境,环境,environment-36,shady,有树阴的,,01-工程源码/public/extra-vocab/pronunciations/b1925bd6.mp3
+环境,环境,environment-37,evaporate,蒸发,,01-工程源码/public/extra-vocab/pronunciations/62ff385e.mp3
+环境,环境,environment-38,leaf,叶子,,01-工程源码/public/extra-vocab/pronunciations/2648cd55.mp3
+环境,环境,environment-39,gust,阵风；狂风,,01-工程源码/public/extra-vocab/pronunciations/50dc5f0e.mp3
+环境,环境,environment-40,canyon,峡谷,,01-工程源码/public/extra-vocab/pronunciations/4622d7dd.mp3
+环境,环境,environment-41,ocean currents,洋流,,01-工程源码/public/extra-vocab/pronunciations/61a7b90d.mp3
+地理,地理,geography-1,geographical features,地理特征,,01-工程源码/public/extra-vocab/pronunciations/781b8266.mp3
+地理,地理,geography-2,physical features,物理特征,,01-工程源码/public/extra-vocab/pronunciations/2467bac7.mp3
+地理,地理,geography-3,dome,穹顶,,01-工程源码/public/extra-vocab/pronunciations/46efe13a.mp3
+地理,地理,geography-4,census,人口普查,,01-工程源码/public/extra-vocab/pronunciations/b8f1e89e.mp3
+地理,地理,geography-5,impact of tourism,旅游业影响,,01-工程源码/public/extra-vocab/pronunciations/97d93329.mp3
+地理,地理,geography-6,surface,地表,,01-工程源码/public/extra-vocab/pronunciations/1959cefc.mp3
+地理,地理,geography-7,Earth,地球,,01-工程源码/public/extra-vocab/pronunciations/25f414d7.mp3
+地理,地理,geography-8,Planet,行星,,01-工程源码/public/extra-vocab/pronunciations/849133f3.mp3
+地理,地理,geography-9,desert,沙漠,,01-工程源码/public/extra-vocab/pronunciations/2cb41ebc.mp3
+地理,地理,geography-10,hectares,公顷,,01-工程源码/public/extra-vocab/pronunciations/f3c3a0ee.mp3
+地理,地理,geography-11,caves,洞穴,,01-工程源码/public/extra-vocab/pronunciations/2eb31db1.mp3
+地理,地理,geography-12,drought,干旱,,01-工程源码/public/extra-vocab/pronunciations/d6697678.mp3
+地理,地理,geography-13,rainwater,雨水,,01-工程源码/public/extra-vocab/pronunciations/60ae6992.mp3
+地理,地理,geography-14,vegetation,植被,,01-工程源码/public/extra-vocab/pronunciations/2fe44b4d.mp3
+地理,地理,geography-15,wildlife,野生动物,,01-工程源码/public/extra-vocab/pronunciations/6975398f.mp3
+地理,地理,geography-16,shallow-rooted species,浅根物种,,01-工程源码/public/extra-vocab/pronunciations/3c30a641.mp3
+地理,地理,geography-17,fossil,化石,,01-工程源码/public/extra-vocab/pronunciations/53972c15.mp3
+地理,地理,geography-18,territory,领地,,01-工程源码/public/extra-vocab/pronunciations/ec10f909.mp3
+地理,地理,geography-19,plain,平原,,01-工程源码/public/extra-vocab/pronunciations/d3be3f67.mp3
+地理,地理,geography-20,plateau(x),高原,plateau / plateaux,01-工程源码/public/extra-vocab/pronunciations/96ebf249.mp3
+地理,地理,geography-21,cliff,悬崖,,01-工程源码/public/extra-vocab/pronunciations/618b7c41.mp3
+地理,地理,geography-22,landscape,地形,,01-工程源码/public/extra-vocab/pronunciations/20b9b4f2.mp3
+地理,地理,geography-23,erode,侵蚀；腐蚀,,01-工程源码/public/extra-vocab/pronunciations/019fb038.mp3
+地理,地理,geography-24,erosion,侵蚀；腐蚀作用,,01-工程源码/public/extra-vocab/pronunciations/8c2f16fe.mp3
+地理,地理,geography-25,sandstone,砂岩,,01-工程源码/public/extra-vocab/pronunciations/fd61e850.mp3
+地理,地理,geography-26,aboriginal,原住民的；土著的,,01-工程源码/public/extra-vocab/pronunciations/5132bec1.mp3
+地理,地理,geography-27,aborigine,原住民；土著居民,,01-工程源码/public/extra-vocab/pronunciations/d300bc6b.mp3
+地理,地理,geography-28,two-dimensional,二维的,,01-工程源码/public/extra-vocab/pronunciations/7af9a7bd.mp3
+地理,地理,geography-29,lifestyle,生活方式,,01-工程源码/public/extra-vocab/pronunciations/33df0f00.mp3
+地理,地理,geography-30,density,密度,,01-工程源码/public/extra-vocab/pronunciations/72b9059b.mp3
+地理,地理,geography-31,myths and legends,神话和传说,,01-工程源码/public/extra-vocab/pronunciations/7c851477.mp3
+地理,地理,geography-32,dynamic,（人或事物）相互作用的方式,,01-工程源码/public/extra-vocab/pronunciations/4f5296ae.mp3
+地理,地理,geography-33,cause and effect,因果关系,,01-工程源码/public/extra-vocab/pronunciations/e55d4f1e.mp3
+地理,地理,geography-34,technology,技术,,01-工程源码/public/extra-vocab/pronunciations/54867daf.mp3
+地理,地理,geography-35,pattern,模式,,01-工程源码/public/extra-vocab/pronunciations/873d0129.mp3
+地理,地理,geography-36,monitor,监查,,01-工程源码/public/extra-vocab/pronunciations/763e0219.mp3
+地理,地理,geography-37,interact,互动,,01-工程源码/public/extra-vocab/pronunciations/116b05cf.mp3
+地理,地理,geography-38,migration,迁移,,01-工程源码/public/extra-vocab/pronunciations/2b0b962b.mp3
+地理,地理,geography-39,traffic density,交通密度,,01-工程源码/public/extra-vocab/pronunciations/c910d056.mp3
+地理,地理,geography-40,population density,人口密度,,01-工程源码/public/extra-vocab/pronunciations/6c7e9352.mp3
+地理,地理,geography-41,ocean floor,海床,,01-工程源码/public/extra-vocab/pronunciations/672a6d6f.mp3
+地理,地理,geography-42,Landsat= land satellite,大地卫星,,01-工程源码/public/extra-vocab/pronunciations/9b0db5e0.mp3
+地理,地理,geography-43,satellite,卫星,,01-工程源码/public/extra-vocab/pronunciations/bebeacea.mp3
+地理,地理,geography-44,distortion,扭曲,,01-工程源码/public/extra-vocab/pronunciations/bc5efeaa.mp3
+地理,地理,geography-45,aerial,空气的,,01-工程源码/public/extra-vocab/pronunciations/c287fddb.mp3
+化学,化学,chemistry-1,carbon dioxide,二氧化碳,,01-工程源码/public/extra-vocab/pronunciations/99460fd4.mp3
+化学,化学,chemistry-2,ozone,臭氧,,01-工程源码/public/extra-vocab/pronunciations/cd2facb0.mp3
+化学,化学,chemistry-3,oxygen,氧气,,01-工程源码/public/extra-vocab/pronunciations/a92e48b1.mp3
+化学,化学,chemistry-4,metal,金属,,01-工程源码/public/extra-vocab/pronunciations/d756aedc.mp3
+化学,化学,chemistry-5,iron,铁,,01-工程源码/public/extra-vocab/pronunciations/4bafc27b.mp3
+化学,化学,chemistry-6,mineral,矿物质,,01-工程源码/public/extra-vocab/pronunciations/64b1b3a1.mp3
+化学,化学,chemistry-7,nutrition,营养物,,01-工程源码/public/extra-vocab/pronunciations/4ae5c817.mp3
+化学,化学,chemistry-8,salinity,盐分,,01-工程源码/public/extra-vocab/pronunciations/4d626e10.mp3
+化学,化学,chemistry-9,carbohydrate,碳水化合物,,01-工程源码/public/extra-vocab/pronunciations/52a2de79.mp3
+化学,化学,chemistry-10,amino acid,氨基酸,,01-工程源码/public/extra-vocab/pronunciations/06cbf9ae.mp3
+化学,化学,chemistry-11,protein,蛋白质,,01-工程源码/public/extra-vocab/pronunciations/42d8e900.mp3
+化学,化学,chemistry-12,vitamin,维生素,,01-工程源码/public/extra-vocab/pronunciations/e8dc0541.mp3
+化学,化学,chemistry-13,bitterness,苦味,,01-工程源码/public/extra-vocab/pronunciations/89330fec.mp3
+化学,化学,chemistry-14,sourness,酸味,,01-工程源码/public/extra-vocab/pronunciations/66a10467.mp3
+化学,化学,chemistry-15,kilocalorie,千卡,,01-工程源码/public/extra-vocab/pronunciations/343a93f7.mp3
+化学,化学,chemistry-16,metabolism,新陈代谢,,01-工程源码/public/extra-vocab/pronunciations/4dade520.mp3
+化学,化学,chemistry-17,photosynthesis,光合作用,,01-工程源码/public/extra-vocab/pronunciations/af7e11ef.mp3
+化学,化学,chemistry-18,fossil,化石,,01-工程源码/public/extra-vocab/pronunciations/53972c15.mp3
+化学,化学,chemistry-19,toxin,毒素,,01-工程源码/public/extra-vocab/pronunciations/1e5421cb.mp3
+化学,化学,chemistry-20,digest,消化,,01-工程源码/public/extra-vocab/pronunciations/f92455dd.mp3
+化学,化学,chemistry-21,indigestible,无法消化的,,01-工程源码/public/extra-vocab/pronunciations/ba845ada.mp3
+化学,化学,chemistry-22,aboriginal,原住民的；土著的,,01-工程源码/public/extra-vocab/pronunciations/5132bec1.mp3
+化学,化学,chemistry-23,aborigine,原住民；土著居民,,01-工程源码/public/extra-vocab/pronunciations/d300bc6b.mp3
+化学,化学,chemistry-24,two-dimensional,二维的,,01-工程源码/public/extra-vocab/pronunciations/7af9a7bd.mp3
+化学,化学,chemistry-25,lifestyle,生活方式,,01-工程源码/public/extra-vocab/pronunciations/33df0f00.mp3
+化学,化学,chemistry-26,density,密度,,01-工程源码/public/extra-vocab/pronunciations/72b9059b.mp3
+化学,化学,chemistry-27,myths and legends,神话和传说,,01-工程源码/public/extra-vocab/pronunciations/7c851477.mp3
+化学,化学,chemistry-28,dynamic,（人或事物）相互作用的方式,,01-工程源码/public/extra-vocab/pronunciations/4f5296ae.mp3
+化学,化学,chemistry-29,cause and effect,因果关系,,01-工程源码/public/extra-vocab/pronunciations/e55d4f1e.mp3
+化学,化学,chemistry-30,technology,技术,,01-工程源码/public/extra-vocab/pronunciations/54867daf.mp3
+化学,化学,chemistry-31,pattern,模式,,01-工程源码/public/extra-vocab/pronunciations/873d0129.mp3
+化学,化学,chemistry-32,monitor,监查,,01-工程源码/public/extra-vocab/pronunciations/763e0219.mp3
+化学,化学,chemistry-33,interact,互动,,01-工程源码/public/extra-vocab/pronunciations/116b05cf.mp3
+化学,化学,chemistry-34,migration,迁移,,01-工程源码/public/extra-vocab/pronunciations/2b0b962b.mp3
+化学,化学,chemistry-35,traffic density,交通密度,,01-工程源码/public/extra-vocab/pronunciations/c910d056.mp3
+化学,化学,chemistry-36,population density,人口密度,,01-工程源码/public/extra-vocab/pronunciations/6c7e9352.mp3
+化学,化学,chemistry-37,ocean floor,海床,,01-工程源码/public/extra-vocab/pronunciations/672a6d6f.mp3
+化学,化学,chemistry-38,Landsat= land satellite,大地卫星,,01-工程源码/public/extra-vocab/pronunciations/9b0db5e0.mp3
+化学,化学,chemistry-39,satellite,卫星,,01-工程源码/public/extra-vocab/pronunciations/bebeacea.mp3
+化学,化学,chemistry-40,distortion,扭曲,,01-工程源码/public/extra-vocab/pronunciations/bc5efeaa.mp3
+化学,化学,chemistry-41,aerial,空气的,,01-工程源码/public/extra-vocab/pronunciations/c287fddb.mp3
+高频词 1–100,其他高频词,freq-1,certificate,证明，执照,,01-工程源码/public/extra-vocab/pronunciations/45ec6270.mp3
+高频词 1–100,其他高频词,freq-2,barrier,障碍，栅栏,,01-工程源码/public/extra-vocab/pronunciations/3d693fa0.mp3
+高频词 1–100,其他高频词,freq-3,insurance,保险,,01-工程源码/public/extra-vocab/pronunciations/fa4900a7.mp3
+高频词 1–100,其他高频词,freq-4,refreshment,恢复，点心（复数）,,01-工程源码/public/extra-vocab/pronunciations/ad6d8b78.mp3
+高频词 1–100,其他高频词,freq-5,supervision,监督,,01-工程源码/public/extra-vocab/pronunciations/c13a88c4.mp3
+高频词 1–100,其他高频词,freq-6,segment,部分，段，分割,,01-工程源码/public/extra-vocab/pronunciations/f3c342e6.mp3
+高频词 1–100,其他高频词,freq-7,quiz,测验,,01-工程源码/public/extra-vocab/pronunciations/518796f4.mp3
+高频词 1–100,其他高频词,freq-8,theatrical,剧场的，戏剧的,,01-工程源码/public/extra-vocab/pronunciations/e053bcc4.mp3
+高频词 1–100,其他高频词,freq-9,cab,出租车,cab / taxi,01-工程源码/public/extra-vocab/pronunciations/f4743fb1.mp3
+高频词 1–100,其他高频词,freq-10,eyedrop,眼药水,,01-工程源码/public/extra-vocab/pronunciations/6a527a1f.mp3
+高频词 1–100,其他高频词,freq-11,innovation,创新,,01-工程源码/public/extra-vocab/pronunciations/fde2324a.mp3
+高频词 1–100,其他高频词,freq-12,velvet,天鹅绒,,01-工程源码/public/extra-vocab/pronunciations/fb16326b.mp3
+高频词 1–100,其他高频词,freq-13,diving,潜水,,01-工程源码/public/extra-vocab/pronunciations/43613dc0.mp3
+高频词 1–100,其他高频词,freq-14,violin,小提琴,,01-工程源码/public/extra-vocab/pronunciations/917807f0.mp3
+高频词 1–100,其他高频词,freq-15,embassy,大使馆,,01-工程源码/public/extra-vocab/pronunciations/9e705f53.mp3
+高频词 1–100,其他高频词,freq-16,texture,纹理，质地,,01-工程源码/public/extra-vocab/pronunciations/3c6468f4.mp3
+高频词 1–100,其他高频词,freq-17,rural,农村的，乡村的,,01-工程源码/public/extra-vocab/pronunciations/45e097bb.mp3
+高频词 1–100,其他高频词,freq-18,dairy,牛奶场，乳制品,,01-工程源码/public/extra-vocab/pronunciations/ee89421c.mp3
+高频词 1–100,其他高频词,freq-19,operation,操作，手术，经营，运转,,01-工程源码/public/extra-vocab/pronunciations/533e8106.mp3
+高频词 1–100,其他高频词,freq-20,auditorium,礼堂，观众席,,01-工程源码/public/extra-vocab/pronunciations/50ad1d1a.mp3
+高频词 1–100,其他高频词,freq-21,fertilizer,肥料,,01-工程源码/public/extra-vocab/pronunciations/14bd0d97.mp3
+高频词 1–100,其他高频词,freq-22,subtitle,副标题，对白，说明，加字幕,,01-工程源码/public/extra-vocab/pronunciations/115bfcb9.mp3
+高频词 1–100,其他高频词,freq-23,waste,废物，浪费，滥用，荒地,,01-工程源码/public/extra-vocab/pronunciations/7f46acb5.mp3
+高频词 1–100,其他高频词,freq-24,concrete,具体的，混凝土,,01-工程源码/public/extra-vocab/pronunciations/722143be.mp3
+高频词 1–100,其他高频词,freq-25,platform,月台，平台，讲台,,01-工程源码/public/extra-vocab/pronunciations/2a4a32b2.mp3
+高频词 1–100,其他高频词,freq-26,decoration,装饰品,,01-工程源码/public/extra-vocab/pronunciations/0788bf83.mp3
+高频词 1–100,其他高频词,freq-27,confidential,秘密的，机密的,,01-工程源码/public/extra-vocab/pronunciations/3ebf10d7.mp3
+高频词 1–100,其他高频词,freq-28,whistle,口哨，汽笛,,01-工程源码/public/extra-vocab/pronunciations/168fb379.mp3
+高频词 1–100,其他高频词,freq-29,leather,皮革,,01-工程源码/public/extra-vocab/pronunciations/92b18d26.mp3
+高频词 1–100,其他高频词,freq-30,documentary,纪录片,,01-工程源码/public/extra-vocab/pronunciations/8f19ddfa.mp3
+高频词 1–100,其他高频词,freq-31,morale,士气,,01-工程源码/public/extra-vocab/pronunciations/88e8f7bf.mp3
+高频词 1–100,其他高频词,freq-32,democratic,民主的,,01-工程源码/public/extra-vocab/pronunciations/08567be6.mp3
+高频词 1–100,其他高频词,freq-33,sales,销售额,,01-工程源码/public/extra-vocab/pronunciations/869c16b7.mp3
+高频词 1–100,其他高频词,freq-34,tide,趋势，潮水，渡过,,01-工程源码/public/extra-vocab/pronunciations/614deb51.mp3
+高频词 1–100,其他高频词,freq-35,tin,锡，罐头,,01-工程源码/public/extra-vocab/pronunciations/bd0aeeb0.mp3
+高频词 1–100,其他高频词,freq-36,loyalty,忠诚,,01-工程源码/public/extra-vocab/pronunciations/f6b6de11.mp3
+高频词 1–100,其他高频词,freq-37,jaw,颚，下巴，说教,,01-工程源码/public/extra-vocab/pronunciations/caeda9d9.mp3
+高频词 1–100,其他高频词,freq-38,rational,合理的，理性的,,01-工程源码/public/extra-vocab/pronunciations/27dbf953.mp3
+高频词 1–100,其他高频词,freq-39,carbon,碳，复写纸,,01-工程源码/public/extra-vocab/pronunciations/dff2dde4.mp3
+高频词 1–100,其他高频词,freq-40,cafeteria,自助餐厅,,01-工程源码/public/extra-vocab/pronunciations/41e90d4d.mp3
+高频词 1–100,其他高频词,freq-41,slide,滑动，幻灯片，下滑,,01-工程源码/public/extra-vocab/pronunciations/5791e5e6.mp3
+高频词 1–100,其他高频词,freq-42,warehouse,仓库,storehouse / warehouse,01-工程源码/public/extra-vocab/pronunciations/6771db24.mp3
+高频词 1–100,其他高频词,freq-43,contamination,污染,,01-工程源码/public/extra-vocab/pronunciations/fa8f5b65.mp3
+高频词 1–100,其他高频词,freq-44,scent,气味，香味，线索，发觉,,01-工程源码/public/extra-vocab/pronunciations/2f63e2b0.mp3
+高频词 1–100,其他高频词,freq-45,laser,激光，镭射,,01-工程源码/public/extra-vocab/pronunciations/9dac718c.mp3
+高频词 1–100,其他高频词,freq-46,catalogue,目录，编制目录,catalog / catalogue,01-工程源码/public/extra-vocab/pronunciations/856082f6.mp3
+高频词 1–100,其他高频词,freq-47,skeleton,骨架，纲要,,01-工程源码/public/extra-vocab/pronunciations/b14c976e.mp3
+高频词 1–100,其他高频词,freq-48,grain,谷物，颗粒,,01-工程源码/public/extra-vocab/pronunciations/9560744c.mp3
+高频词 1–100,其他高频词,freq-49,exhibition,展览,,01-工程源码/public/extra-vocab/pronunciations/22a56c58.mp3
+高频词 1–100,其他高频词,freq-50,triangle,三角形,,01-工程源码/public/extra-vocab/pronunciations/05025085.mp3
+高频词 1–100,其他高频词,freq-51,domestic,国内的，家庭的，驯养的，仆人,,01-工程源码/public/extra-vocab/pronunciations/a7084edd.mp3
+高频词 1–100,其他高频词,freq-52,promotion,提升，促进,,01-工程源码/public/extra-vocab/pronunciations/0e4bdf6a.mp3
+高频词 1–100,其他高频词,freq-53,pottery,陶器,,01-工程源码/public/extra-vocab/pronunciations/ba0abb42.mp3
+高频词 1–100,其他高频词,freq-54,mayor,市长,,01-工程源码/public/extra-vocab/pronunciations/f049963b.mp3
+高频词 1–100,其他高频词,freq-55,competition,比赛,,01-工程源码/public/extra-vocab/pronunciations/3ea18438.mp3
+高频词 1–100,其他高频词,freq-56,geology,地质学,,01-工程源码/public/extra-vocab/pronunciations/75b69543.mp3
+高频词 1–100,其他高频词,freq-57,mineral,矿物，无机物，矿泉水,,01-工程源码/public/extra-vocab/pronunciations/64b1b3a1.mp3
+高频词 1–100,其他高频词,freq-58,draft,草稿，牵引，汇票,,01-工程源码/public/extra-vocab/pronunciations/b576858c.mp3
+高频词 1–100,其他高频词,freq-59,supplement,增刊，附录,,01-工程源码/public/extra-vocab/pronunciations/efd68622.mp3
+高频词 1–100,其他高频词,freq-60,bound,跳跃，界限，装订的，范围，有义务的,,01-工程源码/public/extra-vocab/pronunciations/6d8312ab.mp3
+高频词 1–100,其他高频词,freq-61,recruit,招聘,,01-工程源码/public/extra-vocab/pronunciations/ee4d7421.mp3
+高频词 1–100,其他高频词,freq-62,log,原木，圆木,,01-工程源码/public/extra-vocab/pronunciations/3f515151.mp3
+高频词 1–100,其他高频词,freq-63,maintain,维持，保养,,01-工程源码/public/extra-vocab/pronunciations/d802ed74.mp3
+高频词 1–100,其他高频词,freq-64,chef,厨师,,01-工程源码/public/extra-vocab/pronunciations/a4430275.mp3
+高频词 1–100,其他高频词,freq-65,font,字体,,01-工程源码/public/extra-vocab/pronunciations/274e1290.mp3
+高频词 1–100,其他高频词,freq-66,reflective,反射的，沉思的，反映的,,01-工程源码/public/extra-vocab/pronunciations/d10c99e8.mp3
+高频词 1–100,其他高频词,freq-67,canteen,食堂，水壶,,01-工程源码/public/extra-vocab/pronunciations/f44a6121.mp3
+高频词 1–100,其他高频词,freq-68,desert,沙漠，遗弃,,01-工程源码/public/extra-vocab/pronunciations/2cb41ebc.mp3
+高频词 1–100,其他高频词,freq-69,sailing,航行,,01-工程源码/public/extra-vocab/pronunciations/92a71424.mp3
+高频词 1–100,其他高频词,freq-70,strain,紧张，拉紧，劳累,,01-工程源码/public/extra-vocab/pronunciations/c7ab9270.mp3
+高频词 1–100,其他高频词,freq-71,waterfall,瀑布,,01-工程源码/public/extra-vocab/pronunciations/516fb2f9.mp3
+高频词 1–100,其他高频词,freq-72,gallery,美术馆，画廊,,01-工程源码/public/extra-vocab/pronunciations/7acd603d.mp3
+高频词 1–100,其他高频词,freq-73,helicopter,直升飞机,,01-工程源码/public/extra-vocab/pronunciations/b38c6bf0.mp3
+高频词 1–100,其他高频词,freq-74,fossil,化石，食古不化的人,,01-工程源码/public/extra-vocab/pronunciations/53972c15.mp3
+高频词 1–100,其他高频词,freq-75,pianist,钢琴家,,01-工程源码/public/extra-vocab/pronunciations/c67cfff3.mp3
+高频词 1–100,其他高频词,freq-76,harvest,收获,,01-工程源码/public/extra-vocab/pronunciations/c427a112.mp3
+高频词 1–100,其他高频词,freq-77,appointment,约会，任命,,01-工程源码/public/extra-vocab/pronunciations/82ebad3a.mp3
+高频词 1–100,其他高频词,freq-78,rubbish,垃圾,garbage / rubbish / trash,01-工程源码/public/extra-vocab/pronunciations/88f195a4.mp3
+高频词 1–100,其他高频词,freq-79,administration,实施，管理，行政部门，任期,,01-工程源码/public/extra-vocab/pronunciations/a3e395cf.mp3
+高频词 1–100,其他高频词,freq-80,turbo,涡轮,,01-工程源码/public/extra-vocab/pronunciations/cf3f34fb.mp3
+高频词 1–100,其他高频词,freq-81,violation,违反，妨碍,,01-工程源码/public/extra-vocab/pronunciations/c831e258.mp3
+高频词 1–100,其他高频词,freq-82,genetic,遗传的，基因的，起源的,,01-工程源码/public/extra-vocab/pronunciations/2ad47434.mp3
+高频词 1–100,其他高频词,freq-83,circular,圆形的，循环的，传单,,01-工程源码/public/extra-vocab/pronunciations/026723e0.mp3
+高频词 1–100,其他高频词,freq-84,concentration,集中，浓度,,01-工程源码/public/extra-vocab/pronunciations/46543136.mp3
+高频词 1–100,其他高频词,freq-85,intact,原封不动的，安然无恙的,,01-工程源码/public/extra-vocab/pronunciations/b799be1a.mp3
+高频词 1–100,其他高频词,freq-86,wool,羊毛，毛织品,,01-工程源码/public/extra-vocab/pronunciations/7cb4dcd0.mp3
+高频词 1–100,其他高频词,freq-87,treasure,财富,,01-工程源码/public/extra-vocab/pronunciations/cd7c1b24.mp3
+高频词 1–100,其他高频词,freq-88,intelligent,聪明的，智能的,,01-工程源码/public/extra-vocab/pronunciations/89bba222.mp3
+高频词 1–100,其他高频词,freq-89,periodical,期刊,,01-工程源码/public/extra-vocab/pronunciations/3a6ce931.mp3
+高频词 1–100,其他高频词,freq-90,lentil,扁豆,,01-工程源码/public/extra-vocab/pronunciations/07949ded.mp3
+高频词 1–100,其他高频词,freq-91,creativity,创造力,,01-工程源码/public/extra-vocab/pronunciations/4964abd3.mp3
+高频词 1–100,其他高频词,freq-92,thriller,惊悚小说，惊悚片,,01-工程源码/public/extra-vocab/pronunciations/f872117f.mp3
+高频词 1–100,其他高频词,freq-93,habitat,栖息地，产地,,01-工程源码/public/extra-vocab/pronunciations/f8c81f90.mp3
+高频词 1–100,其他高频词,freq-94,tolerance,宽容，忍耐，公差,,01-工程源码/public/extra-vocab/pronunciations/ab12f528.mp3
+高频词 1–100,其他高频词,freq-95,carnivorous,食肉的,,01-工程源码/public/extra-vocab/pronunciations/91788030.mp3
+高频词 1–100,其他高频词,freq-96,vaccination,接种,,01-工程源码/public/extra-vocab/pronunciations/78080772.mp3
+高频词 1–100,其他高频词,freq-97,insect,昆虫,,01-工程源码/public/extra-vocab/pronunciations/ccce80a1.mp3
+高频词 1–100,其他高频词,freq-98,intermediate,中间的，过度的,,01-工程源码/public/extra-vocab/pronunciations/010b9264.mp3
+高频词 1–100,其他高频词,freq-99,slop,溢出，排泄物,,01-工程源码/public/extra-vocab/pronunciations/74954dbd.mp3
+高频词 1–100,其他高频词,freq-100,clothing,衣服,,01-工程源码/public/extra-vocab/pronunciations/1cb1444d.mp3
+高频词 101–200,其他高频词,freq-101,integrate,整合,,01-工程源码/public/extra-vocab/pronunciations/edee61e0.mp3
+高频词 101–200,其他高频词,freq-102,spoon,匙,,01-工程源码/public/extra-vocab/pronunciations/336f28b6.mp3
+高频词 101–200,其他高频词,freq-103,function,功能，职务,,01-工程源码/public/extra-vocab/pronunciations/9ed64249.mp3
+高频词 101–200,其他高频词,freq-104,electrics,电力系统，电学,,01-工程源码/public/extra-vocab/pronunciations/eccd0bb7.mp3
+高频词 101–200,其他高频词,freq-105,parallel,平行的，类似的,,01-工程源码/public/extra-vocab/pronunciations/d8e0fc32.mp3
+高频词 101–200,其他高频词,freq-106,temple,教堂，寺庙,,01-工程源码/public/extra-vocab/pronunciations/090f523c.mp3
+高频词 101–200,其他高频词,freq-107,critical,批评的，挑剔的,,01-工程源码/public/extra-vocab/pronunciations/51540388.mp3
+高频词 101–200,其他高频词,freq-108,insulation,绝缘，隔离,,01-工程源码/public/extra-vocab/pronunciations/b68ffc2f.mp3
+高频词 101–200,其他高频词,freq-109,reform,改革,,01-工程源码/public/extra-vocab/pronunciations/1de9a356.mp3
+高频词 101–200,其他高频词,freq-110,evolution,进化,,01-工程源码/public/extra-vocab/pronunciations/8f22dc9e.mp3
+高频词 101–200,其他高频词,freq-111,resistant,抵抗的,,01-工程源码/public/extra-vocab/pronunciations/9940ab90.mp3
+高频词 101–200,其他高频词,freq-112,carpet,地毯,,01-工程源码/public/extra-vocab/pronunciations/de013252.mp3
+高频词 101–200,其他高频词,freq-113,charity,慈善,,01-工程源码/public/extra-vocab/pronunciations/f8a38453.mp3
+高频词 101–200,其他高频词,freq-114,canoe,独木舟,,01-工程源码/public/extra-vocab/pronunciations/0dee56c1.mp3
+高频词 101–200,其他高频词,freq-115,fountain,喷泉,,01-工程源码/public/extra-vocab/pronunciations/872b27f5.mp3
+高频词 101–200,其他高频词,freq-116,herb,药草,,01-工程源码/public/extra-vocab/pronunciations/263b6daa.mp3
+高频词 101–200,其他高频词,freq-117,balcony,阳台,,01-工程源码/public/extra-vocab/pronunciations/57102327.mp3
+高频词 101–200,其他高频词,freq-118,software,软件,,01-工程源码/public/extra-vocab/pronunciations/42278e90.mp3
+高频词 101–200,其他高频词,freq-119,reinforce,加固,,01-工程源码/public/extra-vocab/pronunciations/4b27adda.mp3
+高频词 101–200,其他高频词,freq-120,automatic,自动的，无意识的，必然的,,01-工程源码/public/extra-vocab/pronunciations/3cdb7ee4.mp3
+高频词 101–200,其他高频词,freq-121,cottage,小屋，村舍,,01-工程源码/public/extra-vocab/pronunciations/906022be.mp3
+高频词 101–200,其他高频词,freq-122,resource,资源,,01-工程源码/public/extra-vocab/pronunciations/29df7ff5.mp3
+高频词 101–200,其他高频词,freq-123,tank,箱，罐，坦克,,01-工程源码/public/extra-vocab/pronunciations/0c285a89.mp3
+高频词 101–200,其他高频词,freq-124,vary,改变,,01-工程源码/public/extra-vocab/pronunciations/40abde45.mp3
+高频词 101–200,其他高频词,freq-125,refectory,餐厅,,01-工程源码/public/extra-vocab/pronunciations/8fc1e0c2.mp3
+高频词 101–200,其他高频词,freq-126,unaware,没有发觉的,,01-工程源码/public/extra-vocab/pronunciations/068e93dc.mp3
+高频词 101–200,其他高频词,freq-127,research,研究，调查,,01-工程源码/public/extra-vocab/pronunciations/62dbcecc.mp3
+高频词 101–200,其他高频词,freq-128,marine,船舶，海运业,,01-工程源码/public/extra-vocab/pronunciations/9a1e84a7.mp3
+高频词 101–200,其他高频词,freq-129,arrangement,布置，安排,,01-工程源码/public/extra-vocab/pronunciations/b736a3ab.mp3
+高频词 101–200,其他高频词,freq-130,massage,按摩,,01-工程源码/public/extra-vocab/pronunciations/88afb190.mp3
+高频词 101–200,其他高频词,freq-131,avenue,林荫道，大街,,01-工程源码/public/extra-vocab/pronunciations/0cc2d557.mp3
+高频词 101–200,其他高频词,freq-132,Skyscraper,摩天大楼,,01-工程源码/public/extra-vocab/pronunciations/ac042cf8.mp3
+高频词 101–200,其他高频词,freq-133,trend,趋势,,01-工程源码/public/extra-vocab/pronunciations/2130bb70.mp3
+高频词 101–200,其他高频词,freq-134,recreation,娱乐,,01-工程源码/public/extra-vocab/pronunciations/3acc4d79.mp3
+高频词 101–200,其他高频词,freq-135,dining room,餐厅,,01-工程源码/public/extra-vocab/pronunciations/547125cb.mp3
+高频词 101–200,其他高频词,freq-136,tunnel,隧道,,01-工程源码/public/extra-vocab/pronunciations/0a62fa57.mp3
+高频词 101–200,其他高频词,freq-137,item,项目,,01-工程源码/public/extra-vocab/pronunciations/9f3833e6.mp3
+高频词 101–200,其他高频词,freq-138,military,军事的，军队,,01-工程源码/public/extra-vocab/pronunciations/03708996.mp3
+高频词 101–200,其他高频词,freq-139,venue,审判地，集合地，场所,,01-工程源码/public/extra-vocab/pronunciations/b39aa8fc.mp3
+高频词 101–200,其他高频词,freq-140,tailor,裁缝,,01-工程源码/public/extra-vocab/pronunciations/82d32a22.mp3
+高频词 101–200,其他高频词,freq-141,cruise,巡航，漫游，游艇,,01-工程源码/public/extra-vocab/pronunciations/e596ee62.mp3
+高频词 101–200,其他高频词,freq-142,fluctuation,波动,,01-工程源码/public/extra-vocab/pronunciations/0fc57511.mp3
+高频词 101–200,其他高频词,freq-143,pattern,模式，图案,,01-工程源码/public/extra-vocab/pronunciations/873d0129.mp3
+高频词 101–200,其他高频词,freq-144,summit,顶点,,01-工程源码/public/extra-vocab/pronunciations/ead87d82.mp3
+高频词 101–200,其他高频词,freq-145,discipline,纪律，学科,,01-工程源码/public/extra-vocab/pronunciations/2ef66c8f.mp3
+高频词 101–200,其他高频词,freq-146,craftsmen,工匠，手艺人,,01-工程源码/public/extra-vocab/pronunciations/0285ce66.mp3
+高频词 101–200,其他高频词,freq-147,shelter,避难，遮蔽物,,01-工程源码/public/extra-vocab/pronunciations/44807b52.mp3
+高频词 101–200,其他高频词,freq-148,catering,承办酒席,,01-工程源码/public/extra-vocab/pronunciations/13ddcc9c.mp3
+高频词 101–200,其他高频词,freq-149,strait,海,,01-工程源码/public/extra-vocab/pronunciations/c1ab88fe.mp3
+高频词 101–200,其他高频词,freq-150,cooperative,合作的,,01-工程源码/public/extra-vocab/pronunciations/96a19d98.mp3
+高频词 101–200,其他高频词,freq-151,density,密度，浓度,,01-工程源码/public/extra-vocab/pronunciations/72b9059b.mp3
+高频词 101–200,其他高频词,freq-152,vertical,垂直的,,01-工程源码/public/extra-vocab/pronunciations/8729d53b.mp3
+高频词 101–200,其他高频词,freq-153,stem,干，茎,,01-工程源码/public/extra-vocab/pronunciations/ba440598.mp3
+高频词 101–200,其他高频词,freq-154,ash,灰烬,,01-工程源码/public/extra-vocab/pronunciations/1972c87f.mp3
+高频词 101–200,其他高频词,freq-155,thesis,论文,,01-工程源码/public/extra-vocab/pronunciations/b60500dd.mp3
+高频词 101–200,其他高频词,freq-156,poverty,贫乏，缺少,,01-工程源码/public/extra-vocab/pronunciations/28d1701e.mp3
+高频词 101–200,其他高频词,freq-157,execution,处决，执行,,01-工程源码/public/extra-vocab/pronunciations/6cf1df55.mp3
+高频词 101–200,其他高频词,freq-158,vacant,空的,,01-工程源码/public/extra-vocab/pronunciations/a5d7639a.mp3
+高频词 101–200,其他高频词,freq-159,modular,组合式的，模块化的,,01-工程源码/public/extra-vocab/pronunciations/47267519.mp3
+高频词 101–200,其他高频词,freq-160,smell,气味，嗅,,01-工程源码/public/extra-vocab/pronunciations/f052b280.mp3
+高频词 101–200,其他高频词,freq-161,pest,害虫,,01-工程源码/public/extra-vocab/pronunciations/bdf28679.mp3
+高频词 101–200,其他高频词,freq-162,flute,长笛,,01-工程源码/public/extra-vocab/pronunciations/b5ed4791.mp3
+高频词 101–200,其他高频词,freq-163,regrettable,遗憾的,,01-工程源码/public/extra-vocab/pronunciations/26f12430.mp3
+高频词 101–200,其他高频词,freq-164,encyclopedia,百科全书,,01-工程源码/public/extra-vocab/pronunciations/ee412f01.mp3
+高频词 101–200,其他高频词,freq-165,stretch,伸展,,01-工程源码/public/extra-vocab/pronunciations/d32ade2a.mp3
+高频词 101–200,其他高频词,freq-166,kiosk,亭，报摊,,01-工程源码/public/extra-vocab/pronunciations/75956778.mp3
+高频词 101–200,其他高频词,freq-167,silver,银,,01-工程源码/public/extra-vocab/pronunciations/b554f920.mp3
+高频词 101–200,其他高频词,freq-168,surgery,手术，外科，诊所,,01-工程源码/public/extra-vocab/pronunciations/775a8b78.mp3
+高频词 101–200,其他高频词,freq-169,spine,脊柱,,01-工程源码/public/extra-vocab/pronunciations/c7d0cb34.mp3
+高频词 101–200,其他高频词,freq-170,germ,萌芽，微生物,,01-工程源码/public/extra-vocab/pronunciations/85e6bcd4.mp3
+高频词 101–200,其他高频词,freq-171,postgraduate,研究生,,01-工程源码/public/extra-vocab/pronunciations/b6ed6dd6.mp3
+高频词 101–200,其他高频词,freq-172,mite,小虫，极少量,,01-工程源码/public/extra-vocab/pronunciations/7aa37f50.mp3
+高频词 101–200,其他高频词,freq-173,distortion,变形,,01-工程源码/public/extra-vocab/pronunciations/bc5efeaa.mp3
+高频词 101–200,其他高频词,freq-174,atlas,地图集,,01-工程源码/public/extra-vocab/pronunciations/cb17b3cc.mp3
+高频词 101–200,其他高频词,freq-175,preference,优先，偏爱,,01-工程源码/public/extra-vocab/pronunciations/ba0a3e9c.mp3
+高频词 101–200,其他高频词,freq-176,steel,钢铁,,01-工程源码/public/extra-vocab/pronunciations/0d01a504.mp3
+高频词 101–200,其他高频词,freq-177,polish,光泽，擦亮,,01-工程源码/public/extra-vocab/pronunciations/bd983d4c.mp3
+高频词 101–200,其他高频词,freq-178,steer,驾驶，控制,,01-工程源码/public/extra-vocab/pronunciations/1301ae76.mp3
+高频词 101–200,其他高频词,freq-179,ladder,阶梯,,01-工程源码/public/extra-vocab/pronunciations/0060bba9.mp3
+高频词 101–200,其他高频词,freq-180,intensive,集中地，彻底的，加强的,,01-工程源码/public/extra-vocab/pronunciations/956a0e68.mp3
+高频词 101–200,其他高频词,freq-181,parliament,国会，议会,,01-工程源码/public/extra-vocab/pronunciations/6f5386ca.mp3
+高频词 101–200,其他高频词,freq-182,glue,粘合，胶,,01-工程源码/public/extra-vocab/pronunciations/7829333c.mp3
+高频词 101–200,其他高频词,freq-183,welfare,福利,,01-工程源码/public/extra-vocab/pronunciations/3e371f63.mp3
+高频词 101–200,其他高频词,freq-184,migration,移民,,01-工程源码/public/extra-vocab/pronunciations/2b0b962b.mp3
+高频词 101–200,其他高频词,freq-185,tutorial,指南,,01-工程源码/public/extra-vocab/pronunciations/3661182f.mp3
+高频词 101–200,其他高频词,freq-186,gravity,重力,,01-工程源码/public/extra-vocab/pronunciations/d209ff45.mp3
+高频词 101–200,其他高频词,freq-187,relaxation,放松,,01-工程源码/public/extra-vocab/pronunciations/d1c7419e.mp3
+高频词 101–200,其他高频词,freq-188,addict,入迷，上瘾,,01-工程源码/public/extra-vocab/pronunciations/47b91d68.mp3
+高频词 101–200,其他高频词,freq-189,statistics,统计学,,01-工程源码/public/extra-vocab/pronunciations/cd3d6c0a.mp3
+高频词 101–200,其他高频词,freq-190,assessment,评估,,01-工程源码/public/extra-vocab/pronunciations/eb06bc2f.mp3
+高频词 101–200,其他高频词,freq-191,orientation,定位，介绍，迎新会,,01-工程源码/public/extra-vocab/pronunciations/c545bc21.mp3
+高频词 101–200,其他高频词,freq-192,subcommittee,小组委员会,,01-工程源码/public/extra-vocab/pronunciations/945045f6.mp3
+高频词 101–200,其他高频词,freq-193,workshop,车间，研讨会,,01-工程源码/public/extra-vocab/pronunciations/d568180c.mp3
+高频词 101–200,其他高频词,freq-194,laboratory,实验室（lab）,,01-工程源码/public/extra-vocab/pronunciations/b59799e0.mp3
+高频词 101–200,其他高频词,freq-195,nutrition,营养,,01-工程源码/public/extra-vocab/pronunciations/4ae5c817.mp3
+高频词 101–200,其他高频词,freq-196,cupboard,碗橱，壁橱,,01-工程源码/public/extra-vocab/pronunciations/dae922ed.mp3
+高频词 101–200,其他高频词,freq-197,demonstration,示范，表达，示威游行,,01-工程源码/public/extra-vocab/pronunciations/0ccbf72c.mp3
+高频词 101–200,其他高频词,freq-198,bibliography,参考书目,,01-工程源码/public/extra-vocab/pronunciations/8bff0c69.mp3
+高频词 101–200,其他高频词,freq-199,aspiration,渴望，抱负,,01-工程源码/public/extra-vocab/pronunciations/a3caf3d5.mp3
+高频词 101–200,其他高频词,freq-200,seaweed,海草，海藻,,01-工程源码/public/extra-vocab/pronunciations/60f6b6fd.mp3
+高频词 201–300,其他高频词,freq-201,oxygen,氧气,,01-工程源码/public/extra-vocab/pronunciations/a92e48b1.mp3
+高频词 201–300,其他高频词,freq-202,fuel,燃料,,01-工程源码/public/extra-vocab/pronunciations/0568738d.mp3
+高频词 201–300,其他高频词,freq-203,footbridge,人行天桥,,01-工程源码/public/extra-vocab/pronunciations/00ff2c1c.mp3
+高频词 201–300,其他高频词,freq-204,literature,文学,,01-工程源码/public/extra-vocab/pronunciations/d923ff5a.mp3
+高频词 201–300,其他高频词,freq-205,shady,阴凉的，可疑的,,01-工程源码/public/extra-vocab/pronunciations/b1925bd6.mp3
+高频词 201–300,其他高频词,freq-206,channel,频道，海峡，通道,,01-工程源码/public/extra-vocab/pronunciations/21c252a4.mp3
+高频词 201–300,其他高频词,freq-207,journalist,记者，报刊编辑,,01-工程源码/public/extra-vocab/pronunciations/63392b6c.mp3
+高频词 201–300,其他高频词,freq-208,dome,穹顶，圆屋顶,,01-工程源码/public/extra-vocab/pronunciations/46efe13a.mp3
+高频词 201–300,其他高频词,freq-209,mechanism,机制，机构,,01-工程源码/public/extra-vocab/pronunciations/4f23c9f6.mp3
+高频词 201–300,其他高频词,freq-210,ecosystem,生态系统,,01-工程源码/public/extra-vocab/pronunciations/f5f205cb.mp3
+高频词 201–300,其他高频词,freq-211,effectively,有效地,,01-工程源码/public/extra-vocab/pronunciations/80df5ef9.mp3
+高频词 201–300,其他高频词,freq-212,bedsit,起居室,,01-工程源码/public/extra-vocab/pronunciations/88e48808.mp3
+高频词 201–300,其他高频词,freq-213,prize,奖金,,01-工程源码/public/extra-vocab/pronunciations/1755a12f.mp3
+高频词 201–300,其他高频词,freq-214,buffet,自助餐,,01-工程源码/public/extra-vocab/pronunciations/875f25ed.mp3
+高频词 201–300,其他高频词,freq-215,obligation,义务,,01-工程源码/public/extra-vocab/pronunciations/8ea44b29.mp3
+高频词 201–300,其他高频词,freq-216,interest,兴趣，利息,,01-工程源码/public/extra-vocab/pronunciations/c3516bd3.mp3
+高频词 201–300,其他高频词,freq-217,productivity,生产力,,01-工程源码/public/extra-vocab/pronunciations/de09609d.mp3
+高频词 201–300,其他高频词,freq-218,instinct,直觉，本能，天性,,01-工程源码/public/extra-vocab/pronunciations/629dd1dd.mp3
+高频词 201–300,其他高频词,freq-219,mature,成熟,,01-工程源码/public/extra-vocab/pronunciations/34670561.mp3
+高频词 201–300,其他高频词,freq-220,outfit,机构，配备，用具,,01-工程源码/public/extra-vocab/pronunciations/b00734c6.mp3
+高频词 201–300,其他高频词,freq-221,architect,建筑师,,01-工程源码/public/extra-vocab/pronunciations/0a474554.mp3
+高频词 201–300,其他高频词,freq-222,cliff,悬崖,,01-工程源码/public/extra-vocab/pronunciations/618b7c41.mp3
+高频词 201–300,其他高频词,freq-223,cosmetics,化妆品,,01-工程源码/public/extra-vocab/pronunciations/a116eeef.mp3
+高频词 201–300,其他高频词,freq-224,produce,生产，农产品,,01-工程源码/public/extra-vocab/pronunciations/f6485bef.mp3
+高频词 201–300,其他高频词,freq-225,psychology,心理学，心理,,01-工程源码/public/extra-vocab/pronunciations/12bb94e4.mp3
+高频词 201–300,其他高频词,freq-226,theoretical,理论上的,,01-工程源码/public/extra-vocab/pronunciations/d4bc77dd.mp3
+高频词 201–300,其他高频词,freq-227,shadow,阴影,,01-工程源码/public/extra-vocab/pronunciations/3a43c561.mp3
+高频词 201–300,其他高频词,freq-228,curve,曲线，弯曲,,01-工程源码/public/extra-vocab/pronunciations/99380614.mp3
+高频词 201–300,其他高频词,freq-229,cigar,雪茄,,01-工程源码/public/extra-vocab/pronunciations/8ae7d181.mp3
+高频词 201–300,其他高频词,freq-230,volcanic,火山的,,01-工程源码/public/extra-vocab/pronunciations/70d85af8.mp3
+高频词 201–300,其他高频词,freq-231,iron,熨斗，铁,,01-工程源码/public/extra-vocab/pronunciations/4bafc27b.mp3
+高频词 201–300,其他高频词,freq-232,surplus,过剩，盈余,,01-工程源码/public/extra-vocab/pronunciations/b0d4ff95.mp3
+高频词 201–300,其他高频词,freq-233,trademark,商标,,01-工程源码/public/extra-vocab/pronunciations/c6cd218c.mp3
+高频词 201–300,其他高频词,freq-234,celebration,典礼，庆祝，宗教仪式,,01-工程源码/public/extra-vocab/pronunciations/79d6555f.mp3
+高频词 201–300,其他高频词,freq-235,luggage,行李,,01-工程源码/public/extra-vocab/pronunciations/2451943b.mp3
+高频词 201–300,其他高频词,freq-236,pigeon,鸽子,,01-工程源码/public/extra-vocab/pronunciations/76fb2937.mp3
+高频词 201–300,其他高频词,freq-237,paragraph,段落,,01-工程源码/public/extra-vocab/pronunciations/8ffa6139.mp3
+高频词 201–300,其他高频词,freq-238,compulsory,强制的，义务的,,01-工程源码/public/extra-vocab/pronunciations/bcedc7ac.mp3
+高频词 201–300,其他高频词,freq-239,packet,小袋，数据包,,01-工程源码/public/extra-vocab/pronunciations/6d7f4bb1.mp3
+高频词 201–300,其他高频词,freq-240,profit,利润,,01-工程源码/public/extra-vocab/pronunciations/b5a63c47.mp3
+高频词 201–300,其他高频词,freq-241,toaster,烤面包机,,01-工程源码/public/extra-vocab/pronunciations/07336127.mp3
+高频词 201–300,其他高频词,freq-242,conservation,保持，保护,,01-工程源码/public/extra-vocab/pronunciations/7d4710a0.mp3
+高频词 201–300,其他高频词,freq-243,heritage,遗产,,01-工程源码/public/extra-vocab/pronunciations/5d7aee10.mp3
+高频词 201–300,其他高频词,freq-244,mechanical,机械的,,01-工程源码/public/extra-vocab/pronunciations/dca20df2.mp3
+高频词 201–300,其他高频词,freq-245,microscope,显微镜,,01-工程源码/public/extra-vocab/pronunciations/a35b7ef1.mp3
+高频词 201–300,其他高频词,freq-246,activate,激活,,01-工程源码/public/extra-vocab/pronunciations/3f434070.mp3
+高频词 201–300,其他高频词,freq-247,approach,接近，方法,,01-工程源码/public/extra-vocab/pronunciations/c756f8b9.mp3
+高频词 201–300,其他高频词,freq-248,itinerary,旅程，游记,,01-工程源码/public/extra-vocab/pronunciations/2bf6e24a.mp3
+高频词 201–300,其他高频词,freq-249,transaction,交易，事务，学报（复数）,,01-工程源码/public/extra-vocab/pronunciations/75095723.mp3
+高频词 201–300,其他高频词,freq-250,flexible,灵活的，柔韧的,,01-工程源码/public/extra-vocab/pronunciations/9a351b3e.mp3
+高频词 201–300,其他高频词,freq-251,commercial,商业的，商业广告,,01-工程源码/public/extra-vocab/pronunciations/bc341fa3.mp3
+高频词 201–300,其他高频词,freq-252,kindergarten,幼儿园,,01-工程源码/public/extra-vocab/pronunciations/30adbe69.mp3
+高频词 201–300,其他高频词,freq-253,corruption,贪污,,01-工程源码/public/extra-vocab/pronunciations/e50673ec.mp3
+高频词 201–300,其他高频词,freq-254,liter,升,liter / litre,01-工程源码/public/extra-vocab/pronunciations/2d109041.mp3
+高频词 201–300,其他高频词,freq-255,pump,泵,,01-工程源码/public/extra-vocab/pronunciations/932f6b6b.mp3
+高频词 201–300,其他高频词,freq-256,guideline,指导方针,,01-工程源码/public/extra-vocab/pronunciations/89fb1d41.mp3
+高频词 201–300,其他高频词,freq-257,sting,刺痛 叮,,01-工程源码/public/extra-vocab/pronunciations/cd08a4de.mp3
+高频词 201–300,其他高频词,freq-258,self-defense,自卫 正当防卫,,01-工程源码/public/extra-vocab/pronunciations/5690541a.mp3
+高频词 201–300,其他高频词,freq-259,gene,基因,,01-工程源码/public/extra-vocab/pronunciations/7e04c550.mp3
+高频词 201–300,其他高频词,freq-260,hibernate,冬眠,,01-工程源码/public/extra-vocab/pronunciations/34082a49.mp3
+高频词 201–300,其他高频词,freq-261,antifreeze,防冻剂,,01-工程源码/public/extra-vocab/pronunciations/cdc317fa.mp3
+高频词 201–300,其他高频词,freq-262,toothache,牙痛,,01-工程源码/public/extra-vocab/pronunciations/2fcfa76e.mp3
+高频词 201–300,其他高频词,freq-263,mould,形状，模子,,01-工程源码/public/extra-vocab/pronunciations/4811b4e0.mp3
+高频词 201–300,其他高频词,freq-264,melt,融化,,01-工程源码/public/extra-vocab/pronunciations/86eacf7f.mp3
+高频词 201–300,其他高频词,freq-265,audience,观众,,01-工程源码/public/extra-vocab/pronunciations/2d679963.mp3
+高频词 201–300,其他高频词,freq-266,impaction,装紧，压紧,,01-工程源码/public/extra-vocab/pronunciations/d34eac13.mp3
+高频词 201–300,其他高频词,freq-267,sediment,沉淀物,,01-工程源码/public/extra-vocab/pronunciations/2812d9ae.mp3
+高频词 201–300,其他高频词,freq-268,tribe,部落,,01-工程源码/public/extra-vocab/pronunciations/d46fcf43.mp3
+高频词 201–300,其他高频词,freq-269,hive,蜂房,,01-工程源码/public/extra-vocab/pronunciations/2cb45133.mp3
+高频词 201–300,其他高频词,freq-270,needle,针,,01-工程源码/public/extra-vocab/pronunciations/88b14dc2.mp3
+高频词 201–300,其他高频词,freq-271,lobby,大厅,,01-工程源码/public/extra-vocab/pronunciations/1c5a0ed3.mp3
+高频词 201–300,其他高频词,freq-272,network,网点，网络,,01-工程源码/public/extra-vocab/pronunciations/521886c5.mp3
+高频词 201–300,其他高频词,freq-273,compose,作曲，创作,,01-工程源码/public/extra-vocab/pronunciations/00a878f3.mp3
+高频词 201–300,其他高频词,freq-274,worksheet,活页练习题，工作记录表,,01-工程源码/public/extra-vocab/pronunciations/cf0a9343.mp3
+高频词 201–300,其他高频词,freq-275,lion,狮子，勇猛的人,,01-工程源码/public/extra-vocab/pronunciations/f2dead7f.mp3
+高频词 201–300,其他高频词,freq-276,butcher,屠夫,,01-工程源码/public/extra-vocab/pronunciations/9711d884.mp3
+高频词 201–300,其他高频词,freq-277,vocal,声音的，口头的,,01-工程源码/public/extra-vocab/pronunciations/46d04a3e.mp3
+高频词 201–300,其他高频词,freq-278,sedentary,久坐的,,01-工程源码/public/extra-vocab/pronunciations/9217260e.mp3
+高频词 201–300,其他高频词,freq-279,cage,笼子,,01-工程源码/public/extra-vocab/pronunciations/9b07239d.mp3
+高频词 201–300,其他高频词,freq-280,hammer,锤，榔头,,01-工程源码/public/extra-vocab/pronunciations/74ed5ac7.mp3
+高频词 201–300,其他高频词,freq-281,solar,太阳的,,01-工程源码/public/extra-vocab/pronunciations/8f2cbdb6.mp3
+高频词 201–300,其他高频词,freq-282,generation,代,,01-工程源码/public/extra-vocab/pronunciations/708174b7.mp3
+高频词 201–300,其他高频词,freq-283,prescription,处方,,01-工程源码/public/extra-vocab/pronunciations/9d86572d.mp3
+高频词 201–300,其他高频词,freq-284,pedestrian,行人,,01-工程源码/public/extra-vocab/pronunciations/003ef5bc.mp3
+高频词 201–300,其他高频词,freq-285,peer,同辈,,01-工程源码/public/extra-vocab/pronunciations/b8150f49.mp3
+高频词 201–300,其他高频词,freq-286,hurricane,飓风,,01-工程源码/public/extra-vocab/pronunciations/9b45e804.mp3
+高频词 201–300,其他高频词,freq-287,plum,李子,,01-工程源码/public/extra-vocab/pronunciations/b6adb06b.mp3
+高频词 201–300,其他高频词,freq-288,pilot,飞行员,,01-工程源码/public/extra-vocab/pronunciations/10066ae1.mp3
+高频词 201–300,其他高频词,freq-289,emergency,突发事件,,01-工程源码/public/extra-vocab/pronunciations/75463942.mp3
+高频词 201–300,其他高频词,freq-290,vest,背心,,01-工程源码/public/extra-vocab/pronunciations/e63776b3.mp3
+高频词 201–300,其他高频词,freq-291,pirate,海盗,,01-工程源码/public/extra-vocab/pronunciations/b462c8e0.mp3
+高频词 201–300,其他高频词,freq-292,helmet,头盔,,01-工程源码/public/extra-vocab/pronunciations/8d7a7c20.mp3
+高频词 201–300,其他高频词,freq-293,powder,粉尘,,01-工程源码/public/extra-vocab/pronunciations/c406d740.mp3
+高频词 201–300,其他高频词,freq-294,surface,表面,,01-工程源码/public/extra-vocab/pronunciations/1959cefc.mp3
+高频词 201–300,其他高频词,freq-295,troop,群，组，军队,,01-工程源码/public/extra-vocab/pronunciations/9c90a393.mp3
+高频词 201–300,其他高频词,freq-296,liquid,液体的,,01-工程源码/public/extra-vocab/pronunciations/5e4daa9d.mp3
+高频词 201–300,其他高频词,freq-297,accountable,负有责任的，可说明的,,01-工程源码/public/extra-vocab/pronunciations/6179dce4.mp3
+高频词 201–300,其他高频词,freq-298,monument,纪念碑,,01-工程源码/public/extra-vocab/pronunciations/3c494860.mp3
+高频词 201–300,其他高频词,freq-299,passenger,乘客,,01-工程源码/public/extra-vocab/pronunciations/d5f9bcd3.mp3
+高频词 201–300,其他高频词,freq-300,chemical,化学的,,01-工程源码/public/extra-vocab/pronunciations/f257d581.mp3
+高频词 301–400,其他高频词,freq-301,camel,骆驼,,01-工程源码/public/extra-vocab/pronunciations/a162d305.mp3
+高频词 301–400,其他高频词,freq-302,depression,沮丧，萧条,,01-工程源码/public/extra-vocab/pronunciations/18e821a1.mp3
+高频词 301–400,其他高频词,freq-303,bonus,红利，奖金,,01-工程源码/public/extra-vocab/pronunciations/a0eb1d44.mp3
+高频词 301–400,其他高频词,freq-304,methodology,方法学,,01-工程源码/public/extra-vocab/pronunciations/99054010.mp3
+高频词 301–400,其他高频词,freq-305,current,趋势,,01-工程源码/public/extra-vocab/pronunciations/d965bbda.mp3
+高频词 301–400,其他高频词,freq-306,portable,轻便的，手提式的,,01-工程源码/public/extra-vocab/pronunciations/e00b6eca.mp3
+高频词 301–400,其他高频词,freq-307,linguistics,语言学,,01-工程源码/public/extra-vocab/pronunciations/8d7e1655.mp3
+高频词 301–400,其他高频词,freq-308,simulation,模拟,,01-工程源码/public/extra-vocab/pronunciations/028fd616.mp3
+高频词 301–400,其他高频词,freq-309,barcode,条码,,01-工程源码/public/extra-vocab/pronunciations/2811fd57.mp3
+高频词 301–400,其他高频词,freq-310,originality,独创性，创造力,,01-工程源码/public/extra-vocab/pronunciations/e66756e2.mp3
+高频词 301–400,其他高频词,freq-311,downhill,向山下，下坡的,,01-工程源码/public/extra-vocab/pronunciations/6df73cba.mp3
+高频词 301–400,其他高频词,freq-312,chill,变冷，寒冷，寒冷的,,01-工程源码/public/extra-vocab/pronunciations/dda013c5.mp3
+高频词 301–400,其他高频词,freq-313,breed,繁殖，养育，品种,,01-工程源码/public/extra-vocab/pronunciations/d86f2671.mp3
+高频词 301–400,其他高频词,freq-314,breathe,呼吸,,01-工程源码/public/extra-vocab/pronunciations/4e624c06.mp3
+高频词 301–400,其他高频词,freq-315,glove,手套,,01-工程源码/public/extra-vocab/pronunciations/f368cd1e.mp3
+高频词 301–400,其他高频词,freq-316,humid,潮湿的,,01-工程源码/public/extra-vocab/pronunciations/57610944.mp3
+高频词 301–400,其他高频词,freq-317,emu,鸸鹋,,01-工程源码/public/extra-vocab/pronunciations/6b8aa5a6.mp3
+高频词 301–400,其他高频词,freq-318,spider,蜘蛛,,01-工程源码/public/extra-vocab/pronunciations/69185f08.mp3
+高频词 301–400,其他高频词,freq-319,muscle,肌肉,,01-工程源码/public/extra-vocab/pronunciations/17c0fbd2.mp3
+高频词 301–400,其他高频词,freq-320,dessert,甜食,,01-工程源码/public/extra-vocab/pronunciations/b75b8129.mp3
+高频词 301–400,其他高频词,freq-321,fence,栅栏，围墙,,01-工程源码/public/extra-vocab/pronunciations/bc814616.mp3
+高频词 301–400,其他高频词,freq-322,stadium,体育场，运动场,,01-工程源码/public/extra-vocab/pronunciations/dae3b260.mp3
+高频词 301–400,其他高频词,freq-323,immune,免疫的,,01-工程源码/public/extra-vocab/pronunciations/d120791c.mp3
+高频词 301–400,其他高频词,freq-324,seasoned,经验丰富的，晒干的,,01-工程源码/public/extra-vocab/pronunciations/464becd9.mp3
+高频词 301–400,其他高频词,freq-325,pillow,枕头,,01-工程源码/public/extra-vocab/pronunciations/3c5f2380.mp3
+高频词 301–400,其他高频词,freq-326,cabin,船舱，小木屋,,01-工程源码/public/extra-vocab/pronunciations/97cbb392.mp3
+高频词 301–400,其他高频词,freq-327,category,种类，类别,,01-工程源码/public/extra-vocab/pronunciations/cf2f4271.mp3
+高频词 301–400,其他高频词,freq-328,supplement,增刊，补充物,,01-工程源码/public/extra-vocab/pronunciations/efd68622.mp3
+高频词 301–400,其他高频词,freq-329,estimate,估价，估计,,01-工程源码/public/extra-vocab/pronunciations/9a702637.mp3
+高频词 301–400,其他高频词,freq-330,poster,海报，装饰画,,01-工程源码/public/extra-vocab/pronunciations/8b9e791c.mp3
+高频词 301–400,其他高频词,freq-331,lung,肺,,01-工程源码/public/extra-vocab/pronunciations/03033a61.mp3
+高频词 301–400,其他高频词,freq-332,evaporation,蒸发，消失,,01-工程源码/public/extra-vocab/pronunciations/69b5180b.mp3
+高频词 301–400,其他高频词,freq-333,sponge,海绵,,01-工程源码/public/extra-vocab/pronunciations/434d3dc7.mp3
+高频词 301–400,其他高频词,freq-334,volume,卷，音量,,01-工程源码/public/extra-vocab/pronunciations/2ee0698f.mp3
+高频词 301–400,其他高频词,freq-335,appealing,引起兴趣的，动人的，恳求的,,01-工程源码/public/extra-vocab/pronunciations/792df1fa.mp3
+高频词 301–400,其他高频词,freq-336,storm,暴风雨，风暴,,01-工程源码/public/extra-vocab/pronunciations/bfe7af96.mp3
+高频词 301–400,其他高频词,freq-337,reproduction,再现，复制,,01-工程源码/public/extra-vocab/pronunciations/0b448fdb.mp3
+高频词 301–400,其他高频词,freq-338,erosion,腐蚀，减少,,01-工程源码/public/extra-vocab/pronunciations/8c2f16fe.mp3
+高频词 301–400,其他高频词,freq-339,branch,分支，部门,,01-工程源码/public/extra-vocab/pronunciations/b6873945.mp3
+高频词 301–400,其他高频词,freq-340,substance,物质，财产,,01-工程源码/public/extra-vocab/pronunciations/ec0486f5.mp3
+高频词 301–400,其他高频词,freq-341,drought,干旱,,01-工程源码/public/extra-vocab/pronunciations/d6697678.mp3
+高频词 301–400,其他高频词,freq-342,cycling,骑自行车,,01-工程源码/public/extra-vocab/pronunciations/d3277542.mp3
+高频词 301–400,其他高频词,freq-343,workforce,劳动力,,01-工程源码/public/extra-vocab/pronunciations/26fdf7f3.mp3
+高频词 301–400,其他高频词,freq-344,tax,税,,01-工程源码/public/extra-vocab/pronunciations/b2f7573a.mp3
+高频词 301–400,其他高频词,freq-345,rehearsal,排练,,01-工程源码/public/extra-vocab/pronunciations/b938162c.mp3
+高频词 301–400,其他高频词,freq-346,convert,转变,,01-工程源码/public/extra-vocab/pronunciations/6239b678.mp3
+高频词 301–400,其他高频词,freq-347,mobility,流动性,,01-工程源码/public/extra-vocab/pronunciations/d90b6c54.mp3
+高频词 301–400,其他高频词,freq-348,organic,有机的,,01-工程源码/public/extra-vocab/pronunciations/dc292886.mp3
+高频词 301–400,其他高频词,freq-349,neighborhood,邻居,neighborhood / neighbourhood,01-工程源码/public/extra-vocab/pronunciations/55383229.mp3
+高频词 301–400,其他高频词,freq-350,angle,角度,,01-工程源码/public/extra-vocab/pronunciations/ad544418.mp3
+高频词 301–400,其他高频词,freq-351,therapy,治疗,,01-工程源码/public/extra-vocab/pronunciations/b14e6cfe.mp3
+高频词 301–400,其他高频词,freq-352,convention,大会，惯例，公约,,01-工程源码/public/extra-vocab/pronunciations/aa76a352.mp3
+高频词 301–400,其他高频词,freq-353,analytical,分析的,,01-工程源码/public/extra-vocab/pronunciations/d0c7fdf7.mp3
+高频词 301–400,其他高频词,freq-354,toll,伤亡人数，钟声，通行费，代价,,01-工程源码/public/extra-vocab/pronunciations/4f6cbcdc.mp3
+高频词 301–400,其他高频词,freq-355,chalk,粉笔,,01-工程源码/public/extra-vocab/pronunciations/3dadb0f8.mp3
+高频词 301–400,其他高频词,freq-356,comprehension,理解,,01-工程源码/public/extra-vocab/pronunciations/6275b497.mp3
+高频词 301–400,其他高频词,freq-357,distribute,分配,,01-工程源码/public/extra-vocab/pronunciations/8f4f6b7e.mp3
+高频词 301–400,其他高频词,freq-358,gradient,倾斜度,,01-工程源码/public/extra-vocab/pronunciations/9cf0b2a5.mp3
+高频词 301–400,其他高频词,freq-359,enthusiasm,热情,,01-工程源码/public/extra-vocab/pronunciations/3ed7f7d0.mp3
+高频词 301–400,其他高频词,freq-360,mining,矿业,,01-工程源码/public/extra-vocab/pronunciations/2ff741a1.mp3
+高频词 301–400,其他高频词,freq-361,institution,制度，制定，机构,,01-工程源码/public/extra-vocab/pronunciations/126cb205.mp3
+高频词 301–400,其他高频词,freq-362,elbow,手肘,,01-工程源码/public/extra-vocab/pronunciations/fed68570.mp3
+高频词 301–400,其他高频词,freq-363,radiogram,无线电报,,01-工程源码/public/extra-vocab/pronunciations/a5d8b377.mp3
+高频词 301–400,其他高频词,freq-364,association,协会,,01-工程源码/public/extra-vocab/pronunciations/6924fe9c.mp3
+高频词 301–400,其他高频词,freq-365,license,许可证,licence / license,01-工程源码/public/extra-vocab/pronunciations/083e3344.mp3
+高频词 301–400,其他高频词,freq-366,corridor,走廊,,01-工程源码/public/extra-vocab/pronunciations/24153e17.mp3
+高频词 301–400,其他高频词,freq-367,ankle,踝,,01-工程源码/public/extra-vocab/pronunciations/b636446c.mp3
+高频词 301–400,其他高频词,freq-368,slang,俚语,,01-工程源码/public/extra-vocab/pronunciations/cebb50be.mp3
+高频词 301–400,其他高频词,freq-369,mosquito,蚊子,,01-工程源码/public/extra-vocab/pronunciations/06f59862.mp3
+高频词 301–400,其他高频词,freq-370,brake,制动器，闸，刹车,,01-工程源码/public/extra-vocab/pronunciations/982d3030.mp3
+高频词 301–400,其他高频词,freq-371,comb,梳子,,01-工程源码/public/extra-vocab/pronunciations/fe42bdf4.mp3
+高频词 301–400,其他高频词,freq-372,chest,胸部,,01-工程源码/public/extra-vocab/pronunciations/98484f56.mp3
+高频词 301–400,其他高频词,freq-373,surveillance,监视,,01-工程源码/public/extra-vocab/pronunciations/69c8bb00.mp3
+高频词 301–400,其他高频词,freq-374,firewood,柴火,,01-工程源码/public/extra-vocab/pronunciations/7260bb1c.mp3
+高频词 301–400,其他高频词,freq-375,astronaut,宇航员,,01-工程源码/public/extra-vocab/pronunciations/7b16598c.mp3
+高频词 301–400,其他高频词,freq-376,rack,行李架,,01-工程源码/public/extra-vocab/pronunciations/8cbbbf72.mp3
+高频词 301–400,其他高频词,freq-377,Alaska,阿拉斯加,,01-工程源码/public/extra-vocab/pronunciations/087e8f30.mp3
+高频词 301–400,其他高频词,freq-378,fur,毛皮,,01-工程源码/public/extra-vocab/pronunciations/b4db8b42.mp3
+高频词 301–400,其他高频词,freq-379,consecutive,连续的,,01-工程源码/public/extra-vocab/pronunciations/0f12a911.mp3
+高频词 301–400,其他高频词,freq-380,Egypt,埃及,,01-工程源码/public/extra-vocab/pronunciations/05e72c68.mp3
+高频词 301–400,其他高频词,freq-381,standpoint,立场,,01-工程源码/public/extra-vocab/pronunciations/d8eba72b.mp3
+高频词 301–400,其他高频词,freq-382,assistant,助手,,01-工程源码/public/extra-vocab/pronunciations/b346db27.mp3
+高频词 301–400,其他高频词,freq-383,peg,钉，支柱,,01-工程源码/public/extra-vocab/pronunciations/784ba21b.mp3
+高频词 301–400,其他高频词,freq-384,cousin,堂兄弟,,01-工程源码/public/extra-vocab/pronunciations/3799e184.mp3
+高频词 301–400,其他高频词,freq-385,description,描述,,01-工程源码/public/extra-vocab/pronunciations/346f3b69.mp3
+高频词 301–400,其他高频词,freq-386,butterfly,蝴蝶,,01-工程源码/public/extra-vocab/pronunciations/03d5b964.mp3
+高频词 301–400,其他高频词,freq-387,syrup,糖浆,,01-工程源码/public/extra-vocab/pronunciations/7eba86ac.mp3
+高频词 301–400,其他高频词,freq-388,orchestra,管弦乐队,,01-工程源码/public/extra-vocab/pronunciations/9fa738e8.mp3
+高频词 301–400,其他高频词,freq-389,leak,渗漏,,01-工程源码/public/extra-vocab/pronunciations/2948d20e.mp3
+高频词 301–400,其他高频词,freq-390,coordinator,协调者,,01-工程源码/public/extra-vocab/pronunciations/13bead31.mp3
+高频词 301–400,其他高频词,freq-391,linen,亚麻布,,01-工程源码/public/extra-vocab/pronunciations/d6e414eb.mp3
+高频词 301–400,其他高频词,freq-392,coach,教练，经济舱,,01-工程源码/public/extra-vocab/pronunciations/0ab55e51.mp3
+高频词 301–400,其他高频词,freq-393,stand,站立，忍受,,01-工程源码/public/extra-vocab/pronunciations/75493323.mp3
+高频词 301–400,其他高频词,freq-394,gender,性别,,01-工程源码/public/extra-vocab/pronunciations/5e9c9580.mp3
+高频词 301–400,其他高频词,freq-395,brother-in-law,内兄弟，大伯子，小叔子,,01-工程源码/public/extra-vocab/pronunciations/80af5bd6.mp3
+高频词 301–400,其他高频词,freq-396,overhead,经常开支，高架的，头上的，在头顶上,,01-工程源码/public/extra-vocab/pronunciations/f55e5735.mp3
+高频词 301–400,其他高频词,freq-397,gum,牙床，树胶,,01-工程源码/public/extra-vocab/pronunciations/3b35226c.mp3
+高频词 301–400,其他高频词,freq-398,injection,注射,,01-工程源码/public/extra-vocab/pronunciations/9bf64102.mp3
+高频词 301–400,其他高频词,freq-399,corporate,法人的，公司的,,01-工程源码/public/extra-vocab/pronunciations/8570b804.mp3
+高频词 301–400,其他高频词,freq-400,Sydney,悉尼,,01-工程源码/public/extra-vocab/pronunciations/51b61d51.mp3
+高频词 401–500,其他高频词,freq-401,hormone,荷尔蒙,,01-工程源码/public/extra-vocab/pronunciations/363edad3.mp3
+高频词 401–500,其他高频词,freq-402,wing,翅膀，翼,,01-工程源码/public/extra-vocab/pronunciations/1514f29a.mp3
+高频词 401–500,其他高频词,freq-403,recipe,食谱，秘诀，药方,,01-工程源码/public/extra-vocab/pronunciations/ec7e97cf.mp3
+高频词 401–500,其他高频词,freq-404,foothill,山麓，小丘,,01-工程源码/public/extra-vocab/pronunciations/3821318e.mp3
+高频词 401–500,其他高频词,freq-405,strike,罢工，打击,,01-工程源码/public/extra-vocab/pronunciations/25b4af4f.mp3
+高频词 401–500,其他高频词,freq-406,sculpture,雕塑，雕刻,,01-工程源码/public/extra-vocab/pronunciations/e3b0a834.mp3
+高频词 401–500,其他高频词,freq-407,cafe,咖啡厅,,01-工程源码/public/extra-vocab/pronunciations/b7098e48.mp3
+高频词 401–500,其他高频词,freq-408,layer,层,,01-工程源码/public/extra-vocab/pronunciations/07a640f6.mp3
+高频词 401–500,其他高频词,freq-409,league,种类，社团，联盟,,01-工程源码/public/extra-vocab/pronunciations/185f5350.mp3
+高频词 401–500,其他高频词,freq-410,coconut,椰子,,01-工程源码/public/extra-vocab/pronunciations/794ddd9c.mp3
+高频词 401–500,其他高频词,freq-411,tire,轮胎,,01-工程源码/public/extra-vocab/pronunciations/4d2b3993.mp3
+高频词 401–500,其他高频词,freq-412,secretary,秘书,,01-工程源码/public/extra-vocab/pronunciations/835af36d.mp3
+高频词 401–500,其他高频词,freq-413,blossom,开花,,01-工程源码/public/extra-vocab/pronunciations/cb8c1e06.mp3
+高频词 401–500,其他高频词,freq-414,handout,讲义，传单,,01-工程源码/public/extra-vocab/pronunciations/2a161764.mp3
+高频词 401–500,其他高频词,freq-415,typical,典型的,,01-工程源码/public/extra-vocab/pronunciations/463d56b3.mp3
+高频词 401–500,其他高频词,freq-416,justice,公平,,01-工程源码/public/extra-vocab/pronunciations/b414bfe2.mp3
+高频词 401–500,其他高频词,freq-417,minority,少数，少数民族,,01-工程源码/public/extra-vocab/pronunciations/c7d6dbae.mp3
+高频词 401–500,其他高频词,freq-418,jail,监狱,,01-工程源码/public/extra-vocab/pronunciations/0d62a331.mp3
+高频词 401–500,其他高频词,freq-419,sour,酸的,,01-工程源码/public/extra-vocab/pronunciations/f424f3dc.mp3
+高频词 401–500,其他高频词,freq-420,trader,商人,merchant / trader,01-工程源码/public/extra-vocab/pronunciations/03af6db1.mp3
+高频词 401–500,其他高频词,freq-421,jewelry,珠宝,,01-工程源码/public/extra-vocab/pronunciations/2dcf0be9.mp3
+高频词 401–500,其他高频词,freq-422,let,让，假设，出租,,01-工程源码/public/extra-vocab/pronunciations/506b03fa.mp3
+高频词 401–500,其他高频词,freq-423,visual,视觉的，视力的,,01-工程源码/public/extra-vocab/pronunciations/e2df3579.mp3
+高频词 401–500,其他高频词,freq-424,digital,数字的，计数的,,01-工程源码/public/extra-vocab/pronunciations/aa4183fb.mp3
+高频词 401–500,其他高频词,freq-425,facility,设备，设施,,01-工程源码/public/extra-vocab/pronunciations/4ffabb78.mp3
+高频词 401–500,其他高频词,freq-426,footprint,脚印,,01-工程源码/public/extra-vocab/pronunciations/15faef94.mp3
+高频词 401–500,其他高频词,freq-427,equipment,设备,,01-工程源码/public/extra-vocab/pronunciations/ce7228f7.mp3
+高频词 401–500,其他高频词,freq-428,slave,奴隶,,01-工程源码/public/extra-vocab/pronunciations/bc809d40.mp3
+高频词 401–500,其他高频词,freq-429,square,正方形，广场,,01-工程源码/public/extra-vocab/pronunciations/b4b61246.mp3
+高频词 401–500,其他高频词,freq-430,ink,墨水,,01-工程源码/public/extra-vocab/pronunciations/a0e98faf.mp3
+高频词 401–500,其他高频词,freq-431,stock,存货，储备，树干,,01-工程源码/public/extra-vocab/pronunciations/c20c8395.mp3
+高频词 401–500,其他高频词,freq-432,Mars,火星,,01-工程源码/public/extra-vocab/pronunciations/df7b0a68.mp3
+高频词 401–500,其他高频词,freq-433,scarce,缺乏的,,01-工程源码/public/extra-vocab/pronunciations/5a41fc68.mp3
+高频词 401–500,其他高频词,freq-434,wetland,湿地,,01-工程源码/public/extra-vocab/pronunciations/a0f8e69a.mp3
+高频词 401–500,其他高频词,freq-435,irrigation,灌溉,,01-工程源码/public/extra-vocab/pronunciations/6ea7fe81.mp3
+高频词 401–500,其他高频词,freq-436,wasp,黄蜂,,01-工程源码/public/extra-vocab/pronunciations/88f69fa6.mp3
+高频词 401–500,其他高频词,freq-437,field work,现场工作，实地测量,,01-工程源码/public/extra-vocab/pronunciations/97e66a60.mp3
+高频词 401–500,其他高频词,freq-438,oven,烤箱（注意发音）,,01-工程源码/public/extra-vocab/pronunciations/25f63f2b.mp3
+高频词 401–500,其他高频词,freq-439,postbox,邮箱,,01-工程源码/public/extra-vocab/pronunciations/6c45a518.mp3
+高频词 401–500,其他高频词,freq-440,fluid,液体,,01-工程源码/public/extra-vocab/pronunciations/a2bdcb73.mp3
+高频词 401–500,其他高频词,freq-441,kidney,肾,,01-工程源码/public/extra-vocab/pronunciations/af4a01c9.mp3
+高频词 401–500,其他高频词,freq-442,database,数据库,,01-工程源码/public/extra-vocab/pronunciations/a165ddb8.mp3
+高频词 401–500,其他高频词,freq-443,mansion,大厦,,01-工程源码/public/extra-vocab/pronunciations/09bcf1a2.mp3
+高频词 401–500,其他高频词,freq-444,firework,烟火,,01-工程源码/public/extra-vocab/pronunciations/815883f4.mp3
+高频词 401–500,其他高频词,freq-445,recycling,回收利用,,01-工程源码/public/extra-vocab/pronunciations/47d72c79.mp3
+高频词 401–500,其他高频词,freq-446,debit,借方,,01-工程源码/public/extra-vocab/pronunciations/6b48896d.mp3
+高频词 401–500,其他高频词,freq-447,estate,财产,,01-工程源码/public/extra-vocab/pronunciations/b4b8e275.mp3
+高频词 401–500,其他高频词,freq-448,philosophy,哲学,,01-工程源码/public/extra-vocab/pronunciations/745ecafa.mp3
+高频词 401–500,其他高频词,freq-449,grant,授予，同意,,01-工程源码/public/extra-vocab/pronunciations/b155676d.mp3
+高频词 401–500,其他高频词,freq-450,balance,平衡,,01-工程源码/public/extra-vocab/pronunciations/989a92eb.mp3
+高频词 401–500,其他高频词,freq-451,issue,问题，期刊,,01-工程源码/public/extra-vocab/pronunciations/ba4d2440.mp3
+高频词 401–500,其他高频词,freq-452,predator,食肉动物,,01-工程源码/public/extra-vocab/pronunciations/ba40dee2.mp3
+高频词 401–500,其他高频词,freq-453,endorse,赞同，支持,,01-工程源码/public/extra-vocab/pronunciations/265623ab.mp3
+高频词 401–500,其他高频词,freq-454,alarm,警报,,01-工程源码/public/extra-vocab/pronunciations/19ebecda.mp3
+高频词 401–500,其他高频词,freq-455,maintain,保养，坚持，维持,,01-工程源码/public/extra-vocab/pronunciations/d802ed74.mp3
+高频词 401–500,其他高频词,freq-456,sheer,陡峭的,,01-工程源码/public/extra-vocab/pronunciations/09cc291a.mp3
+高频词 401–500,其他高频词,freq-457,claim,宣称，要求，主张,,01-工程源码/public/extra-vocab/pronunciations/bd24906f.mp3
+高频词 401–500,其他高频词,freq-458,Wednesday,星期三,,01-工程源码/public/extra-vocab/pronunciations/c39645d7.mp3
+高频词 401–500,其他高频词,freq-459,baseline,基线，底线,,01-工程源码/public/extra-vocab/pronunciations/abf8de42.mp3
+高频词 401–500,其他高频词,freq-460,debatable,有疑问的，有争议的,,01-工程源码/public/extra-vocab/pronunciations/a8ea9755.mp3
+高频词 401–500,其他高频词,freq-461,outlet,出口，通风口，批发商店,,01-工程源码/public/extra-vocab/pronunciations/1e1d8c90.mp3
+高频词 401–500,其他高频词,freq-462,primary,首要的，初级的,,01-工程源码/public/extra-vocab/pronunciations/5a2e5fd9.mp3
+高频词 401–500,其他高频词,freq-463,mine,我的，矿,,01-工程源码/public/extra-vocab/pronunciations/7e89edb6.mp3
+高频词 401–500,其他高频词,freq-464,mud,泥浆,,01-工程源码/public/extra-vocab/pronunciations/e384e0e9.mp3
+高频词 401–500,其他高频词,freq-465,brush,刷子，灌木丛，冲突,,01-工程源码/public/extra-vocab/pronunciations/fac46df3.mp3
+高频词 401–500,其他高频词,freq-466,timetable,时间表,,01-工程源码/public/extra-vocab/pronunciations/0116feb8.mp3
+高频词 401–500,其他高频词,freq-467,antibiotic,抗菌的，抗生素,,01-工程源码/public/extra-vocab/pronunciations/2e2778eb.mp3
+高频词 401–500,其他高频词,freq-468,mixture,混合物,,01-工程源码/public/extra-vocab/pronunciations/8c08ee83.mp3
+高频词 401–500,其他高频词,freq-469,seed,种子，播种,,01-工程源码/public/extra-vocab/pronunciations/5045bcac.mp3
+高频词 401–500,其他高频词,freq-470,toe,脚趾,,01-工程源码/public/extra-vocab/pronunciations/9410be53.mp3
+高频词 401–500,其他高频词,freq-471,hospitality,款待，殷勤,,01-工程源码/public/extra-vocab/pronunciations/6929f575.mp3
+高频词 401–500,其他高频词,freq-472,stir,激起，活动；骚乱，感动,,01-工程源码/public/extra-vocab/pronunciations/c14e9df9.mp3
+高频词 401–500,其他高频词,freq-473,pine,松树，消瘦，渴望,,01-工程源码/public/extra-vocab/pronunciations/145ded63.mp3
+高频词 401–500,其他高频词,freq-474,prey,牺牲者，猎物；掠夺,,01-工程源码/public/extra-vocab/pronunciations/de2f0f4d.mp3
+高频词 401–500,其他高频词,freq-475,annual,每年的，年刊,,01-工程源码/public/extra-vocab/pronunciations/8408686a.mp3
+高频词 401–500,其他高频词,freq-476,suite,套房 (发音；on suite),,01-工程源码/public/extra-vocab/pronunciations/99d6137f.mp3
+高频词 401–500,其他高频词,freq-477,dust,灰尘,,01-工程源码/public/extra-vocab/pronunciations/ca0b3ba5.mp3
+高频词 401–500,其他高频词,freq-478,motel,汽车旅馆,,01-工程源码/public/extra-vocab/pronunciations/c0e2fd2a.mp3
+高频词 401–500,其他高频词,freq-479,dirt,灰尘，污垢,,01-工程源码/public/extra-vocab/pronunciations/465e03a0.mp3
+高频词 401–500,其他高频词,freq-480,migrant,移居，候鸟,,01-工程源码/public/extra-vocab/pronunciations/f5bef26b.mp3
+高频词 401–500,其他高频词,freq-481,swan,天鹅,,01-工程源码/public/extra-vocab/pronunciations/4eed64ac.mp3
+高频词 401–500,其他高频词,freq-482,fort,堡垒，要塞 （castle 替换）,,01-工程源码/public/extra-vocab/pronunciations/27589fec.mp3
+高频词 401–500,其他高频词,freq-483,sheet,被单，片,,01-工程源码/public/extra-vocab/pronunciations/03cc1fa8.mp3
+高频词 401–500,其他高频词,freq-484,crab,蟹,,01-工程源码/public/extra-vocab/pronunciations/90407463.mp3
+高频词 401–500,其他高频词,freq-485,fraud,骗子，欺骗,,01-工程源码/public/extra-vocab/pronunciations/02d027a1.mp3
+高频词 401–500,其他高频词,freq-486,remote,遥远的，远程的,,01-工程源码/public/extra-vocab/pronunciations/c78d7953.mp3
+高频词 401–500,其他高频词,freq-487,wool,羊毛,,01-工程源码/public/extra-vocab/pronunciations/7cb4dcd0.mp3
+高频词 401–500,其他高频词,freq-488,dentist,牙医,,01-工程源码/public/extra-vocab/pronunciations/3f14f4e4.mp3
+高频词 401–500,其他高频词,freq-489,disturb,打扰，妨碍,,01-工程源码/public/extra-vocab/pronunciations/2e76d910.mp3
+高频词 401–500,其他高频词,freq-490,cartoon,卡通,,01-工程源码/public/extra-vocab/pronunciations/6e957ec9.mp3
+高频词 401–500,其他高频词,freq-491,Argentina,阿根廷,,01-工程源码/public/extra-vocab/pronunciations/ab41bc6e.mp3
+高频词 401–500,其他高频词,freq-492,serial,连载,,01-工程源码/public/extra-vocab/pronunciations/dbcdcd79.mp3
+高频词 401–500,其他高频词,freq-493,mushroom,蘑菇,,01-工程源码/public/extra-vocab/pronunciations/ced2c937.mp3
+高频词 401–500,其他高频词,freq-494,circular,圆形的，循环的,,01-工程源码/public/extra-vocab/pronunciations/026723e0.mp3
+高频词 401–500,其他高频词,freq-495,negative,否定的，消极的,,01-工程源码/public/extra-vocab/pronunciations/fe93863a.mp3
+高频词 401–500,其他高频词,freq-496,harbor,海港，避难所,harbor / harbour,01-工程源码/public/extra-vocab/pronunciations/502955cb.mp3
+高频词 401–500,其他高频词,freq-497,stomach,胃,,01-工程源码/public/extra-vocab/pronunciations/0a876116.mp3
+高频词 401–500,其他高频词,freq-498,multimedia,多媒体,,01-工程源码/public/extra-vocab/pronunciations/db467792.mp3
+高频词 401–500,其他高频词,freq-499,cough,咳嗽,,01-工程源码/public/extra-vocab/pronunciations/23a07231.mp3
+高频词 401–500,其他高频词,freq-500,tattoo,纹身,,01-工程源码/public/extra-vocab/pronunciations/cd95d52c.mp3
+高频词 501–600,其他高频词,freq-501,radiator,散热器,,01-工程源码/public/extra-vocab/pronunciations/4e0b615b.mp3
+高频词 501–600,其他高频词,freq-502,structure,结构,,01-工程源码/public/extra-vocab/pronunciations/6f5525c6.mp3
+高频词 501–600,其他高频词,freq-503,format,格式,,01-工程源码/public/extra-vocab/pronunciations/b99d8552.mp3
+高频词 501–600,其他高频词,freq-504,koala,考拉,,01-工程源码/public/extra-vocab/pronunciations/85bb2c19.mp3
+高频词 501–600,其他高频词,freq-505,nursery,托儿所,,01-工程源码/public/extra-vocab/pronunciations/5e904ee3.mp3
+高频词 501–600,其他高频词,freq-506,record,记录,,01-工程源码/public/extra-vocab/pronunciations/593058cc.mp3
+高频词 501–600,其他高频词,freq-507,devote,奉献,,01-工程源码/public/extra-vocab/pronunciations/fb7a4226.mp3
+高频词 501–600,其他高频词,freq-508,port,港口,,01-工程源码/public/extra-vocab/pronunciations/7be412a6.mp3
+高频词 501–600,其他高频词,freq-509,shelf,架子,,01-工程源码/public/extra-vocab/pronunciations/07e1ec43.mp3
+高频词 501–600,其他高频词,freq-510,typo,打字排版错误,,01-工程源码/public/extra-vocab/pronunciations/4727e18f.mp3
+高频词 501–600,其他高频词,freq-511,roof,屋顶,,01-工程源码/public/extra-vocab/pronunciations/2efd244f.mp3
+高频词 501–600,其他高频词,freq-512,grape,葡萄,,01-工程源码/public/extra-vocab/pronunciations/ac77f1d0.mp3
+高频词 501–600,其他高频词,freq-513,route,路线,,01-工程源码/public/extra-vocab/pronunciations/321abf1e.mp3
+高频词 501–600,其他高频词,freq-514,arctic,北极,,01-工程源码/public/extra-vocab/pronunciations/a09f16cd.mp3
+高频词 501–600,其他高频词,freq-515,fever,发烧,,01-工程源码/public/extra-vocab/pronunciations/809e3f91.mp3
+高频词 501–600,其他高频词,freq-516,martial,军事的,,01-工程源码/public/extra-vocab/pronunciations/b90bf561.mp3
+高频词 501–600,其他高频词,freq-517,mattress,床垫,,01-工程源码/public/extra-vocab/pronunciations/1b4aeee8.mp3
+高频词 501–600,其他高频词,freq-518,studio,工作室,,01-工程源码/public/extra-vocab/pronunciations/bf5fcd03.mp3
+高频词 501–600,其他高频词,freq-519,bowl,碗,,01-工程源码/public/extra-vocab/pronunciations/c87f7a85.mp3
+高频词 501–600,其他高频词,freq-520,string,线，串,,01-工程源码/public/extra-vocab/pronunciations/17c16538.mp3
+高频词 501–600,其他高频词,freq-521,ceiling,天花板，上限,,01-工程源码/public/extra-vocab/pronunciations/b9e59880.mp3
+高频词 501–600,其他高频词,freq-522,bulb,电灯泡,,01-工程源码/public/extra-vocab/pronunciations/6e39e402.mp3
+高频词 501–600,其他高频词,freq-523,fortune,命运，财富,,01-工程源码/public/extra-vocab/pronunciations/e6a5f23e.mp3
+高频词 501–600,其他高频词,freq-524,bother,麻烦,,01-工程源码/public/extra-vocab/pronunciations/74a3af95.mp3
+高频词 501–600,其他高频词,freq-525,glory,荣誉，光荣,,01-工程源码/public/extra-vocab/pronunciations/f75fd90e.mp3
+高频词 501–600,其他高频词,freq-526,revert,恢复,,01-工程源码/public/extra-vocab/pronunciations/5f6eb383.mp3
+高频词 501–600,其他高频词,freq-527,bath,洗澡，浴室,,01-工程源码/public/extra-vocab/pronunciations/30cb3740.mp3
+高频词 501–600,其他高频词,freq-528,shade,阴影，遮蔽,,01-工程源码/public/extra-vocab/pronunciations/ad92558a.mp3
+高频词 501–600,其他高频词,freq-529,colonist,殖民者,,01-工程源码/public/extra-vocab/pronunciations/ae450280.mp3
+高频词 501–600,其他高频词,freq-530,budget,预算,,01-工程源码/public/extra-vocab/pronunciations/39baa088.mp3
+高频词 501–600,其他高频词,freq-531,terminal,终点,,01-工程源码/public/extra-vocab/pronunciations/99f40ab1.mp3
+高频词 501–600,其他高频词,freq-532,dizzy,晕眩,,01-工程源码/public/extra-vocab/pronunciations/39e8b4d1.mp3
+高频词 501–600,其他高频词,freq-533,vitamin,维他命,,01-工程源码/public/extra-vocab/pronunciations/e8dc0541.mp3
+高频词 501–600,其他高频词,freq-534,twist,扭曲，缠绕,,01-工程源码/public/extra-vocab/pronunciations/c3cefd00.mp3
+高频词 501–600,其他高频词,freq-535,laundry,洗衣店,,01-工程源码/public/extra-vocab/pronunciations/7b173de6.mp3
+高频词 501–600,其他高频词,freq-536,fragrant,馥郁的,,01-工程源码/public/extra-vocab/pronunciations/72c69616.mp3
+高频词 501–600,其他高频词,freq-537,sphere,球，范围，领域,,01-工程源码/public/extra-vocab/pronunciations/afd98518.mp3
+高频词 501–600,其他高频词,freq-538,oxygen,氧气,,01-工程源码/public/extra-vocab/pronunciations/a92e48b1.mp3
+高频词 501–600,其他高频词,freq-539,switch,转换，开关，改变,,01-工程源码/public/extra-vocab/pronunciations/93e05f71.mp3
+高频词 501–600,其他高频词,freq-540,feature,特征，特色,,01-工程源码/public/extra-vocab/pronunciations/e4ba733d.mp3
+高频词 501–600,其他高频词,freq-541,projector,放映机,,01-工程源码/public/extra-vocab/pronunciations/2bb4eee3.mp3
+高频词 501–600,其他高频词,freq-542,sponsor,赞助，保证人,,01-工程源码/public/extra-vocab/pronunciations/21a385a9.mp3
+高频词 501–600,其他高频词,freq-543,variation,变化,,01-工程源码/public/extra-vocab/pronunciations/0fdf5a3e.mp3
+高频词 501–600,其他高频词,freq-544,recover,恢复,,01-工程源码/public/extra-vocab/pronunciations/d3e1f0db.mp3
+高频词 501–600,其他高频词,freq-545,journalist,新闻工作者,,01-工程源码/public/extra-vocab/pronunciations/63392b6c.mp3
+高频词 501–600,其他高频词,freq-546,legend,传说,,01-工程源码/public/extra-vocab/pronunciations/0214fc64.mp3
+高频词 501–600,其他高频词,freq-547,persuade,说服,,01-工程源码/public/extra-vocab/pronunciations/24ae6030.mp3
+高频词 501–600,其他高频词,freq-548,New Zealander,新西兰人,,01-工程源码/public/extra-vocab/pronunciations/11ce8c37.mp3
+高频词 501–600,其他高频词,freq-549,utilize,利用,,01-工程源码/public/extra-vocab/pronunciations/b7d5b751.mp3
+高频词 501–600,其他高频词,freq-550,achievement,成就，完成，达到,,01-工程源码/public/extra-vocab/pronunciations/b9024458.mp3
+高频词 501–600,其他高频词,freq-551,telescope,望远镜,,01-工程源码/public/extra-vocab/pronunciations/89592c13.mp3
+高频词 501–600,其他高频词,freq-552,capability,能力，性能，容量,,01-工程源码/public/extra-vocab/pronunciations/b4cf5a27.mp3
+高频词 501–600,其他高频词,freq-553,cultivate,培养,,01-工程源码/public/extra-vocab/pronunciations/ad50eeea.mp3
+高频词 501–600,其他高频词,freq-554,monument,纪念碑,,01-工程源码/public/extra-vocab/pronunciations/3c494860.mp3
+高频词 501–600,其他高频词,freq-555,context,上下文，环境，背景,,01-工程源码/public/extra-vocab/pronunciations/8c87107c.mp3
+高频词 501–600,其他高频词,freq-556,potential,潜在的；潜力；电位,,01-工程源码/public/extra-vocab/pronunciations/5be717f5.mp3
+高频词 501–600,其他高频词,freq-557,failure,失败,,01-工程源码/public/extra-vocab/pronunciations/425b7331.mp3
+高频词 501–600,其他高频词,freq-558,notify,通知,,01-工程源码/public/extra-vocab/pronunciations/a06d7e3c.mp3
+高频词 501–600,其他高频词,freq-559,acquire,获得，取得,,01-工程源码/public/extra-vocab/pronunciations/d2a72e13.mp3
+高频词 501–600,其他高频词,freq-560,calendar,日历,,01-工程源码/public/extra-vocab/pronunciations/a4810d1f.mp3
+高频词 501–600,其他高频词,freq-561,bank statement,银行对账单,,01-工程源码/public/extra-vocab/pronunciations/1db90c86.mp3
+高频词 501–600,其他高频词,freq-562,promotion,提升,,01-工程源码/public/extra-vocab/pronunciations/0e4bdf6a.mp3
+高频词 501–600,其他高频词,freq-563,capacity,容量，能力,,01-工程源码/public/extra-vocab/pronunciations/6a18cf89.mp3
+高频词 501–600,其他高频词,freq-564,belt,绷带,,01-工程源码/public/extra-vocab/pronunciations/8a6e22d0.mp3
+高频词 501–600,其他高频词,freq-565,boot,靴子，汽车行李箱（英）,,01-工程源码/public/extra-vocab/pronunciations/d094a1d5.mp3
+高频词 501–600,其他高频词,freq-566,salesman,售货员,,01-工程源码/public/extra-vocab/pronunciations/a3e2a549.mp3
+高频词 501–600,其他高频词,freq-567,carpenter,木匠,,01-工程源码/public/extra-vocab/pronunciations/e272d977.mp3
+高频词 501–600,其他高频词,freq-568,nephew,外甥,,01-工程源码/public/extra-vocab/pronunciations/7db2b0ac.mp3
+高频词 501–600,其他高频词,freq-569,measure,测量；措施,,01-工程源码/public/extra-vocab/pronunciations/10bf34df.mp3
+高频词 501–600,其他高频词,freq-570,farewell,告别,,01-工程源码/public/extra-vocab/pronunciations/c6f1b4b5.mp3
+高频词 501–600,其他高频词,freq-571,analytical,分析的，解析的,,01-工程源码/public/extra-vocab/pronunciations/d0c7fdf7.mp3
+高频词 501–600,其他高频词,freq-572,hairdryer,吹风机,,01-工程源码/public/extra-vocab/pronunciations/ea816135.mp3
+高频词 501–600,其他高频词,freq-573,bullet,子弹,,01-工程源码/public/extra-vocab/pronunciations/e894a379.mp3
+高频词 501–600,其他高频词,freq-574,alter,改变,,01-工程源码/public/extra-vocab/pronunciations/22ce6f6b.mp3
+高频词 501–600,其他高频词,freq-575,helmet,头盔,,01-工程源码/public/extra-vocab/pronunciations/8d7a7c20.mp3
+高频词 501–600,其他高频词,freq-576,thunderstorm,雷暴雨,,01-工程源码/public/extra-vocab/pronunciations/2b3f81d2.mp3
+高频词 501–600,其他高频词,freq-577,southern,南部的,,01-工程源码/public/extra-vocab/pronunciations/97be55f9.mp3
+高频词 501–600,其他高频词,freq-578,spot,地点；认出；现场的,,01-工程源码/public/extra-vocab/pronunciations/2305f67d.mp3
+高频词 501–600,其他高频词,freq-579,suburb,郊区,,01-工程源码/public/extra-vocab/pronunciations/d3c56b9c.mp3
+高频词 501–600,其他高频词,freq-580,metallic,金属的,,01-工程源码/public/extra-vocab/pronunciations/78add6c8.mp3
+高频词 501–600,其他高频词,freq-581,petrol,汽油,,01-工程源码/public/extra-vocab/pronunciations/4e932787.mp3
+高频词 501–600,其他高频词,freq-582,overlook,忽视，俯瞰,,01-工程源码/public/extra-vocab/pronunciations/b7251b34.mp3
+高频词 501–600,其他高频词,freq-583,footpath,人行道,,01-工程源码/public/extra-vocab/pronunciations/3dc05c02.mp3
+高频词 501–600,其他高频词,freq-584,supper,晚饭,,01-工程源码/public/extra-vocab/pronunciations/9aa5cb2e.mp3
+高频词 501–600,其他高频词,freq-585,clubhouse,俱乐部,,01-工程源码/public/extra-vocab/pronunciations/d43af033.mp3
+高频词 501–600,其他高频词,freq-586,task,任务,,01-工程源码/public/extra-vocab/pronunciations/f448886c.mp3
+高频词 501–600,其他高频词,freq-587,export,出口,,01-工程源码/public/extra-vocab/pronunciations/fb080cb3.mp3
+高频词 501–600,其他高频词,freq-588,faith,信仰,,01-工程源码/public/extra-vocab/pronunciations/c242f5b7.mp3
+高频词 501–600,其他高频词,freq-589,conditioner,调节器,,01-工程源码/public/extra-vocab/pronunciations/9f0b2bc9.mp3
+高频词 501–600,其他高频词,freq-590,Greek,希腊人,,01-工程源码/public/extra-vocab/pronunciations/fe1de803.mp3
+高频词 501–600,其他高频词,freq-591,issue,问题，议题，期刊号,,01-工程源码/public/extra-vocab/pronunciations/ba4d2440.mp3
+高频词 501–600,其他高频词,freq-592,conductor,指挥，导体，售票员,,01-工程源码/public/extra-vocab/pronunciations/bc6fde56.mp3
+高频词 501–600,其他高频词,freq-593,snack,点心,,01-工程源码/public/extra-vocab/pronunciations/ae0af9ed.mp3
+高频词 501–600,其他高频词,freq-594,boost,提高，增加,,01-工程源码/public/extra-vocab/pronunciations/f8e9242c.mp3
+高频词 501–600,其他高频词,freq-595,soul,灵魂,,01-工程源码/public/extra-vocab/pronunciations/ea24e41e.mp3
+高频词 501–600,其他高频词,freq-596,incineration,焚化,,01-工程源码/public/extra-vocab/pronunciations/e48bac90.mp3
+高频词 501–600,其他高频词,freq-597,jet,喷射，喷气式飞机,,01-工程源码/public/extra-vocab/pronunciations/d7e330f4.mp3
+高频词 501–600,其他高频词,freq-598,grand,宏伟的，豪华的；大钢琴，一千美元,,01-工程源码/public/extra-vocab/pronunciations/a1554e3d.mp3
+高频词 501–600,其他高频词,freq-599,signal,信号，标志（n）；通知，表示（v）；显著的（adj）,,01-工程源码/public/extra-vocab/pronunciations/bd7bba09.mp3
+高频词 601–700,其他高频词,freq-601,decade,十年,,01-工程源码/public/extra-vocab/pronunciations/77801309.mp3
+高频词 601–700,其他高频词,freq-602,combination,结合,,01-工程源码/public/extra-vocab/pronunciations/e25ab240.mp3
+高频词 601–700,其他高频词,freq-603,backpack,背包,,01-工程源码/public/extra-vocab/pronunciations/7d7eabcb.mp3
+高频词 601–700,其他高频词,freq-604,tobacco,烟草,,01-工程源码/public/extra-vocab/pronunciations/26fc8758.mp3
+高频词 601–700,其他高频词,freq-605,sequence,顺序,,01-工程源码/public/extra-vocab/pronunciations/3c43ef68.mp3
+高频词 601–700,其他高频词,freq-606,bookshop,书店,,01-工程源码/public/extra-vocab/pronunciations/708289e4.mp3
+高频词 601–700,其他高频词,freq-607,situational,环境形成的,,01-工程源码/public/extra-vocab/pronunciations/50555d52.mp3
+高频词 601–700,其他高频词,freq-608,launch,发射,,01-工程源码/public/extra-vocab/pronunciations/f1b83866.mp3
+高频词 601–700,其他高频词,freq-609,inferior,下级的；下级,,01-工程源码/public/extra-vocab/pronunciations/2fd938ff.mp3
+高频词 601–700,其他高频词,freq-610,atmosphere,气氛，大气,,01-工程源码/public/extra-vocab/pronunciations/d7fe1ad5.mp3
+高频词 601–700,其他高频词,freq-611,soccer,英式足球,football / soccer,01-工程源码/public/extra-vocab/pronunciations/04a9735e.mp3
+高频词 601–700,其他高频词,freq-612,representative,代表；代表的,,01-工程源码/public/extra-vocab/pronunciations/5dcfee04.mp3
+高频词 601–700,其他高频词,freq-613,stick,粘贴，刺入,,01-工程源码/public/extra-vocab/pronunciations/e8e87d47.mp3
+高频词 601–700,其他高频词,freq-614,installation,安装，装置,,01-工程源码/public/extra-vocab/pronunciations/a7eca62d.mp3
+高频词 601–700,其他高频词,freq-615,discrimination,歧视,,01-工程源码/public/extra-vocab/pronunciations/aa6a3458.mp3
+高频词 601–700,其他高频词,freq-616,dormitory,宿舍楼,,01-工程源码/public/extra-vocab/pronunciations/35419a04.mp3
+高频词 601–700,其他高频词,freq-617,access,入口，通道；接近；进入,,01-工程源码/public/extra-vocab/pronunciations/1126caeb.mp3
+高频词 601–700,其他高频词,freq-618,run-down,破旧的，精疲力尽的，耗尽的,,01-工程源码/public/extra-vocab/pronunciations/a2fb1bf5.mp3
+高频词 601–700,其他高频词,freq-619,rank,排，列，等级,,01-工程源码/public/extra-vocab/pronunciations/ac9b9e27.mp3
+高频词 601–700,其他高频词,freq-620,clarity,清楚，透明,,01-工程源码/public/extra-vocab/pronunciations/4ebf64bf.mp3
+高频词 601–700,其他高频词,freq-621,solution,解决办法，溶液,,01-工程源码/public/extra-vocab/pronunciations/11165f7e.mp3
+高频词 601–700,其他高频词,freq-622,bomb,炸弹，轰炸,,01-工程源码/public/extra-vocab/pronunciations/ca991591.mp3
+高频词 601–700,其他高频词,freq-623,statue,雕像,,01-工程源码/public/extra-vocab/pronunciations/a84b5b99.mp3
+高频词 601–700,其他高频词,freq-624,expertise,专门知识，专门技术，专家意见,,01-工程源码/public/extra-vocab/pronunciations/6a096bcc.mp3
+高频词 601–700,其他高频词,freq-625,strength,力量，强度,,01-工程源码/public/extra-vocab/pronunciations/e07a18b0.mp3
+高频词 601–700,其他高频词,freq-626,ceremony,仪式，典礼,,01-工程源码/public/extra-vocab/pronunciations/0b563891.mp3
+高频词 601–700,其他高频词,freq-627,form,形式，形状，表格,,01-工程源码/public/extra-vocab/pronunciations/4058c747.mp3
+高频词 601–700,其他高频词,freq-628,weapon,武器,,01-工程源码/public/extra-vocab/pronunciations/6f332041.mp3
+高频词 601–700,其他高频词,freq-629,dolphin,海豚,,01-工程源码/public/extra-vocab/pronunciations/0f93019f.mp3
+高频词 601–700,其他高频词,freq-630,column,列，栏，柱,,01-工程源码/public/extra-vocab/pronunciations/f5f8d227.mp3
+高频词 601–700,其他高频词,freq-631,bitter,苦的,,01-工程源码/public/extra-vocab/pronunciations/b5a431bb.mp3
+高频词 601–700,其他高频词,freq-632,shark,鲨鱼,,01-工程源码/public/extra-vocab/pronunciations/a7c9f912.mp3
+高频词 601–700,其他高频词,freq-633,apartment,公寓,apartment / flat,01-工程源码/public/extra-vocab/pronunciations/b1c2ce91.mp3
+高频词 601–700,其他高频词,freq-634,melon,甜瓜,,01-工程源码/public/extra-vocab/pronunciations/72e25d5c.mp3
+高频词 601–700,其他高频词,freq-635,excursion,远足,,01-工程源码/public/extra-vocab/pronunciations/0cda3d7f.mp3
+高频词 601–700,其他高频词,freq-636,secondary,次要的,,01-工程源码/public/extra-vocab/pronunciations/4b7c8bd1.mp3
+高频词 601–700,其他高频词,freq-637,consistent,一致的,,01-工程源码/public/extra-vocab/pronunciations/222d6e81.mp3
+高频词 601–700,其他高频词,freq-638,staffing,人员配备,,01-工程源码/public/extra-vocab/pronunciations/33eb794f.mp3
+高频词 601–700,其他高频词,freq-639,suspicious,可疑的,,01-工程源码/public/extra-vocab/pronunciations/e57b8ac2.mp3
+高频词 601–700,其他高频词,freq-640,gamble,赌博,,01-工程源码/public/extra-vocab/pronunciations/30aff659.mp3
+高频词 601–700,其他高频词,freq-641,belongings,财产，东西，所有物,,01-工程源码/public/extra-vocab/pronunciations/3dc50013.mp3
+高频词 601–700,其他高频词,freq-642,sanctuary,避难所，圣所,,01-工程源码/public/extra-vocab/pronunciations/edf5ac69.mp3
+高频词 601–700,其他高频词,freq-643,pasta,意大利面,,01-工程源码/public/extra-vocab/pronunciations/e2d51d34.mp3
+高频词 601–700,其他高频词,freq-644,mime,哑剧,,01-工程源码/public/extra-vocab/pronunciations/6e8c131d.mp3
+高频词 601–700,其他高频词,freq-645,general,普遍的，全面的；将军,,01-工程源码/public/extra-vocab/pronunciations/24b9216b.mp3
+高频词 601–700,其他高频词,freq-646,master,主人，硕士；控制，精通,,01-工程源码/public/extra-vocab/pronunciations/ca8dbf33.mp3
+高频词 601–700,其他高频词,freq-647,prevent,预防,,01-工程源码/public/extra-vocab/pronunciations/88f7e185.mp3
+高频词 601–700,其他高频词,freq-648,wound,创伤,,01-工程源码/public/extra-vocab/pronunciations/66c03cb8.mp3
+高频词 601–700,其他高频词,freq-649,corn,谷物，玉米,,01-工程源码/public/extra-vocab/pronunciations/d45e5253.mp3
+高频词 601–700,其他高频词,freq-650,sesame,芝麻,,01-工程源码/public/extra-vocab/pronunciations/b68bf01b.mp3
+高频词 601–700,其他高频词,freq-651,advance,前进，进展,,01-工程源码/public/extra-vocab/pronunciations/27cc737d.mp3
+高频词 601–700,其他高频词,freq-652,relevant,相关的,,01-工程源码/public/extra-vocab/pronunciations/e2874d48.mp3
+高频词 601–700,其他高频词,freq-653,consumer,消费者，用户,,01-工程源码/public/extra-vocab/pronunciations/5c3699c9.mp3
+高频词 601–700,其他高频词,freq-654,pulse,脉搏,,01-工程源码/public/extra-vocab/pronunciations/550bfe9e.mp3
+高频词 601–700,其他高频词,freq-655,paddle,桨,,01-工程源码/public/extra-vocab/pronunciations/ab164f15.mp3
+高频词 601–700,其他高频词,freq-656,diary,日记,,01-工程源码/public/extra-vocab/pronunciations/1f57838c.mp3
+高频词 601–700,其他高频词,freq-657,landlord,房东,,01-工程源码/public/extra-vocab/pronunciations/fc7d474b.mp3
+高频词 601–700,其他高频词,freq-658,mission,使命，任务,,01-工程源码/public/extra-vocab/pronunciations/8ff60339.mp3
+高频词 601–700,其他高频词,freq-659,worm,虫,,01-工程源码/public/extra-vocab/pronunciations/6198dbd2.mp3
+高频词 601–700,其他高频词,freq-660,crew,全体船员,,01-工程源码/public/extra-vocab/pronunciations/93497378.mp3
+高频词 601–700,其他高频词,freq-661,eggplant,茄子,,01-工程源码/public/extra-vocab/pronunciations/1b5fc45b.mp3
+高频词 601–700,其他高频词,freq-662,chain,链；束缚,,01-工程源码/public/extra-vocab/pronunciations/60b4a3d6.mp3
+高频词 601–700,其他高频词,freq-663,brow,眉毛,,01-工程源码/public/extra-vocab/pronunciations/6577e51b.mp3
+高频词 601–700,其他高频词,freq-664,debt,债务,,01-工程源码/public/extra-vocab/pronunciations/93d839dc.mp3
+高频词 601–700,其他高频词,freq-665,ambitious,有雄心的,,01-工程源码/public/extra-vocab/pronunciations/37fac876.mp3
+高频词 601–700,其他高频词,freq-666,sake,缘故,,01-工程源码/public/extra-vocab/pronunciations/c107ba29.mp3
+高频词 601–700,其他高频词,freq-667,worksheet,工作表,,01-工程源码/public/extra-vocab/pronunciations/cf0a9343.mp3
+高频词 601–700,其他高频词,freq-668,millionaire,百万富翁,,01-工程源码/public/extra-vocab/pronunciations/9df8a874.mp3
+高频词 601–700,其他高频词,freq-669,badminton,羽毛球,,01-工程源码/public/extra-vocab/pronunciations/c70b0169.mp3
+高频词 601–700,其他高频词,freq-670,firefighter,消防队员,,01-工程源码/public/extra-vocab/pronunciations/2f4cf9ce.mp3
+高频词 601–700,其他高频词,freq-671,palm,棕榈，手掌,,01-工程源码/public/extra-vocab/pronunciations/894cbded.mp3
+高频词 601–700,其他高频词,freq-672,puppet,木偶,,01-工程源码/public/extra-vocab/pronunciations/e63013af.mp3
+高频词 601–700,其他高频词,freq-673,commodity,日用品，商品,,01-工程源码/public/extra-vocab/pronunciations/0f897b52.mp3
+高频词 601–700,其他高频词,freq-674,tennis,网球,,01-工程源码/public/extra-vocab/pronunciations/1c11f8a2.mp3
+高频词 601–700,其他高频词,freq-675,campsite,露营地,,01-工程源码/public/extra-vocab/pronunciations/73e5ec4f.mp3
+高频词 601–700,其他高频词,freq-676,solid,固体,,01-工程源码/public/extra-vocab/pronunciations/b1407af4.mp3
+高频词 601–700,其他高频词,freq-677,parasite,寄生虫,,01-工程源码/public/extra-vocab/pronunciations/ef7cf0e0.mp3
+高频词 601–700,其他高频词,freq-678,capital,首都，资本,,01-工程源码/public/extra-vocab/pronunciations/e12037ab.mp3
+高频词 601–700,其他高频词,freq-679,storehouse,仓库,storehouse / warehouse,01-工程源码/public/extra-vocab/pronunciations/e9c19fae.mp3
+高频词 601–700,其他高频词,freq-680,sandstone,砂岩,,01-工程源码/public/extra-vocab/pronunciations/fd61e850.mp3
+高频词 601–700,其他高频词,freq-681,authority,权力,,01-工程源码/public/extra-vocab/pronunciations/7f361746.mp3
+高频词 601–700,其他高频词,freq-682,drawer,抽屉,,01-工程源码/public/extra-vocab/pronunciations/2ed36410.mp3
+高频词 601–700,其他高频词,freq-683,edge,边缘,,01-工程源码/public/extra-vocab/pronunciations/56f6d83c.mp3
+高频词 601–700,其他高频词,freq-684,loan,贷款,,01-工程源码/public/extra-vocab/pronunciations/ec07635b.mp3
+高频词 601–700,其他高频词,freq-685,filter,过滤,,01-工程源码/public/extra-vocab/pronunciations/c7e16877.mp3
+高频词 601–700,其他高频词,freq-686,revision,修订,,01-工程源码/public/extra-vocab/pronunciations/b7960e18.mp3
+高频词 601–700,其他高频词,freq-687,shampoo,洗发剂,,01-工程源码/public/extra-vocab/pronunciations/3ec4faa6.mp3
+高频词 601–700,其他高频词,freq-688,generous,慷慨的,,01-工程源码/public/extra-vocab/pronunciations/c0c4104b.mp3
+高频词 601–700,其他高频词,freq-689,rectangular,矩形的,,01-工程源码/public/extra-vocab/pronunciations/7a47235b.mp3
+高频词 601–700,其他高频词,freq-690,presentation,介绍，陈述，报告,,01-工程源码/public/extra-vocab/pronunciations/13606519.mp3
+高频词 601–700,其他高频词,freq-691,lid,盖子,,01-工程源码/public/extra-vocab/pronunciations/304cbc86.mp3
+高频词 601–700,其他高频词,freq-692,garlic,大蒜,,01-工程源码/public/extra-vocab/pronunciations/db6f49cf.mp3
+高频词 601–700,其他高频词,freq-693,truck,卡车,,01-工程源码/public/extra-vocab/pronunciations/f542bdc8.mp3
+高频词 601–700,其他高频词,freq-694,showroom,陈列室,,01-工程源码/public/extra-vocab/pronunciations/4fb0eda7.mp3
+高频词 601–700,其他高频词,freq-695,niece,侄女,,01-工程源码/public/extra-vocab/pronunciations/18bce8fb.mp3
+高频词 601–700,其他高频词,freq-696,sweater,毛衣，出汗者,,01-工程源码/public/extra-vocab/pronunciations/19519f98.mp3
+高频词 601–700,其他高频词,freq-697,extension,延长，延期，电话分机,,01-工程源码/public/extra-vocab/pronunciations/badf029a.mp3
+高频词 601–700,其他高频词,freq-698,breakout,爆发，突围,,01-工程源码/public/extra-vocab/pronunciations/697a165c.mp3
+高频词 601–700,其他高频词,freq-699,accurate,准确的，精确的,,01-工程源码/public/extra-vocab/pronunciations/54622aff.mp3
+高频词 601–700,其他高频词,freq-700,canal,运河,,01-工程源码/public/extra-vocab/pronunciations/e0df0560.mp3
+高频词 701–800,其他高频词,freq-701,scarf,围巾,,01-工程源码/public/extra-vocab/pronunciations/7f5f6abe.mp3
+高频词 701–800,其他高频词,freq-702,process,过程；处理,,01-工程源码/public/extra-vocab/pronunciations/9ce94d7a.mp3
+高频词 701–800,其他高频词,freq-703,servant,仆人,,01-工程源码/public/extra-vocab/pronunciations/c2e5fa12.mp3
+高频词 701–800,其他高频词,freq-704,compliment,恭维，称赞,,01-工程源码/public/extra-vocab/pronunciations/c9d0e769.mp3
+高频词 701–800,其他高频词,freq-705,Scotland,苏格兰,,01-工程源码/public/extra-vocab/pronunciations/48118245.mp3
+高频词 701–800,其他高频词,freq-706,term,学期，术语,,01-工程源码/public/extra-vocab/pronunciations/a2ce1ed7.mp3
+高频词 701–800,其他高频词,freq-707,rope,绳索，一串；捆绑,,01-工程源码/public/extra-vocab/pronunciations/4044a22d.mp3
+高频词 701–800,其他高频词,freq-708,film,电影，胶卷；拍电影,,01-工程源码/public/extra-vocab/pronunciations/b2ea63db.mp3
+高频词 701–800,其他高频词,freq-709,subject,科目，实验对象，话题；服从的；使服从,,01-工程源码/public/extra-vocab/pronunciations/891cfe4f.mp3
+高频词 701–800,其他高频词,freq-711,dye,染料；染色,,01-工程源码/public/extra-vocab/pronunciations/f83bb9c1.mp3
+高频词 701–800,其他高频词,freq-712,supervise,监督，管理，指导,,01-工程源码/public/extra-vocab/pronunciations/916679fd.mp3
+高频词 701–800,其他高频词,freq-713,storage,保管，仓库，贮藏,,01-工程源码/public/extra-vocab/pronunciations/01ca9a66.mp3
+高频词 701–800,其他高频词,freq-714,wallet,钱包，皮夹,,01-工程源码/public/extra-vocab/pronunciations/8f2fbdac.mp3
+高频词 701–800,其他高频词,freq-715,beat,打，跳动；拍子；精疲力尽的,,01-工程源码/public/extra-vocab/pronunciations/905255c5.mp3
+高频词 701–800,其他高频词,freq-716,mock,嘲弄，嘲笑；模仿,,01-工程源码/public/extra-vocab/pronunciations/ee7a1c2b.mp3
+高频词 701–800,其他高频词,freq-717,urban,城市的,,01-工程源码/public/extra-vocab/pronunciations/a2324d9b.mp3
+高频词 701–800,其他高频词,freq-718,science,科学,,01-工程源码/public/extra-vocab/pronunciations/02c65ebd.mp3
+高频词 701–800,其他高频词,freq-719,insight,洞察力，见识,,01-工程源码/public/extra-vocab/pronunciations/f5653b6b.mp3
+高频词 701–800,其他高频词,freq-720,abbreviate,缩写,,01-工程源码/public/extra-vocab/pronunciations/3a65c24c.mp3
+高频词 701–800,其他高频词,freq-721,discrepancy,差异,,01-工程源码/public/extra-vocab/pronunciations/70040244.mp3
+高频词 701–800,其他高频词,freq-722,crisis,危机,,01-工程源码/public/extra-vocab/pronunciations/37c334c0.mp3
+高频词 701–800,其他高频词,freq-723,breath,呼吸,,01-工程源码/public/extra-vocab/pronunciations/235d9fc7.mp3
+高频词 701–800,其他高频词,freq-724,brief,摘要，简短的,,01-工程源码/public/extra-vocab/pronunciations/e1c9f99f.mp3
+高频词 701–800,其他高频词,freq-725,antique,古董，古老的,,01-工程源码/public/extra-vocab/pronunciations/708b8e22.mp3
+高频词 701–800,其他高频词,freq-726,botanical,植物的,,01-工程源码/public/extra-vocab/pronunciations/bdfe5f7c.mp3
+高频词 701–800,其他高频词,freq-727,replacement,更换,,01-工程源码/public/extra-vocab/pronunciations/a823bbc7.mp3
+高频词 701–800,其他高频词,freq-728,internal,国内的，内部的,,01-工程源码/public/extra-vocab/pronunciations/9a796d00.mp3
+高频词 701–800,其他高频词,freq-729,proximity,接近,,01-工程源码/public/extra-vocab/pronunciations/bb0169a2.mp3
+高频词 701–800,其他高频词,freq-730,idealistic,理想主义的,,01-工程源码/public/extra-vocab/pronunciations/b81354ca.mp3
+高频词 701–800,其他高频词,freq-731,accredit,授权，认为，委派,,01-工程源码/public/extra-vocab/pronunciations/b50e244c.mp3
+高频词 701–800,其他高频词,freq-732,identical,相同的,,01-工程源码/public/extra-vocab/pronunciations/30cc9d90.mp3
+高频词 701–800,其他高频词,freq-733,magnify,放大，夸大,,01-工程源码/public/extra-vocab/pronunciations/63de8760.mp3
+高频词 701–800,其他高频词,freq-734,technician,技术员,,01-工程源码/public/extra-vocab/pronunciations/fa9531cb.mp3
+高频词 701–800,其他高频词,freq-735,analogy,类比,,01-工程源码/public/extra-vocab/pronunciations/abe9dbb8.mp3
+高频词 701–800,其他高频词,freq-736,breakthrough,突破,,01-工程源码/public/extra-vocab/pronunciations/2cc06021.mp3
+高频词 701–800,其他高频词,freq-737,sociobiology,社会生物学,,01-工程源码/public/extra-vocab/pronunciations/a66abc1f.mp3
+高频词 701–800,其他高频词,freq-738,forge,伪造，锻造,,01-工程源码/public/extra-vocab/pronunciations/89b29c10.mp3
+高频词 701–800,其他高频词,freq-739,reflect,反映,,01-工程源码/public/extra-vocab/pronunciations/92c778aa.mp3
+高频词 701–800,其他高频词,freq-740,fluster,慌乱，狼狈，混乱,,01-工程源码/public/extra-vocab/pronunciations/d7581aa2.mp3
+高频词 701–800,其他高频词,freq-741,canyon,峡谷,,01-工程源码/public/extra-vocab/pronunciations/4622d7dd.mp3
+高频词 701–800,其他高频词,freq-742,destruction,破坏,,01-工程源码/public/extra-vocab/pronunciations/6f0240c3.mp3
+高频词 701–800,其他高频词,freq-743,insufficient,不足的,,01-工程源码/public/extra-vocab/pronunciations/622263d2.mp3
+高频词 701–800,其他高频词,freq-744,juvenile,青少年,,01-工程源码/public/extra-vocab/pronunciations/8f889c93.mp3
+高频词 701–800,其他高频词,freq-745,justify,辩护,,01-工程源码/public/extra-vocab/pronunciations/ac1b6f0f.mp3
+高频词 701–800,其他高频词,freq-746,infant,婴儿,,01-工程源码/public/extra-vocab/pronunciations/ae478ff1.mp3
+高频词 701–800,其他高频词,freq-747,bend,弯曲，屈服,,01-工程源码/public/extra-vocab/pronunciations/8e72a64a.mp3
+高频词 701–800,其他高频词,freq-748,withdraw,撤回，取款,,01-工程源码/public/extra-vocab/pronunciations/69aef597.mp3
+高频词 701–800,其他高频词,freq-749,repair,修理,,01-工程源码/public/extra-vocab/pronunciations/29520bb4.mp3
+高频词 701–800,其他高频词,freq-750,ambulance,救护车,,01-工程源码/public/extra-vocab/pronunciations/8ff9071d.mp3
+高频词 701–800,其他高频词,freq-751,roadworthy,适于公路行驶的,,01-工程源码/public/extra-vocab/pronunciations/b8b6901c.mp3
+高频词 701–800,其他高频词,freq-752,intake,吸入，入口，通风口,,01-工程源码/public/extra-vocab/pronunciations/b88637f5.mp3
+高频词 701–800,其他高频词,freq-753,dock,码头，船坞,,01-工程源码/public/extra-vocab/pronunciations/40eb5a9a.mp3
+高频词 701–800,其他高频词,freq-754,rubber,橡胶,,01-工程源码/public/extra-vocab/pronunciations/32ffac7b.mp3
+高频词 701–800,其他高频词,freq-755,disguise,伪装，掩饰,,01-工程源码/public/extra-vocab/pronunciations/b5079dc2.mp3
+高频词 701–800,其他高频词,freq-756,commission,委员会，佣金，委托,,01-工程源码/public/extra-vocab/pronunciations/39a00690.mp3
+高频词 701–800,其他高频词,freq-757,subtopic,小标题，副标题,,01-工程源码/public/extra-vocab/pronunciations/94d99e34.mp3
+高频词 701–800,其他高频词,freq-758,landscape,风景,,01-工程源码/public/extra-vocab/pronunciations/20b9b4f2.mp3
+高频词 701–800,其他高频词,freq-759,monitor,监视，班长,,01-工程源码/public/extra-vocab/pronunciations/763e0219.mp3
+高频词 701–800,其他高频词,freq-760,evaporate,蒸发,,01-工程源码/public/extra-vocab/pronunciations/62ff385e.mp3
+高频词 701–800,其他高频词,freq-761,bitterness,苦味，怨恨，悲痛,,01-工程源码/public/extra-vocab/pronunciations/89330fec.mp3
+高频词 701–800,其他高频词,freq-762,reflection,反射，反映,,01-工程源码/public/extra-vocab/pronunciations/aa1da5a4.mp3
+高频词 701–800,其他高频词,freq-763,scissor,剪刀,,01-工程源码/public/extra-vocab/pronunciations/0adbc081.mp3
+高频词 701–800,其他高频词,freq-764,brick,砖,,01-工程源码/public/extra-vocab/pronunciations/0cd947da.mp3
+高频词 701–800,其他高频词,freq-765,restriction,限制，约束,,01-工程源码/public/extra-vocab/pronunciations/5b26202d.mp3
+高频词 701–800,其他高频词,freq-766,monopoly,垄断,,01-工程源码/public/extra-vocab/pronunciations/43d6f6fc.mp3
+高频词 701–800,其他高频词,freq-767,resin,树脂,,01-工程源码/public/extra-vocab/pronunciations/7eef479a.mp3
+高频词 701–800,其他高频词,freq-768,span,跨度，时期；延续,,01-工程源码/public/extra-vocab/pronunciations/290182c1.mp3
+高频词 701–800,其他高频词,freq-769,drowsy,昏昏欲睡的,,01-工程源码/public/extra-vocab/pronunciations/ac7a0dc5.mp3
+高频词 701–800,其他高频词,freq-770,mat,席子，垫子,,01-工程源码/public/extra-vocab/pronunciations/e3a2f5fd.mp3
+高频词 701–800,其他高频词,freq-771,postgraduate,研究生,,01-工程源码/public/extra-vocab/pronunciations/b6ed6dd6.mp3
+高频词 701–800,其他高频词,freq-772,junction,连接，交叉点,,01-工程源码/public/extra-vocab/pronunciations/aba6da4d.mp3
+高频词 701–800,其他高频词,freq-773,necessity,需要，必需品,,01-工程源码/public/extra-vocab/pronunciations/e99db896.mp3
+高频词 701–800,其他高频词,freq-774,basement,地下室，根基,,01-工程源码/public/extra-vocab/pronunciations/f2819fcc.mp3
+高频词 701–800,其他高频词,freq-775,frame,框，骨架，结构,,01-工程源码/public/extra-vocab/pronunciations/d20a71a6.mp3
+高频词 701–800,其他高频词,freq-776,cycle,周期，循环；骑自行车,,01-工程源码/public/extra-vocab/pronunciations/9ec703f1.mp3
+高频词 701–800,其他高频词,freq-777,italic,斜体的,,01-工程源码/public/extra-vocab/pronunciations/60e9fb6d.mp3
+高频词 701–800,其他高频词,freq-778,capacity,能力，容积,,01-工程源码/public/extra-vocab/pronunciations/6a18cf89.mp3
+高频词 701–800,其他高频词,freq-779,dam,水坝,,01-工程源码/public/extra-vocab/pronunciations/f04f34e1.mp3
+高频词 701–800,其他高频词,freq-780,balloon,气球,,01-工程源码/public/extra-vocab/pronunciations/bdeebd1c.mp3
+高频词 701–800,其他高频词,freq-781,crystal,水晶，透明的,,01-工程源码/public/extra-vocab/pronunciations/4594fdc9.mp3
+高频词 701–800,其他高频词,freq-782,castle,城堡,,01-工程源码/public/extra-vocab/pronunciations/9ac2a459.mp3
+高频词 701–800,其他高频词,freq-783,chase,追捕、追求,,01-工程源码/public/extra-vocab/pronunciations/4ba70b3d.mp3
+高频词 701–800,其他高频词,freq-784,test,试验，考验,,01-工程源码/public/extra-vocab/pronunciations/afd071e5.mp3
+高频词 701–800,其他高频词,freq-785,editor,编辑,,01-工程源码/public/extra-vocab/pronunciations/5c0d8278.mp3
+高频词 701–800,其他高频词,freq-786,hypothesis,假设,,01-工程源码/public/extra-vocab/pronunciations/74553383.mp3
+高频词 701–800,其他高频词,freq-787,access,入口，通道，接近,,01-工程源码/public/extra-vocab/pronunciations/1126caeb.mp3
+高频词 701–800,其他高频词,freq-788,panic,惊慌的,,01-工程源码/public/extra-vocab/pronunciations/f5f3ff74.mp3
+高频词 701–800,其他高频词,freq-789,steady,稳定的,,01-工程源码/public/extra-vocab/pronunciations/a0cbfc13.mp3
+高频词 701–800,其他高频词,freq-790,steam,蒸汽,,01-工程源码/public/extra-vocab/pronunciations/0e0aa0f3.mp3
+高频词 701–800,其他高频词,freq-791,hiking,徒步旅行,,01-工程源码/public/extra-vocab/pronunciations/a5136f35.mp3
+高频词 701–800,其他高频词,freq-792,misinterpret,误解,,01-工程源码/public/extra-vocab/pronunciations/094204c5.mp3
+高频词 701–800,其他高频词,freq-793,temper,脾气,,01-工程源码/public/extra-vocab/pronunciations/fdf97a9c.mp3
+高频词 701–800,其他高频词,freq-794,carnivorous,食肉的,,01-工程源码/public/extra-vocab/pronunciations/91788030.mp3
+高频词 701–800,其他高频词,freq-795,drive,开车，驱赶,,01-工程源码/public/extra-vocab/pronunciations/1faee677.mp3
+高频词 701–800,其他高频词,freq-796,arrow,箭头,,01-工程源码/public/extra-vocab/pronunciations/84542686.mp3
+高频词 701–800,其他高频词,freq-797,projection,投影，投射，预测,,01-工程源码/public/extra-vocab/pronunciations/e4497980.mp3
+高频词 701–800,其他高频词,freq-798,emotion,情绪,,01-工程源码/public/extra-vocab/pronunciations/4fb8b382.mp3
+高频词 701–800,其他高频词,freq-799,companion,同伴,,01-工程源码/public/extra-vocab/pronunciations/995f3c95.mp3
+高频词 701–800,其他高频词,freq-800,Eclipse,月食,,01-工程源码/public/extra-vocab/pronunciations/b8a055fe.mp3
+高频词 801–900,其他高频词,freq-801,otter,水獭,,01-工程源码/public/extra-vocab/pronunciations/a5995329.mp3
+高频词 801–900,其他高频词,freq-802,debt,债务,,01-工程源码/public/extra-vocab/pronunciations/93d839dc.mp3
+高频词 801–900,其他高频词,freq-803,budget,预算,,01-工程源码/public/extra-vocab/pronunciations/39baa088.mp3
+高频词 801–900,其他高频词,freq-804,weed,杂草，除草,,01-工程源码/public/extra-vocab/pronunciations/c6c67ec0.mp3
+高频词 801–900,其他高频词,freq-805,liver,肝脏,,01-工程源码/public/extra-vocab/pronunciations/5bf590e7.mp3
+高频词 801–900,其他高频词,freq-806,plastic,塑料,,01-工程源码/public/extra-vocab/pronunciations/ae28b123.mp3
+高频词 801–900,其他高频词,freq-807,depth,深度,,01-工程源码/public/extra-vocab/pronunciations/fe759eea.mp3
+高频词 801–900,其他高频词,freq-808,bedding,寝具,,01-工程源码/public/extra-vocab/pronunciations/90acbab0.mp3
+高频词 801–900,其他高频词,freq-809,announcement,通告，宣布，声明,,01-工程源码/public/extra-vocab/pronunciations/f649031a.mp3
+高频词 801–900,其他高频词,freq-810,era,纪元，时代,,01-工程源码/public/extra-vocab/pronunciations/7f979115.mp3
+高频词 801–900,其他高频词,freq-811,miniature,小型的,,01-工程源码/public/extra-vocab/pronunciations/24043f43.mp3
+高频词 801–900,其他高频词,freq-812,album,唱片,,01-工程源码/public/extra-vocab/pronunciations/64fb286c.mp3
+高频词 801–900,其他高频词,freq-813,bacteria,细菌,,01-工程源码/public/extra-vocab/pronunciations/5ba83936.mp3
+高频词 801–900,其他高频词,freq-814,obey,服从，遵守,,01-工程源码/public/extra-vocab/pronunciations/b4e9bd0e.mp3
+高频词 801–900,其他高频词,freq-815,snail,蜗牛,,01-工程源码/public/extra-vocab/pronunciations/8afbb84a.mp3
+高频词 801–900,其他高频词,freq-816,risk,风险,,01-工程源码/public/extra-vocab/pronunciations/f32b96ea.mp3
+高频词 801–900,其他高频词,freq-817,slim,苗条的,,01-工程源码/public/extra-vocab/pronunciations/738f3bfc.mp3
+高频词 801–900,其他高频词,freq-818,laundry,洗衣房,,01-工程源码/public/extra-vocab/pronunciations/7b173de6.mp3
+高频词 801–900,其他高频词,freq-819,dawn,黎明，曙光,,01-工程源码/public/extra-vocab/pronunciations/fb6f4827.mp3
+高频词 801–900,其他高频词,freq-820,foyer,门厅,,01-工程源码/public/extra-vocab/pronunciations/3ab6bc1a.mp3
+高频词 801–900,其他高频词,freq-821,personality,个性,,01-工程源码/public/extra-vocab/pronunciations/0e221f23.mp3
+高频词 801–900,其他高频词,freq-822,athlete,运动员,,01-工程源码/public/extra-vocab/pronunciations/29c04700.mp3
+高频词 801–900,其他高频词,freq-823,engineer,工程师,,01-工程源码/public/extra-vocab/pronunciations/9c3dd718.mp3
+高频词 801–900,其他高频词,freq-824,press,按，压,,01-工程源码/public/extra-vocab/pronunciations/01fcf9b4.mp3
+高频词 801–900,其他高频词,freq-825,stereo,立体声,,01-工程源码/public/extra-vocab/pronunciations/cc87a64d.mp3
+高频词 801–900,其他高频词,freq-826,critic,评论家，批判家,,01-工程源码/public/extra-vocab/pronunciations/3a0c801d.mp3
+高频词 801–900,其他高频词,freq-827,necklace,项链,,01-工程源码/public/extra-vocab/pronunciations/8e61fdf9.mp3
+高频词 801–900,其他高频词,freq-828,investment,投资,,01-工程源码/public/extra-vocab/pronunciations/75cdce8c.mp3
+高频词 801–900,其他高频词,freq-829,fortnight,两星期，十四天,,01-工程源码/public/extra-vocab/pronunciations/47b4bed2.mp3
+高频词 801–900,其他高频词,freq-830,pursue,追求，追捕,,01-工程源码/public/extra-vocab/pronunciations/0297228f.mp3
+高频词 801–900,其他高频词,freq-831,viewpoint,观点，看法,,01-工程源码/public/extra-vocab/pronunciations/ae34536e.mp3
+高频词 801–900,其他高频词,freq-832,hoof,蹄,,01-工程源码/public/extra-vocab/pronunciations/a1ccf299.mp3
+高频词 801–900,其他高频词,freq-833,tension,紧张，拉力,,01-工程源码/public/extra-vocab/pronunciations/07d9cfad.mp3
+高频词 801–900,其他高频词,freq-834,image,图像；想象,,01-工程源码/public/extra-vocab/pronunciations/b35135fa.mp3
+高频词 801–900,其他高频词,freq-835,concert,音乐会,,01-工程源码/public/extra-vocab/pronunciations/b733df61.mp3
+高频词 801–900,其他高频词,freq-836,deck,甲板,,01-工程源码/public/extra-vocab/pronunciations/aada9ca8.mp3
+高频词 801–900,其他高频词,freq-837,captain,首领，队长；指挥,,01-工程源码/public/extra-vocab/pronunciations/55d722eb.mp3
+高频词 801–900,其他高频词,freq-838,revolution,革命,,01-工程源码/public/extra-vocab/pronunciations/39f5ea6e.mp3
+高频词 801–900,其他高频词,freq-839,counsel,劝告，建议,,01-工程源码/public/extra-vocab/pronunciations/27d4e060.mp3
+高频词 801–900,其他高频词,freq-840,property,财产,,01-工程源码/public/extra-vocab/pronunciations/d6b302c8.mp3
+高频词 801–900,其他高频词,freq-841,yam,山药,,01-工程源码/public/extra-vocab/pronunciations/4ca9bfc6.mp3
+高频词 801–900,其他高频词,freq-842,random,任意的，随机的,,01-工程源码/public/extra-vocab/pronunciations/144f0c62.mp3
+高频词 801–900,其他高频词,freq-843,fleet,舰队,,01-工程源码/public/extra-vocab/pronunciations/e3203b2f.mp3
+高频词 801–900,其他高频词,freq-844,quarter,四分之一,,01-工程源码/public/extra-vocab/pronunciations/59c2cae7.mp3
+高频词 801–900,其他高频词,freq-845,digestive,消化的,,01-工程源码/public/extra-vocab/pronunciations/edcea1a1.mp3
+高频词 801–900,其他高频词,freq-846,tissue,纸巾,,01-工程源码/public/extra-vocab/pronunciations/37e2d6fa.mp3
+高频词 801–900,其他高频词,freq-847,timber,木材,,01-工程源码/public/extra-vocab/pronunciations/74bfbeea.mp3
+高频词 801–900,其他高频词,freq-848,diversity,多样性,,01-工程源码/public/extra-vocab/pronunciations/19b4cf00.mp3
+高频词 801–900,其他高频词,freq-849,invasion,侵略,,01-工程源码/public/extra-vocab/pronunciations/77f8f3de.mp3
+高频词 801–900,其他高频词,freq-850,identity,身份，特征,,01-工程源码/public/extra-vocab/pronunciations/a945349b.mp3
+高频词 801–900,其他高频词,freq-851,realism,写实主义,,01-工程源码/public/extra-vocab/pronunciations/2704cb30.mp3
+高频词 801–900,其他高频词,freq-852,electricity,电,,01-工程源码/public/extra-vocab/pronunciations/ac01165e.mp3
+高频词 801–900,其他高频词,freq-853,display,显示,,01-工程源码/public/extra-vocab/pronunciations/4569f715.mp3
+高频词 801–900,其他高频词,freq-854,patent,专利,,01-工程源码/public/extra-vocab/pronunciations/7ea35cf7.mp3
+高频词 801–900,其他高频词,freq-855,shower,淋浴,,01-工程源码/public/extra-vocab/pronunciations/f90cbb4b.mp3
+高频词 801–900,其他高频词,freq-856,mirror,镜子,,01-工程源码/public/extra-vocab/pronunciations/2fc941c2.mp3
+高频词 801–900,其他高频词,freq-857,frustration,挫折,,01-工程源码/public/extra-vocab/pronunciations/c06848a0.mp3
+高频词 801–900,其他高频词,freq-858,coast,海岸，海滨,,01-工程源码/public/extra-vocab/pronunciations/168e61c5.mp3
+高频词 801–900,其他高频词,freq-859,berry,浆果,,01-工程源码/public/extra-vocab/pronunciations/27a2b5ef.mp3
+高频词 801–900,其他高频词,freq-860,Russia,俄罗斯,,01-工程源码/public/extra-vocab/pronunciations/fdfca02c.mp3
+高频词 801–900,其他高频词,freq-861,esteem,尊敬,,01-工程源码/public/extra-vocab/pronunciations/03f71ebc.mp3
+高频词 801–900,其他高频词,freq-862,principal,主要的；校长,,01-工程源码/public/extra-vocab/pronunciations/cfa1ba29.mp3
+高频词 801–900,其他高频词,freq-863,citizen,公民，市民,,01-工程源码/public/extra-vocab/pronunciations/cb566bab.mp3
+高频词 801–900,其他高频词,freq-864,contaminate,污染,,01-工程源码/public/extra-vocab/pronunciations/7e1604a8.mp3
+高频词 801–900,其他高频词,freq-865,sewage,污水，污物,,01-工程源码/public/extra-vocab/pronunciations/6e47c6a9.mp3
+高频词 801–900,其他高频词,freq-866,symbol,代表，象征,,01-工程源码/public/extra-vocab/pronunciations/f3fb51d1.mp3
+高频词 801–900,其他高频词,freq-867,soldier,军人,,01-工程源码/public/extra-vocab/pronunciations/9ccd1fb5.mp3
+高频词 801–900,其他高频词,freq-868,resident,居民,dweller / inhabitant / resident,01-工程源码/public/extra-vocab/pronunciations/2c81fd61.mp3
+高频词 801–900,其他高频词,freq-869,metal,金属,,01-工程源码/public/extra-vocab/pronunciations/d756aedc.mp3
+高频词 801–900,其他高频词,freq-870,flicker,闪烁,,01-工程源码/public/extra-vocab/pronunciations/0d7c428f.mp3
+高频词 801–900,其他高频词,freq-871,flash,闪光,,01-工程源码/public/extra-vocab/pronunciations/af85ad29.mp3
+高频词 801–900,其他高频词,freq-872,tame,驯服的；驯养,,01-工程源码/public/extra-vocab/pronunciations/062f0cdc.mp3
+高频词 801–900,其他高频词,freq-873,challenge,挑战,,01-工程源码/public/extra-vocab/pronunciations/00e7903e.mp3
+高频词 801–900,其他高频词,freq-874,familiar,熟悉的；熟人,,01-工程源码/public/extra-vocab/pronunciations/3cd8924e.mp3
+高频词 801–900,其他高频词,freq-875,drama,戏剧,,01-工程源码/public/extra-vocab/pronunciations/a2923e20.mp3
+高频词 801–900,其他高频词,freq-876,aid,援助,,01-工程源码/public/extra-vocab/pronunciations/41326021.mp3
+高频词 801–900,其他高频词,freq-877,communication,交流，通讯,,01-工程源码/public/extra-vocab/pronunciations/fce598a3.mp3
+高频词 801–900,其他高频词,freq-878,emission,排放，发行,,01-工程源码/public/extra-vocab/pronunciations/76b6cf0e.mp3
+高频词 801–900,其他高频词,freq-879,merger,合并,,01-工程源码/public/extra-vocab/pronunciations/4a30b7cf.mp3
+高频词 801–900,其他高频词,freq-880,prosperity,繁荣,,01-工程源码/public/extra-vocab/pronunciations/34f46bac.mp3
+高频词 801–900,其他高频词,freq-881,battle,战斗,,01-工程源码/public/extra-vocab/pronunciations/a8249c37.mp3
+高频词 801–900,其他高频词,freq-882,sail,航行,,01-工程源码/public/extra-vocab/pronunciations/c40341b4.mp3
+高频词 801–900,其他高频词,freq-883,picnic,野餐,,01-工程源码/public/extra-vocab/pronunciations/9fa6ec7b.mp3
+高频词 801–900,其他高频词,freq-884,lecture,讲座，演讲,,01-工程源码/public/extra-vocab/pronunciations/43c18e91.mp3
+高频词 801–900,其他高频词,freq-885,legal,合法的,,01-工程源码/public/extra-vocab/pronunciations/38b82c0a.mp3
+高频词 801–900,其他高频词,freq-886,scale,规模,,01-工程源码/public/extra-vocab/pronunciations/82971c71.mp3
+高频词 801–900,其他高频词,freq-887,share,分享；股份,,01-工程源码/public/extra-vocab/pronunciations/a9c9fc38.mp3
+高频词 801–900,其他高频词,freq-888,code,密码，准则，编码,,01-工程源码/public/extra-vocab/pronunciations/f9316cf4.mp3
+高频词 801–900,其他高频词,freq-889,container,容器,,01-工程源码/public/extra-vocab/pronunciations/8daff178.mp3
+高频词 801–900,其他高频词,freq-890,kit,装备，成套工具,,01-工程源码/public/extra-vocab/pronunciations/6cf7bb37.mp3
+高频词 801–900,其他高频词,freq-891,distance,距离，远方,,01-工程源码/public/extra-vocab/pronunciations/2eb31462.mp3
+高频词 801–900,其他高频词,freq-892,tail,尾巴；跟踪,,01-工程源码/public/extra-vocab/pronunciations/0f39a863.mp3
+高频词 801–900,其他高频词,freq-893,poison,毒药；有毒的,,01-工程源码/public/extra-vocab/pronunciations/cee323b1.mp3
+高频词 801–900,其他高频词,freq-894,tragedy,悲剧，灾难,,01-工程源码/public/extra-vocab/pronunciations/c02a8711.mp3
+高频词 801–900,其他高频词,freq-895,baby sitter/baby-sitter,临 时 照 顾 孩 子的人,baby sitter / baby-sitter / babysitter,01-工程源码/public/extra-vocab/pronunciations/c5054c00.mp3
+高频词 801–900,其他高频词,freq-896,extreme,极端的,,01-工程源码/public/extra-vocab/pronunciations/36217717.mp3
+高频词 801–900,其他高频词,freq-897,politics,政治,,01-工程源码/public/extra-vocab/pronunciations/61cf450e.mp3
+高频词 801–900,其他高频词,freq-898,continent,大陆,,01-工程源码/public/extra-vocab/pronunciations/bc020ef3.mp3
+高频词 801–900,其他高频词,freq-899,livestock,牲畜；家畜,,01-工程源码/public/extra-vocab/pronunciations/68f8c7a3.mp3
+高频词 801–900,其他高频词,freq-900,sack,解雇；袋子,,01-工程源码/public/extra-vocab/pronunciations/ab1b1f3f.mp3
+高频词 901–1000,其他高频词,freq-901,chin,下巴,,01-工程源码/public/extra-vocab/pronunciations/8c384f51.mp3
+高频词 901–1000,其他高频词,freq-902,drawback,缺点；退税,,01-工程源码/public/extra-vocab/pronunciations/0fc2739c.mp3
+高频词 901–1000,其他高频词,freq-903,silk,丝；丝绸,,01-工程源码/public/extra-vocab/pronunciations/11cddca4.mp3
+高频词 901–1000,其他高频词,freq-904,fund,基金；资助,,01-工程源码/public/extra-vocab/pronunciations/0b7e434e.mp3
+高频词 901–1000,其他高频词,freq-905,pepper,辣椒；胡椒粉,,01-工程源码/public/extra-vocab/pronunciations/ce1ad479.mp3
+高频词 901–1000,其他高频词,freq-906,tongue,舌头；语言；舔,,01-工程源码/public/extra-vocab/pronunciations/25a7329d.mp3
+高频词 901–1000,其他高频词,freq-907,salt,盐,,01-工程源码/public/extra-vocab/pronunciations/c20e7781.mp3
+高频词 901–1000,其他高频词,freq-908,business,生意；商业；事务,,01-工程源码/public/extra-vocab/pronunciations/2ab24e4b.mp3
+高频词 901–1000,其他高频词,freq-909,durable,耐用持久的,,01-工程源码/public/extra-vocab/pronunciations/e6e99608.mp3
+高频词 901–1000,其他高频词,freq-910,pollutant,污染物质,,01-工程源码/public/extra-vocab/pronunciations/5cc6abd2.mp3
+高频词 901–1000,其他高频词,freq-911,wax,蜡,,01-工程源码/public/extra-vocab/pronunciations/1de2ccf7.mp3
+高频词 901–1000,其他高频词,freq-912,safety,安全,,01-工程源码/public/extra-vocab/pronunciations/6a399d07.mp3
+高频词 901–1000,其他高频词,freq-913,discount,折扣；贴现,,01-工程源码/public/extra-vocab/pronunciations/127e5c5e.mp3
+高频词 901–1000,其他高频词,freq-914,nylon,尼龙,,01-工程源码/public/extra-vocab/pronunciations/083629e5.mp3
+高频词 901–1000,其他高频词,freq-915,strap,皮带；带子,,01-工程源码/public/extra-vocab/pronunciations/ed0777e9.mp3
+高频词 901–1000,其他高频词,freq-916,sock,短袜,,01-工程源码/public/extra-vocab/pronunciations/0d523ad5.mp3
+高频词 901–1000,其他高频词,freq-917,character,字符；人物；品质；个性,,01-工程源码/public/extra-vocab/pronunciations/8b3aa710.mp3
+高频词 901–1000,其他高频词,freq-918,spice,香料；调味品；情趣,,01-工程源码/public/extra-vocab/pronunciations/abeae29d.mp3
+高频词 901–1000,其他高频词,freq-919,thorough,彻底的；完全的,,01-工程源码/public/extra-vocab/pronunciations/66726af7.mp3
+高频词 901–1000,其他高频词,freq-920,vet,兽医；审查；治疗,,01-工程源码/public/extra-vocab/pronunciations/7c305f10.mp3
+高频词 901–1000,其他高频词,freq-921,stove,炉子,,01-工程源码/public/extra-vocab/pronunciations/b7dd15a2.mp3
+高频词 901–1000,其他高频词,freq-922,wholesome,有益健康的；合乎卫生的,,01-工程源码/public/extra-vocab/pronunciations/3c0dbfc4.mp3
+高频词 901–1000,其他高频词,freq-923,moral,道德；道德的,,01-工程源码/public/extra-vocab/pronunciations/4a40bcc0.mp3
+高频词 901–1000,其他高频词,freq-924,exceed,超过,,01-工程源码/public/extra-vocab/pronunciations/5ece5b6d.mp3
+高频词 901–1000,其他高频词,freq-925,magic,魔法；魔术；有魔力的,,01-工程源码/public/extra-vocab/pronunciations/e4eb258c.mp3
+高频词 901–1000,其他高频词,freq-926,priority,优先；优先权,,01-工程源码/public/extra-vocab/pronunciations/94e4e309.mp3
+高频词 901–1000,其他高频词,freq-927,hostel,招待所,,01-工程源码/public/extra-vocab/pronunciations/642c9496.mp3
+高频词 901–1000,其他高频词,freq-928,bone,骨,,01-工程源码/public/extra-vocab/pronunciations/db90e18f.mp3
+高频词 901–1000,其他高频词,freq-929,clinic,诊所；门诊部,,01-工程源码/public/extra-vocab/pronunciations/517584c5.mp3
+高频词 901–1000,其他高频词,freq-930,range,范围；射程,,01-工程源码/public/extra-vocab/pronunciations/fadc0cd2.mp3
+高频词 901–1000,其他高频词,freq-931,organism,有机体；生物体,,01-工程源码/public/extra-vocab/pronunciations/9ff2abc1.mp3
+高频词 901–1000,其他高频词,freq-932,sector,部门；部分,,01-工程源码/public/extra-vocab/pronunciations/e691818f.mp3
+高频词 901–1000,其他高频词,freq-933,ally,同盟国；同盟者；伙伴,,01-工程源码/public/extra-vocab/pronunciations/e0b63a87.mp3
+高频词 901–1000,其他高频词,freq-934,verdict,裁决；定论,,01-工程源码/public/extra-vocab/pronunciations/d5805e56.mp3
+高频词 901–1000,其他高频词,freq-935,proof,证明；证据,,01-工程源码/public/extra-vocab/pronunciations/8cdc0989.mp3
+高频词 901–1000,其他高频词,freq-936,advisor,顾问,adviser / advisor,01-工程源码/public/extra-vocab/pronunciations/33952623.mp3
+高频词 901–1000,其他高频词,freq-937,proportion,比例；部分,,01-工程源码/public/extra-vocab/pronunciations/afdffa57.mp3
+高频词 901–1000,其他高频词,freq-938,senior,资深的；年长的；高级的；大四学生,,01-工程源码/public/extra-vocab/pronunciations/d6e12155.mp3
+高频词 901–1000,其他高频词,freq-939,grammar,语法；文法,,01-工程源码/public/extra-vocab/pronunciations/4b536ffe.mp3
+高频词 901–1000,其他高频词,freq-940,battery,电池,,01-工程源码/public/extra-vocab/pronunciations/fd6a0c8e.mp3
+高频词 901–1000,其他高频词,freq-941,semester,学期,,01-工程源码/public/extra-vocab/pronunciations/d0a6278f.mp3
+高频词 901–1000,其他高频词,freq-942,tactic,策略；战略,,01-工程源码/public/extra-vocab/pronunciations/5cc2c9f1.mp3
+高频词 901–1000,其他高频词,freq-943,fax,传真,,01-工程源码/public/extra-vocab/pronunciations/b2f80a30.mp3
+高频词 901–1000,其他高频词,freq-944,dean,系主任；学院院长,,01-工程源码/public/extra-vocab/pronunciations/afdf21b5.mp3
+高频词 901–1000,其他高频词,freq-945,sheet,被单；纸；一片,,01-工程源码/public/extra-vocab/pronunciations/03cc1fa8.mp3
+高频词 901–1000,其他高频词,freq-946,seminar,研讨会,,01-工程源码/public/extra-vocab/pronunciations/cf5bceb0.mp3
+高频词 901–1000,其他高频词,freq-947,attachment,附件；依恋,,01-工程源码/public/extra-vocab/pronunciations/a5cb7c68.mp3
+高频词 901–1000,其他高频词,freq-948,volunteer,志愿者,,01-工程源码/public/extra-vocab/pronunciations/c9f76fd1.mp3
+高频词 901–1000,其他高频词,freq-949,bribe,贿赂,,01-工程源码/public/extra-vocab/pronunciations/e2d6c725.mp3
+高频词 901–1000,其他高频词,freq-950,dictionary,字典；词典,,01-工程源码/public/extra-vocab/pronunciations/b7ba8535.mp3
+高频词 901–1000,其他高频词,freq-951,attendant,服务员；出席者；伴随的,,01-工程源码/public/extra-vocab/pronunciations/68bcffa2.mp3
+高频词 901–1000,其他高频词,freq-952,sword,剑；刀,,01-工程源码/public/extra-vocab/pronunciations/27535296.mp3
+高频词 901–1000,其他高频词,freq-953,compensate,补偿；赔偿,,01-工程源码/public/extra-vocab/pronunciations/c73bff0a.mp3
+高频词 901–1000,其他高频词,freq-954,complex,复杂的；综合体,,01-工程源码/public/extra-vocab/pronunciations/8a2c68b7.mp3
+高频词 901–1000,其他高频词,freq-955,behalf,代表,,01-工程源码/public/extra-vocab/pronunciations/41ffac49.mp3
+高频词 901–1000,其他高频词,freq-956,induction,归纳法；感应,,01-工程源码/public/extra-vocab/pronunciations/32b3e998.mp3
+高频词 901–1000,其他高频词,freq-957,epic,史诗；史诗的,,01-工程源码/public/extra-vocab/pronunciations/807efd68.mp3
+高频词 901–1000,其他高频词,freq-958,concern,关心；涉及,,01-工程源码/public/extra-vocab/pronunciations/9d33b673.mp3
+高频词 901–1000,其他高频词,freq-959,client,客户,,01-工程源码/public/extra-vocab/pronunciations/8f929c1e.mp3
+高频词 901–1000,其他高频词,freq-960,department,部门；系,,01-工程源码/public/extra-vocab/pronunciations/cf3da547.mp3
+高频词 901–1000,其他高频词,freq-961,ferry,渡船；渡口,,01-工程源码/public/extra-vocab/pronunciations/2a50edbb.mp3
+高频词 901–1000,其他高频词,freq-962,mock,嘲笑；模仿,,01-工程源码/public/extra-vocab/pronunciations/ee7a1c2b.mp3
+高频词 901–1000,其他高频词,freq-963,dig,挖；掘,,01-工程源码/public/extra-vocab/pronunciations/d66293ab.mp3
+高频词 901–1000,其他高频词,freq-964,finance,金融；财政,,01-工程源码/public/extra-vocab/pronunciations/953445ed.mp3
+高频词 901–1000,其他高频词,freq-965,satellite,卫星；人造卫星,,01-工程源码/public/extra-vocab/pronunciations/bebeacea.mp3
+高频词 901–1000,其他高频词,freq-966,spouse,配偶,,01-工程源码/public/extra-vocab/pronunciations/4d340f1a.mp3
+高频词 901–1000,其他高频词,freq-967,wrist,手腕,,01-工程源码/public/extra-vocab/pronunciations/ad28c330.mp3
+高频词 901–1000,其他高频词,freq-968,nightmare,噩梦,,01-工程源码/public/extra-vocab/pronunciations/4ae3d836.mp3
+高频词 901–1000,其他高频词,freq-969,viola,中提琴,,01-工程源码/public/extra-vocab/pronunciations/740881a6.mp3
+高频词 901–1000,其他高频词,freq-970,memo,备忘录,,01-工程源码/public/extra-vocab/pronunciations/9fe72543.mp3
+高频词 901–1000,其他高频词,freq-971,crack,裂缝；破裂,,01-工程源码/public/extra-vocab/pronunciations/3d749c61.mp3
+高频词 901–1000,其他高频词,freq-972,discussion,讨论,,01-工程源码/public/extra-vocab/pronunciations/300d5451.mp3
+高频词 901–1000,其他高频词,freq-973,historical,与历史有关的,,01-工程源码/public/extra-vocab/pronunciations/b4ecc469.mp3
+高频词 901–1000,其他高频词,freq-974,energetic,精力旺盛的；能量的,,01-工程源码/public/extra-vocab/pronunciations/88dc3d73.mp3
+高频词 901–1000,其他高频词,freq-975,vegetarian,素食者,,01-工程源码/public/extra-vocab/pronunciations/d2cc9629.mp3
+高频词 901–1000,其他高频词,freq-976,trek,长途跋涉,,01-工程源码/public/extra-vocab/pronunciations/6f8b37fb.mp3
+高频词 901–1000,其他高频词,freq-977,wheat,小麦,,01-工程源码/public/extra-vocab/pronunciations/043cb490.mp3
+高频词 901–1000,其他高频词,freq-978,variety,种类；多样,,01-工程源码/public/extra-vocab/pronunciations/19b3c72f.mp3
+高频词 901–1000,其他高频词,freq-979,journalism,新闻业,,01-工程源码/public/extra-vocab/pronunciations/7c3952c7.mp3
+高频词 901–1000,其他高频词,freq-980,cockroach,蟑螂,,01-工程源码/public/extra-vocab/pronunciations/ee299996.mp3
+高频词 901–1000,其他高频词,freq-981,quilt,被子,,01-工程源码/public/extra-vocab/pronunciations/ec467e5e.mp3
+高频词 901–1000,其他高频词,freq-982,characteristic,特点；特性；特有的,,01-工程源码/public/extra-vocab/pronunciations/3be6679c.mp3
+高频词 901–1000,其他高频词,freq-983,kitchen,厨房,,01-工程源码/public/extra-vocab/pronunciations/33e6572f.mp3
+高频词 901–1000,其他高频词,freq-984,industry,工业；产业,,01-工程源码/public/extra-vocab/pronunciations/129abbbf.mp3
+高频词 901–1000,其他高频词,freq-985,frequency,频率,,01-工程源码/public/extra-vocab/pronunciations/2fb31c01.mp3
+高频词 901–1000,其他高频词,freq-986,lifestyle,生活方式,,01-工程源码/public/extra-vocab/pronunciations/33df0f00.mp3
+高频词 901–1000,其他高频词,freq-987,coal,煤,,01-工程源码/public/extra-vocab/pronunciations/f439b3da.mp3
+高频词 901–1000,其他高频词,freq-988,regulation,规则；管理,,01-工程源码/public/extra-vocab/pronunciations/9d2eb051.mp3
+高频词 901–1000,其他高频词,freq-989,recommendation,推荐；建议,,01-工程源码/public/extra-vocab/pronunciations/8de5da2e.mp3
+高频词 901–1000,其他高频词,freq-990,permit,允许；许可,,01-工程源码/public/extra-vocab/pronunciations/e8d82516.mp3
+高频词 901–1000,其他高频词,freq-991,cave,洞穴,,01-工程源码/public/extra-vocab/pronunciations/9731fe58.mp3
+高频词 901–1000,其他高频词,freq-992,cotton,棉花,,01-工程源码/public/extra-vocab/pronunciations/7c3c09a2.mp3
+高频词 901–1000,其他高频词,freq-993,refurbish,刷新；擦亮,,01-工程源码/public/extra-vocab/pronunciations/52c79607.mp3
+高频词 901–1000,其他高频词,freq-994,talent,人才；天赋,,01-工程源码/public/extra-vocab/pronunciations/87102c2b.mp3
+高频词 901–1000,其他高频词,freq-995,shortage,不足；短缺,,01-工程源码/public/extra-vocab/pronunciations/b1ca0fcc.mp3
+高频词 901–1000,其他高频词,freq-996,indication,指示；迹象,,01-工程源码/public/extra-vocab/pronunciations/1ca07b43.mp3
+高频词 901–1000,其他高频词,freq-997,morality,道德,,01-工程源码/public/extra-vocab/pronunciations/52d65bfc.mp3
+高频词 901–1000,其他高频词,freq-998,lamp,灯,,01-工程源码/public/extra-vocab/pronunciations/6bf0ef3b.mp3
+高频词 901–1000,其他高频词,freq-999,insight,洞察力,,01-工程源码/public/extra-vocab/pronunciations/f5653b6b.mp3
+高频词 901–1000,其他高频词,freq-1000,vehicle,车辆,,01-工程源码/public/extra-vocab/pronunciations/71cd882f.mp3
+高频词 1001–1100,其他高频词,freq-1001,structure,结构；构造,,01-工程源码/public/extra-vocab/pronunciations/6f5525c6.mp3
+高频词 1001–1100,其他高频词,freq-1002,curtain,窗帘,,01-工程源码/public/extra-vocab/pronunciations/1927afd9.mp3
+高频词 1001–1100,其他高频词,freq-1003,delicate,微妙的；精美的,,01-工程源码/public/extra-vocab/pronunciations/b3c2f90a.mp3
+高频词 1001–1100,其他高频词,freq-1004,allowance,津贴；零用钱,,01-工程源码/public/extra-vocab/pronunciations/da38a015.mp3
+高频词 1001–1100,其他高频词,freq-1005,campaign,运动；战役；竞选运动,,01-工程源码/public/extra-vocab/pronunciations/bed023b3.mp3
+高频词 1001–1100,其他高频词,freq-1006,stream,水流；流动,,01-工程源码/public/extra-vocab/pronunciations/5f6f6d65.mp3
+高频词 1001–1100,其他高频词,freq-1007,routine,常规；例行公事,,01-工程源码/public/extra-vocab/pronunciations/9b76c143.mp3
+高频词 1001–1100,其他高频词,freq-1008,compass,指南针,,01-工程源码/public/extra-vocab/pronunciations/a41b7c2f.mp3
+高频词 1001–1100,其他高频词,freq-1009,hamburger,汉堡包,,01-工程源码/public/extra-vocab/pronunciations/d60b58a8.mp3
+高频词 1001–1100,其他高频词,freq-1010,residence,住宅；住处；居住,,01-工程源码/public/extra-vocab/pronunciations/147c7c73.mp3
+高频词 1001–1100,其他高频词,freq-1011,bully,欺负,,01-工程源码/public/extra-vocab/pronunciations/fc272483.mp3
+高频词 1001–1100,其他高频词,freq-1012,mediator,调解人；介质,,01-工程源码/public/extra-vocab/pronunciations/ce46a774.mp3
+高频词 1001–1100,其他高频词,freq-1013,cheese,奶酪,,01-工程源码/public/extra-vocab/pronunciations/a20c85a8.mp3
+高频词 1001–1100,其他高频词,freq-1014,superiority,优势；优越性,,01-工程源码/public/extra-vocab/pronunciations/a5c8051e.mp3
+高频词 1001–1100,其他高频词,freq-1015,trend,趋势；倾向,,01-工程源码/public/extra-vocab/pronunciations/2130bb70.mp3
+高频词 1001–1100,其他高频词,freq-1016,purchase,购买,,01-工程源码/public/extra-vocab/pronunciations/95d58f62.mp3
+高频词 1001–1100,其他高频词,freq-1017,cookie,饼干,,01-工程源码/public/extra-vocab/pronunciations/77a740bf.mp3
+高频词 1001–1100,其他高频词,freq-1018,valley,山谷,,01-工程源码/public/extra-vocab/pronunciations/309b1b82.mp3
+高频词 1001–1100,其他高频词,freq-1019,track,轨道；追踪,,01-工程源码/public/extra-vocab/pronunciations/7b3d6c3c.mp3
+高频词 1001–1100,其他高频词,freq-1020,absence,缺席；缺乏,,01-工程源码/public/extra-vocab/pronunciations/4bb327f8.mp3
+高频词 1001–1100,其他高频词,freq-1021,effective,有效的,,01-工程源码/public/extra-vocab/pronunciations/b1f924f2.mp3
+高频词 1001–1100,其他高频词,freq-1022,bamboo,竹子,,01-工程源码/public/extra-vocab/pronunciations/1909e631.mp3
+高频词 1001–1100,其他高频词,freq-1023,associate,交往；联想；联合；伙伴；副的,,01-工程源码/public/extra-vocab/pronunciations/b087f985.mp3
+高频词 1001–1100,其他高频词,freq-1024,summarize,概述,,01-工程源码/public/extra-vocab/pronunciations/12b8d87a.mp3
+高频词 1001–1100,其他高频词,freq-1025,quantity,数量；大量,,01-工程源码/public/extra-vocab/pronunciations/4b728fd8.mp3
+高频词 1001–1100,其他高频词,freq-1026,compose,创作；作曲；形成,,01-工程源码/public/extra-vocab/pronunciations/00a878f3.mp3
+高频词 1001–1100,其他高频词,freq-1027,intend,打算；想要,,01-工程源码/public/extra-vocab/pronunciations/10e2977b.mp3
+高频词 1001–1100,其他高频词,freq-1028,audience,观众；听众,,01-工程源码/public/extra-vocab/pronunciations/2d679963.mp3
+高频词 1001–1100,其他高频词,freq-1029,towel,毛巾,,01-工程源码/public/extra-vocab/pronunciations/46c72e58.mp3
+高频词 1001–1100,其他高频词,freq-1030,booklet,小册子,,01-工程源码/public/extra-vocab/pronunciations/d4fda4bd.mp3
+高频词 1001–1100,其他高频词,freq-1031,litter,乱丢垃圾；垃圾,,01-工程源码/public/extra-vocab/pronunciations/f7500b91.mp3
+高频词 1001–1100,其他高频词,freq-1032,immigration,移民,,01-工程源码/public/extra-vocab/pronunciations/2c3656cd.mp3
+高频词 1001–1100,其他高频词,freq-1033,labor,劳动；劳工,labor / labour,01-工程源码/public/extra-vocab/pronunciations/f8b0b309.mp3
+高频词 1001–1100,其他高频词,freq-1034,sociable,好交际的；社交的,,01-工程源码/public/extra-vocab/pronunciations/5cfd29db.mp3
+高频词 1001–1100,其他高频词,freq-1035,opera,歌剧,,01-工程源码/public/extra-vocab/pronunciations/8e254614.mp3
+高频词 1001–1100,其他高频词,freq-1036,landmark,里程碑,,01-工程源码/public/extra-vocab/pronunciations/cb872ef5.mp3
+高频词 1001–1100,其他高频词,freq-1037,adequate,足够的；适当的,,01-工程源码/public/extra-vocab/pronunciations/a493b467.mp3
+高频词 1001–1100,其他高频词,freq-1038,myth,神话,,01-工程源码/public/extra-vocab/pronunciations/9a25e1b7.mp3
+高频词 1001–1100,其他高频词,freq-1039,underestimate,低估,,01-工程源码/public/extra-vocab/pronunciations/02f6cd3f.mp3
+高频词 1001–1100,其他高频词,freq-1040,doll,玩具娃娃,,01-工程源码/public/extra-vocab/pronunciations/19ed5bcc.mp3
+高频词 1001–1100,其他高频词,freq-1041,elevator,电梯,elevator / lift,01-工程源码/public/extra-vocab/pronunciations/1608c7b7.mp3
+高频词 1001–1100,其他高频词,freq-1042,chemist,化学家；药剂师,,01-工程源码/public/extra-vocab/pronunciations/eaa93d38.mp3
+高频词 1001–1100,其他高频词,freq-1043,bracelet,手镯,,01-工程源码/public/extra-vocab/pronunciations/f2fc373d.mp3
+高频词 1001–1100,其他高频词,freq-1044,sunset,日落,,01-工程源码/public/extra-vocab/pronunciations/34db4107.mp3
+高频词 1001–1100,其他高频词,freq-1045,bay,海湾；月桂树,,01-工程源码/public/extra-vocab/pronunciations/6db76eef.mp3
+高频词 1001–1100,其他高频词,freq-1046,allergy,过敏症,,01-工程源码/public/extra-vocab/pronunciations/6ff7a1ff.mp3
+高频词 1001–1100,其他高频词,freq-1047,diploma,文凭,,01-工程源码/public/extra-vocab/pronunciations/d056169d.mp3
+高频词 1001–1100,其他高频词,freq-1048,award,奖；授予,,01-工程源码/public/extra-vocab/pronunciations/da2182b6.mp3
+高频词 1001–1100,其他高频词,freq-1049,obey,服从；遵守,,01-工程源码/public/extra-vocab/pronunciations/b4e9bd0e.mp3
+高频词 1001–1100,其他高频词,freq-1050,staff,员工；全体职员,,01-工程源码/public/extra-vocab/pronunciations/675ca4d1.mp3
+高频词 1001–1100,其他高频词,freq-1051,administer,管理；执行,,01-工程源码/public/extra-vocab/pronunciations/6622d7cf.mp3
+高频词 1001–1100,其他高频词,freq-1052,procedure,程序；步骤；手续,,01-工程源码/public/extra-vocab/pronunciations/a6e741ce.mp3
+高频词 1001–1100,其他高频词,freq-1053,lamb,羔羊；小羊,,01-工程源码/public/extra-vocab/pronunciations/5df0d931.mp3
+高频词 1001–1100,其他高频词,freq-1054,rental,租费；租借；租借的,,01-工程源码/public/extra-vocab/pronunciations/23235147.mp3
+高频词 1001–1100,其他高频词,freq-1055,newsletter,时事通讯,,01-工程源码/public/extra-vocab/pronunciations/6a99dc1a.mp3
+高频词 1001–1100,其他高频词,freq-1056,ticket,票；券；标签；罚单；售票；开罚单,,01-工程源码/public/extra-vocab/pronunciations/6517b3e5.mp3
+高频词 1001–1100,其他高频词,freq-1057,incentive,动机；刺激；鼓励,,01-工程源码/public/extra-vocab/pronunciations/c1b16282.mp3
+高频词 1001–1100,其他高频词,freq-1058,slice,部分；薄片；切成薄片,,01-工程源码/public/extra-vocab/pronunciations/6789b051.mp3
+高频词 1001–1100,其他高频词,freq-1059,scheme,方案；计划；图谋；设计,,01-工程源码/public/extra-vocab/pronunciations/567d0982.mp3
+高频词 1001–1100,其他高频词,freq-1060,manufacture,制造；制造业,,01-工程源码/public/extra-vocab/pronunciations/d972b4e2.mp3
+高频词 1001–1100,其他高频词,freq-1061,pond,池塘,,01-工程源码/public/extra-vocab/pronunciations/7bdb184a.mp3
+高频词 1001–1100,其他高频词,freq-1062,experiment,实验；试验；尝试；做实验,,01-工程源码/public/extra-vocab/pronunciations/a5625552.mp3
+高频词 1001–1100,其他高频词,freq-1063,tram,有轨电车,,01-工程源码/public/extra-vocab/pronunciations/558081b1.mp3
+高频词 1001–1100,其他高频词,freq-1064,custom,风俗；习惯（复）customs海关,,01-工程源码/public/extra-vocab/pronunciations/2057306e.mp3
+高频词 1001–1100,其他高频词,freq-1065,border,边境；边界,,01-工程源码/public/extra-vocab/pronunciations/1f523237.mp3
+高频词 1001–1100,其他高频词,freq-1066,escalator,自动扶梯,,01-工程源码/public/extra-vocab/pronunciations/aef4b07b.mp3
+高频词 1001–1100,其他高频词,freq-1067,underground,地下；地铁；在地下,,01-工程源码/public/extra-vocab/pronunciations/a3b97746.mp3
+高频词 1001–1100,其他高频词,freq-1068,souvenir,纪念品,,01-工程源码/public/extra-vocab/pronunciations/2319a2f4.mp3
+高频词 1001–1100,其他高频词,freq-1069,fibre/fiber,纤维,fiber / fibre,01-工程源码/public/extra-vocab/pronunciations/00fcf84b.mp3
+高频词 1001–1100,其他高频词,freq-1070,environment,环境,,01-工程源码/public/extra-vocab/pronunciations/3fee2bfa.mp3
+高频词 1001–1100,其他高频词,freq-1071,donation,捐款；捐赠,,01-工程源码/public/extra-vocab/pronunciations/c299fc5f.mp3
+高频词 1001–1100,其他高频词,freq-1072,cruise,巡航；巡游,,01-工程源码/public/extra-vocab/pronunciations/e596ee62.mp3
+高频词 1001–1100,其他高频词,freq-1073,flood,洪水；淹没,,01-工程源码/public/extra-vocab/pronunciations/c2e71bdb.mp3
+高频词 1001–1100,其他高频词,freq-1074,rabbit,兔子,,01-工程源码/public/extra-vocab/pronunciations/cb619ce5.mp3
+高频词 1001–1100,其他高频词,freq-1075,camp,营地；露营,,01-工程源码/public/extra-vocab/pronunciations/a9ef3654.mp3
+高频词 1001–1100,其他高频词,freq-1076,trash,垃圾,garbage / rubbish / trash,01-工程源码/public/extra-vocab/pronunciations/5e644e05.mp3
+高频词 1001–1100,其他高频词,freq-1077,contemporary,当代的；同时代的,,01-工程源码/public/extra-vocab/pronunciations/e82786a2.mp3
+高频词 1001–1100,其他高频词,freq-1078,fog,雾,,01-工程源码/public/extra-vocab/pronunciations/a1f3723f.mp3
+高频词 1001–1100,其他高频词,freq-1079,garbage,垃圾,garbage / rubbish / trash,01-工程源码/public/extra-vocab/pronunciations/32baf22c.mp3
+高频词 1001–1100,其他高频词,freq-1080,clay,黏土；泥土,,01-工程源码/public/extra-vocab/pronunciations/4a250888.mp3
+高频词 1001–1100,其他高频词,freq-1081,cafeteria,自助餐厅,,01-工程源码/public/extra-vocab/pronunciations/41e90d4d.mp3
+高频词 1001–1100,其他高频词,freq-1082,audio,音频；声音的,,01-工程源码/public/extra-vocab/pronunciations/e0613999.mp3
+高频词 1001–1100,其他高频词,freq-1083,premiere,初次公演,,01-工程源码/public/extra-vocab/pronunciations/34375e0e.mp3
+高频词 1001–1100,其他高频词,freq-1084,role,作用；角色,,01-工程源码/public/extra-vocab/pronunciations/0fff3219.mp3
+高频词 1001–1100,其他高频词,freq-1085,verbal,口头的；动词的,,01-工程源码/public/extra-vocab/pronunciations/491501ad.mp3
+高频词 1001–1100,其他高频词,freq-1086,source,来源,,01-工程源码/public/extra-vocab/pronunciations/1bcf29d8.mp3
+高频词 1001–1100,其他高频词,freq-1087,sustainable,可持续的；养得起的,,01-工程源码/public/extra-vocab/pronunciations/550e0bce.mp3
+高频词 1001–1100,其他高频词,freq-1088,onion,洋葱,,01-工程源码/public/extra-vocab/pronunciations/721c6d16.mp3
+高频词 1001–1100,其他高频词,freq-1089,contract,合同；契约,,01-工程源码/public/extra-vocab/pronunciations/2a5e5203.mp3
+高频词 1001–1100,其他高频词,freq-1090,ant,蚂蚁,,01-工程源码/public/extra-vocab/pronunciations/1f29dbd6.mp3
+高频词 1001–1100,其他高频词,freq-1091,baseball,棒球,,01-工程源码/public/extra-vocab/pronunciations/593c2c7d.mp3
+高频词 1001–1100,其他高频词,freq-1092,registration,注册；登记,,01-工程源码/public/extra-vocab/pronunciations/c7dd6978.mp3
+高频词 1001–1100,其他高频词,freq-1093,outline,大纲；轮廓,,01-工程源码/public/extra-vocab/pronunciations/361ad8bd.mp3
+高频词 1001–1100,其他高频词,freq-1094,ballet,芭蕾舞,,01-工程源码/public/extra-vocab/pronunciations/5dbfc9a5.mp3
+高频词 1001–1100,其他高频词,freq-1095,cure,治疗；治愈,,01-工程源码/public/extra-vocab/pronunciations/8bb912f0.mp3
+高频词 1001–1100,其他高频词,freq-1096,dose,剂量；一剂,,01-工程源码/public/extra-vocab/pronunciations/12c402c0.mp3
+高频词 1001–1100,其他高频词,freq-1097,fiction,小说；虚构,,01-工程源码/public/extra-vocab/pronunciations/f41adfe3.mp3
+高频词 1001–1100,其他高频词,freq-1098,leisure,休闲；闲暇,,01-工程源码/public/extra-vocab/pronunciations/86bc0274.mp3
+高频词 1001–1100,其他高频词,freq-1099,photocopier,复印机,,01-工程源码/public/extra-vocab/pronunciations/77ca282d.mp3
+高频词 1001–1100,其他高频词,freq-1100,journal,日记；期刊,,01-工程源码/public/extra-vocab/pronunciations/c1875f78.mp3
+高频词 1101–1110,其他高频词,freq-1101,publicity,宣传；广告,,01-工程源码/public/extra-vocab/pronunciations/b5ffc0bc.mp3
+高频词 1101–1110,其他高频词,freq-1102,settle,解决；定居,,01-工程源码/public/extra-vocab/pronunciations/d94c387a.mp3
+高频词 1101–1110,其他高频词,freq-1103,librarian,图书管理员,,01-工程源码/public/extra-vocab/pronunciations/e2d4d887.mp3
+高频词 1101–1110,其他高频词,freq-1104,impact,影响；冲击,,01-工程源码/public/extra-vocab/pronunciations/1e71b297.mp3
+高频词 1101–1110,其他高频词,freq-1105,renew,更新；续借,,01-工程源码/public/extra-vocab/pronunciations/f4667bee.mp3
+高频词 1101–1110,其他高频词,freq-1106,security,安全；保证；证券,,01-工程源码/public/extra-vocab/pronunciations/c92cc9bb.mp3
+高频词 1101–1110,其他高频词,freq-1107,stall,失速；熄火；拖延；货摊；小隔间,,01-工程源码/public/extra-vocab/pronunciations/61449679.mp3
+高频词 1101–1110,其他高频词,freq-1108,flow,流；流动；流量,,01-工程源码/public/extra-vocab/pronunciations/bdc81695.mp3
+高频词 1101–1110,其他高频词,freq-1109,executive,行政部门；行政的,,01-工程源码/public/extra-vocab/pronunciations/562a13b1.mp3
+高频词 1101–1110,其他高频词,freq-1110,observation,观察；评论,,01-工程源码/public/extra-vocab/pronunciations/8268f3ed.mp3

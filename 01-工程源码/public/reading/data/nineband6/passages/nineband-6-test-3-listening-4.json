@@ -1,0 +1,184 @@
+{
+  "id": "nineband-6-test-3-listening-4",
+  "title": "九分达人听力6 · Test 3 · Part 4 · The Early History of Salt",
+  "titleCn": "九分达人听力6 · Test 3 · Part 4",
+  "subject": "listening",
+  "part": 4,
+  "duration": 610,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 3,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 3,
+    "part": 4
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    36
+  ],
+  "sourcePrintedPages": [
+    20
+  ],
+  "sourceAnswerPage": 204,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t3p4.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 489.271167,
+    "sizeBytes": 11752331,
+    "sha256": "224f80f1643d3f27eaa135d308f7e2a7bd7619b2dbf38103771aa0a51cd0fdff",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 489.271167,
+  "types": [
+    "笔记填空题"
+  ],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part4_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 31–40\n\nComplete the notes below.\n\nWrite ONE WORD ONLY for each answer.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "31",
+          "sourceSlot": 31,
+          "sourceSlotNumber": "31",
+          "prompt": "Salt is essential for human [31] ______.",
+          "answers": [
+            "health"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 2,
+          "sourceNumber": "32",
+          "sourceSlot": 32,
+          "sourceSlotNumber": "32",
+          "prompt": "The word ‘[32] ______’ comes from the Latin word ‘solarium argentum’, which was used to describe the payment to Roman soldiers.",
+          "answers": [
+            "salary"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 3,
+          "sourceNumber": "33",
+          "sourceSlot": 33,
+          "sourceSlotNumber": "33",
+          "prompt": "Animals were kept in the local [33] ______ at the right time of year.",
+          "answers": [
+            "forests"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 4,
+          "sourceNumber": "34",
+          "sourceSlot": 34,
+          "sourceSlotNumber": "34",
+          "prompt": "Fresh meat was only available in [34] ______.",
+          "answers": [
+            "October"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 5,
+          "sourceNumber": "35",
+          "sourceSlot": 35,
+          "sourceSlotNumber": "35",
+          "prompt": "Salt has been used widely: we can tell from the diet of the [35] ______ in Sweden.",
+          "answers": [
+            "king"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceNumber": "36",
+          "sourceSlot": 36,
+          "sourceSlotNumber": "36",
+          "prompt": "[36] ______ consumption increased rapidly because the food was much too salty.",
+          "answers": [
+            "beer"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceNumber": "37",
+          "sourceSlot": 37,
+          "sourceSlotNumber": "37",
+          "prompt": "People mainly extract salt from oceans and [37] ______ in the basins.",
+          "answers": [
+            "deserts"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 8,
+          "sourceNumber": "38",
+          "sourceSlot": 38,
+          "sourceSlotNumber": "38",
+          "prompt": "Salt from spring water is more [38] ______ and purer compared to that from sea water.",
+          "answers": [
+            "concentrated"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 9,
+          "sourceNumber": "39",
+          "sourceSlot": 39,
+          "sourceSlotNumber": "39",
+          "prompt": "Locals needed to protect the [39] ______ by which they imported salt.",
+          "answers": [
+            "shipping"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 10,
+          "sourceNumber": "40",
+          "sourceSlot": 40,
+          "sourceSlotNumber": "40",
+          "prompt": "People carrying salt around were seen as a natural means of [40] ______.",
+          "answers": [
+            "transport"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        }
+      ],
+      "contextHtml": "<h3>The Early History of Salt</h3><h4>Introduction</h4><p>Salt is essential for human [31] ______.</p><h4>Ancient Rome</h4><p>The word ‘[32] ______’ comes from the Latin word ‘solarium argentum’, which was used to describe the payment to Roman soldiers.</p><h4>Ancient Sweden</h4><p>Animals were kept in the local [33] ______ at the right time of year.</p><p>Fresh meat was only available in [34] ______.</p><p>Salt has been used widely: we can tell from the diet of the [35] ______ in Sweden.</p><p>[36] ______ consumption increased rapidly because the food was much too salty.</p><h4>Salt sources</h4><p>People mainly extract salt from oceans and [37] ______ in the basins.</p><p>Salt from spring water is more [38] ______ and purer compared to that from sea water.</p><h4>Salt distribution</h4><p>In ancient Sweden</p><p>Locals needed to protect the [39] ______ by which they imported salt.</p><p>In other ancient countries</p><p>People carrying salt around were seen as a natural means of [40] ______.</p>",
+      "id": "g1"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t3p4-01.webp\" alt=\"Test 3 Part 4 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t3p4-02.webp\" alt=\"Test 3 Part 4 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t3p4-03.webp\" alt=\"Test 3 Part 4 英文听力原文，第 3 页\"></p>",
+  "sourceTranscriptPages": [
+    123,
+    124,
+    125
+  ]
+}

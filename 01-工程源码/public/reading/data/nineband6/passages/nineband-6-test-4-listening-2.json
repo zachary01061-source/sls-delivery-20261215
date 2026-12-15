@@ -1,0 +1,289 @@
+{
+  "id": "nineband-6-test-4-listening-2",
+  "title": "九分达人听力6 · Test 4 · Part 2 · An Introduction to a Theme Park",
+  "titleCn": "九分达人听力6 · Test 4 · Part 2",
+  "subject": "listening",
+  "part": 2,
+  "duration": 571,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 4,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 4,
+    "part": 2
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    38,
+    39
+  ],
+  "sourcePrintedPages": [
+    22,
+    23
+  ],
+  "sourceAnswerPage": 205,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t4p2.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 450.768,
+    "sizeBytes": 10830005,
+    "sha256": "d7627f078f041c2ef477a55c0768f57c5278183ba8e18c4b78428fb141258a1b",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 450.768,
+  "types": [
+    "单项选择题",
+    "匹配题"
+  ],
+  "groups": [
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单项选择题",
+      "instruction": "Questions 11–16\n\nChoose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "11",
+          "sourceSlot": 11,
+          "sourceSlotNumber": "11",
+          "prompt": "When does the riding in the park open?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "9.00 am"
+            },
+            {
+              "value": "B",
+              "text": "9.30 am"
+            },
+            {
+              "value": "C",
+              "text": "10.00 am"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "sourceNumber": "12",
+          "sourceSlot": 12,
+          "sourceSlotNumber": "12",
+          "prompt": "How much does a Family-fast-line Track ticket cost if you book online?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "£78"
+            },
+            {
+              "value": "B",
+              "text": "£95"
+            },
+            {
+              "value": "C",
+              "text": "£113"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "sourceNumber": "13",
+          "sourceSlot": 13,
+          "sourceSlotNumber": "13",
+          "prompt": "What is suggested when you plan to go to the lake in the park?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "take a camera"
+            },
+            {
+              "value": "B",
+              "text": "go there in summer"
+            },
+            {
+              "value": "C",
+              "text": "take waterproof clothes"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "sourceNumber": "14",
+          "sourceSlot": 14,
+          "sourceSlotNumber": "14",
+          "prompt": "What is special about the rollercoaster bike?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "It uses special materials."
+            },
+            {
+              "value": "B",
+              "text": "It is the most exciting activity."
+            },
+            {
+              "value": "C",
+              "text": "It is designed for families."
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "sourceNumber": "15",
+          "sourceSlot": 15,
+          "sourceSlotNumber": "15",
+          "prompt": "What should they bring to the resort?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "food for the picnic"
+            },
+            {
+              "value": "B",
+              "text": "cameras"
+            },
+            {
+              "value": "C",
+              "text": "bottled water"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "sourceNumber": "16",
+          "sourceSlot": 16,
+          "sourceSlotNumber": "16",
+          "prompt": "What activity is recommended toward the end of a day trip?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "watching fireworks"
+            },
+            {
+              "value": "B",
+              "text": "going fishing"
+            },
+            {
+              "value": "C",
+              "text": "joining the circus"
+            }
+          ]
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "matching",
+      "sourceType": "matching",
+      "label": "匹配题",
+      "instruction": "Questions 17–20\n\nWhat comment is made about each of the following activities?\n\nChoose FOUR answers from the box and write the correct letter, A–G, next to Questions 17–20.",
+      "questions": [
+        {
+          "id": 7,
+          "sourceNumber": "17",
+          "sourceSlot": 17,
+          "sourceSlotNumber": "17",
+          "prompt": "Cowboy Show",
+          "answers": [
+            "A"
+          ]
+        },
+        {
+          "id": 8,
+          "sourceNumber": "18",
+          "sourceSlot": 18,
+          "sourceSlotNumber": "18",
+          "prompt": "Driving School Ride",
+          "answers": [
+            "C"
+          ]
+        },
+        {
+          "id": 9,
+          "sourceNumber": "19",
+          "sourceSlot": 19,
+          "sourceSlotNumber": "19",
+          "prompt": "Rollercoaster Jumping",
+          "answers": [
+            "F"
+          ]
+        },
+        {
+          "id": 10,
+          "sourceNumber": "20",
+          "sourceSlot": 20,
+          "sourceSlotNumber": "20",
+          "prompt": "Magic Show",
+          "answers": [
+            "G"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "doesn’t have a long wait"
+        },
+        {
+          "value": "B",
+          "text": "is suitable for all families"
+        },
+        {
+          "value": "C",
+          "text": "is suitable for children"
+        },
+        {
+          "value": "D",
+          "text": "is suitable for young adults"
+        },
+        {
+          "value": "E",
+          "text": "is based on a real story"
+        },
+        {
+          "value": "F",
+          "text": "is the most frightening one"
+        },
+        {
+          "value": "G",
+          "text": "has a surprising ending"
+        }
+      ],
+      "heading": "Comments · Activities",
+      "id": "g2"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t4p2-01.webp\" alt=\"Test 4 Part 2 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t4p2-02.webp\" alt=\"Test 4 Part 2 英文听力原文，第 2 页\"></p>",
+  "sourceTranscriptPages": [
+    136,
+    137
+  ]
+}

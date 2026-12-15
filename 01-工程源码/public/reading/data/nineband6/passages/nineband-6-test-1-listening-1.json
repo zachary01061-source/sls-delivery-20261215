@@ -1,0 +1,200 @@
+{
+  "id": "nineband-6-test-1-listening-1",
+  "title": "九分达人听力6 · Test 1 · Part 1 · Enquiring About Community Centre Classes",
+  "titleCn": "九分达人听力6 · Test 1 · Part 1",
+  "subject": "listening",
+  "part": 1,
+  "duration": 552,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 1,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 1,
+    "part": 1
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    17,
+    18
+  ],
+  "sourcePrintedPages": [
+    1,
+    2
+  ],
+  "sourceAnswerPage": 202,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t1p1.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 431.992167,
+    "sizeBytes": 10377228,
+    "sha256": "26eddcbacce8b206fb7279c744dd1a1f501856e9c64aeda345cf9a1006fbdaea",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 431.992167,
+  "types": [
+    "表格填空题",
+    "笔记填空题"
+  ],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "table_fill",
+      "label": "表格填空题",
+      "instruction": "Questions 1–7\n\nComplete the table below.\n\nWrite ONE WORD ONLY for each answer.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "1",
+          "sourceSlot": 1,
+          "sourceSlotNumber": "1",
+          "prompt": "Photography class · Saturday [1] ______",
+          "answers": [
+            "morning"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 2,
+          "sourceNumber": "2",
+          "sourceSlot": 2,
+          "sourceSlotNumber": "2",
+          "prompt": "[2] ______ cooking class · Anita Kitchen",
+          "answers": [
+            "French"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 3,
+          "sourceNumber": "3",
+          "sourceSlot": 3,
+          "sourceSlotNumber": "3",
+          "prompt": "the [3] ______ Tuesday of every month",
+          "answers": [
+            "first"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 4,
+          "sourceNumber": "4",
+          "sourceSlot": 4,
+          "sourceSlotNumber": "4",
+          "prompt": "an apron; [4] ______ to buy ingredients",
+          "answers": [
+            "money"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 5,
+          "sourceNumber": "5",
+          "sourceSlot": 5,
+          "sourceSlotNumber": "5",
+          "prompt": "Beading class · a [5] ______ club",
+          "answers": [
+            "golf"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceNumber": "6",
+          "sourceSlot": 6,
+          "sourceSlotNumber": "6",
+          "prompt": "[6] ______ class · a high school",
+          "answers": [
+            "Painting"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceNumber": "7",
+          "sourceSlot": 7,
+          "sourceSlotNumber": "7",
+          "prompt": "own [7] ______",
+          "answers": [
+            "brushes"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        }
+      ],
+      "contextHtml": "<h3>Community Centre Classes</h3><table><tbody><tr><th>Class</th><th>Where</th><th>When</th><th>What to bring</th></tr><tr><td>Photography class</td><td>a library</td><td>Saturday [1] ______</td><td>a camera</td></tr><tr><td>[2] ______ cooking class</td><td>Anita Kitchen</td><td>the [3] ______ Tuesday of every month</td><td>an apron; [4] ______ to buy ingredients</td></tr><tr><td>Beading class</td><td>a [5] ______ club</td><td>Wednesday evening</td><td>beads</td></tr><tr><td>[6] ______ class</td><td>a high school</td><td>Monday evening</td><td>own [7] ______</td></tr></tbody></table>",
+      "id": "g1"
+    },
+    {
+      "type": "text",
+      "sourceType": "part1_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 8–10\n\nComplete the notes below.\n\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+      "questions": [
+        {
+          "id": 8,
+          "sourceNumber": "8",
+          "sourceSlot": 8,
+          "sourceSlotNumber": "8",
+          "prompt": "The first class starts on: [8] ______",
+          "answers": [
+            "May 15",
+            "May 15th",
+            "15 May",
+            "15th May"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 9,
+          "sourceNumber": "9",
+          "sourceSlot": 9,
+          "sourceSlotNumber": "9",
+          "prompt": "Room No.: [9] ______",
+          "answers": [
+            "J52"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 10,
+          "sourceNumber": "10",
+          "sourceSlot": 10,
+          "sourceSlotNumber": "10",
+          "prompt": "Parking: next to a [10] ______",
+          "answers": [
+            "station"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        }
+      ],
+      "contextHtml": "<h3>Details of Beading Class</h3><p>The first class starts on: [8] ______</p><p>Cost of the class: $100</p><p>Room No.: [9] ______</p><p>Parking: next to a [10] ______</p>",
+      "id": "g2"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t1p1-01.webp\" alt=\"Test 1 Part 1 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t1p1-02.webp\" alt=\"Test 1 Part 1 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t1p1-03.webp\" alt=\"Test 1 Part 1 英文听力原文，第 3 页\"></p>",
+  "sourceTranscriptPages": [
+    59,
+    60,
+    61
+  ]
+}

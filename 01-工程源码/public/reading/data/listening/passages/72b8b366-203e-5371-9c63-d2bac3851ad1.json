@@ -1,0 +1,404 @@
+{
+  "id": "72b8b366-203e-5371-9c63-d2bac3851ad1",
+  "title": "九分达人听力7 · Test 6 · Part 2 · Coconut Beach Resort",
+  "titleCn": "九分达人听力7 · Test 6 · Part 2",
+  "subject": "listening",
+  "part": 2,
+  "duration": 613,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 6,
+    "part": 2
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    45,
+    46
+  ],
+  "sourcePrintedPages": [
+    36,
+    37
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单选题",
+      "instruction": "Questions 11–16\n\nChoose the correct letter, A, B or C.",
+      "heading": "Coconut Beach Resort",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 11,
+          "sourceNumber": "11",
+          "sourceSlotNumber": "11",
+          "prompt": "Who are suitable for Coconut Beach Resort?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "backpackers"
+            },
+            {
+              "value": "B",
+              "text": "couples"
+            },
+            {
+              "value": "C",
+              "text": "families with children"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "sourceSlot": 12,
+          "sourceNumber": "12",
+          "sourceSlotNumber": "12",
+          "prompt": "Which type of room does Anna prefer?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "room with a spa bath"
+            },
+            {
+              "value": "B",
+              "text": "room with a private beach"
+            },
+            {
+              "value": "C",
+              "text": "room with an individual pool"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "sourceSlot": 13,
+          "sourceNumber": "13",
+          "sourceSlotNumber": "13",
+          "prompt": "Which facility was recently built?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "picnic area"
+            },
+            {
+              "value": "B",
+              "text": "golf shop"
+            },
+            {
+              "value": "C",
+              "text": "horse ranch for horse riding"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "sourceSlot": 14,
+          "sourceNumber": "14",
+          "sourceSlotNumber": "14",
+          "prompt": "What impressed Anna most?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "town"
+            },
+            {
+              "value": "B",
+              "text": "rainforest"
+            },
+            {
+              "value": "C",
+              "text": "waterfall"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "sourceSlot": 15,
+          "sourceNumber": "15",
+          "sourceSlotNumber": "15",
+          "prompt": "Why do the visitors like the rainforest exploration?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "It suits all ages."
+            },
+            {
+              "value": "B",
+              "text": "It is excellent for guiding."
+            },
+            {
+              "value": "C",
+              "text": "It is the most interesting activity."
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "sourceSlot": 16,
+          "sourceNumber": "16",
+          "sourceSlotNumber": "16",
+          "prompt": "The Sound of the Birds is only opened on",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "Mondays and Tuesdays"
+            },
+            {
+              "value": "B",
+              "text": "Thursdays and Fridays"
+            },
+            {
+              "value": "C",
+              "text": "Weekends"
+            }
+          ]
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多选题",
+      "instruction": "Questions 17 and 18\n\nChoose TWO letters, A–E.",
+      "options": [
+        {
+          "value": "A",
+          "text": "24-hour café"
+        },
+        {
+          "value": "B",
+          "text": "free bus transfer"
+        },
+        {
+          "value": "C",
+          "text": "tourist shop"
+        },
+        {
+          "value": "D",
+          "text": "car transfer"
+        },
+        {
+          "value": "E",
+          "text": "tour booking office"
+        }
+      ],
+      "questions": [
+        {
+          "id": 7,
+          "sourceSlot": 17,
+          "sourceNumber": "17",
+          "sourceSlotNumber": "17",
+          "prompt": "Which TWO facilities does the resort centre provide?",
+          "answers": [
+            "B",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "24-hour café"
+            },
+            {
+              "value": "B",
+              "text": "free bus transfer"
+            },
+            {
+              "value": "C",
+              "text": "tourist shop"
+            },
+            {
+              "value": "D",
+              "text": "car transfer"
+            },
+            {
+              "value": "E",
+              "text": "tour booking office"
+            }
+          ],
+          "setId": "jfd7-t6-p2-q17-18",
+          "blockId": "jfd7-t6-p2-q17-18"
+        },
+        {
+          "id": 8,
+          "sourceSlot": 18,
+          "sourceNumber": "18",
+          "sourceSlotNumber": "18",
+          "prompt": "Which TWO facilities does the resort centre provide?",
+          "answers": [
+            "B",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "24-hour café"
+            },
+            {
+              "value": "B",
+              "text": "free bus transfer"
+            },
+            {
+              "value": "C",
+              "text": "tourist shop"
+            },
+            {
+              "value": "D",
+              "text": "car transfer"
+            },
+            {
+              "value": "E",
+              "text": "tour booking office"
+            }
+          ],
+          "setId": "jfd7-t6-p2-q17-18",
+          "blockId": "jfd7-t6-p2-q17-18"
+        }
+      ],
+      "id": "g2"
+    },
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多选题",
+      "instruction": "Questions 19 and 20\n\nChoose TWO letters, A–E.",
+      "options": [
+        {
+          "value": "A",
+          "text": "learn about aboriginal history."
+        },
+        {
+          "value": "B",
+          "text": "watch blanket weaving."
+        },
+        {
+          "value": "C",
+          "text": "meet the artists."
+        },
+        {
+          "value": "D",
+          "text": "enjoy local traditional dancing."
+        },
+        {
+          "value": "E",
+          "text": "learn about medicines."
+        }
+      ],
+      "questions": [
+        {
+          "id": 9,
+          "sourceSlot": 19,
+          "sourceNumber": "19",
+          "sourceSlotNumber": "19",
+          "prompt": "In the tour of visiting educational aboriginal tribe, visitors can",
+          "answers": [
+            "C",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "learn about aboriginal history."
+            },
+            {
+              "value": "B",
+              "text": "watch blanket weaving."
+            },
+            {
+              "value": "C",
+              "text": "meet the artists."
+            },
+            {
+              "value": "D",
+              "text": "enjoy local traditional dancing."
+            },
+            {
+              "value": "E",
+              "text": "learn about medicines."
+            }
+          ],
+          "setId": "jfd7-t6-p2-q19-20",
+          "blockId": "jfd7-t6-p2-q19-20"
+        },
+        {
+          "id": 10,
+          "sourceSlot": 20,
+          "sourceNumber": "20",
+          "sourceSlotNumber": "20",
+          "prompt": "In the tour of visiting educational aboriginal tribe, visitors can",
+          "answers": [
+            "C",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "learn about aboriginal history."
+            },
+            {
+              "value": "B",
+              "text": "watch blanket weaving."
+            },
+            {
+              "value": "C",
+              "text": "meet the artists."
+            },
+            {
+              "value": "D",
+              "text": "enjoy local traditional dancing."
+            },
+            {
+              "value": "E",
+              "text": "learn about medicines."
+            }
+          ],
+          "setId": "jfd7-t6-p2-q19-20",
+          "blockId": "jfd7-t6-p2-q19-20"
+        }
+      ],
+      "id": "g3"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-6-part-2.mp3",
+    "durationSeconds": 492.486531,
+    "sizeBytes": 7880245,
+    "sha256": "cd040211411891c63e68758a1436200b0f27d90d031817c8d6e89b9d3de680ce",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 492.486531,
+  "types": [
+    "单选题",
+    "多选题"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "1c9bb532-41b8-56b7-bbb0-ac6d6cbe1837",
+  "title": "九分达人听力7 · Test 4 · Part 4 · A Japanese Underground Museum",
+  "titleCn": "九分达人听力7 · Test 4 · Part 4",
+  "subject": "listening",
+  "part": 4,
+  "duration": 637,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 4,
+    "part": 4
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    36
+  ],
+  "sourcePrintedPages": [
+    26
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part4_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 31–40\n\nComplete the notes below.\n\nWrite ONE WORD ONLY for each answer.",
+      "contextHtml": "<h3>A Japanese Underground Museum</h3><h4>A museum in Japan</h4><ul><li>The museum accommodates a diverse range of artworks.</li><li>The museum is surrounded by [31] ______.</li><li>The design was based on a Chinese [32] ______ the architect knew.</li><li>Visitors can approach the museum through a [33] ______ and over a bridge.</li><li>After getting into the building, a glass [34] ______ can be noticed immediately.</li><li>Visitors feel like being [35] ______ because of the light.</li></ul><h4>Advantages of underground houses</h4><ul><li>There is less [36] ______.</li><li>They are at a lower risk of [37] ______.</li><li>They do better in energy conservation.</li></ul><h4>Disadvantages of underground houses</h4><ul><li>People may feel they do not have enough [38] ______ (but they are already used to [39] ______ shopping centres).</li><li>Places suffering from [40] ______ cannot be used to construct underground buildings.</li></ul>",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 31,
+          "sourceNumber": "31",
+          "sourceSlotNumber": "31",
+          "prompt": "The museum is surrounded by [31] ______.",
+          "answers": [
+            "mountains"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 2,
+          "sourceSlot": 32,
+          "sourceNumber": "32",
+          "sourceSlotNumber": "32",
+          "prompt": "The design was based on a Chinese [32] ______ the architect knew.",
+          "answers": [
+            "story"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 3,
+          "sourceSlot": 33,
+          "sourceNumber": "33",
+          "sourceSlotNumber": "33",
+          "prompt": "Visitors can approach the museum through a [33] ______ and over a bridge.",
+          "answers": [
+            "tunnel"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 4,
+          "sourceSlot": 34,
+          "sourceNumber": "34",
+          "sourceSlotNumber": "34",
+          "prompt": "After getting into the building, a glass [34] ______ can be noticed immediately.",
+          "answers": [
+            "roof"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 5,
+          "sourceSlot": 35,
+          "sourceNumber": "35",
+          "sourceSlotNumber": "35",
+          "prompt": "Visitors feel like being [35] ______ because of the light.",
+          "answers": [
+            "outside"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceSlot": 36,
+          "sourceNumber": "36",
+          "sourceSlotNumber": "36",
+          "prompt": "There is less [36] ______.",
+          "answers": [
+            "noise"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceSlot": 37,
+          "sourceNumber": "37",
+          "sourceSlotNumber": "37",
+          "prompt": "They are at a lower risk of [37] ______.",
+          "answers": [
+            "fire"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 8,
+          "sourceSlot": 38,
+          "sourceNumber": "38",
+          "sourceSlotNumber": "38",
+          "prompt": "People may feel they do not have enough [38] ______.",
+          "answers": [
+            "space"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 9,
+          "sourceSlot": 39,
+          "sourceNumber": "39",
+          "sourceSlotNumber": "39",
+          "prompt": "People are already used to [39] ______ shopping centres.",
+          "answers": [
+            "basement"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 10,
+          "sourceSlot": 40,
+          "sourceNumber": "40",
+          "sourceSlotNumber": "40",
+          "prompt": "Places suffering from [40] ______ cannot be used to construct underground buildings.",
+          "answers": [
+            "flooding"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        }
+      ],
+      "id": "g1"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-4-part-4.mp3",
+    "durationSeconds": 516.545306,
+    "sizeBytes": 8265185,
+    "sha256": "8bffad9ad89cf2e28e2c5a4bb4076d81863da2fd6ff2a5f9b2a3b2448a3d6a09",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 516.545306,
+  "types": [
+    "笔记填空题"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "subjects": {
+    "reading": {
+      "units": 572,
+      "questions": 7632,
+      "response_fields": 7638,
+      "grouped_marks": 6,
+      "added_20261214_units": 24,
+      "added_20261214_questions": 323
+    },
+    "listening": {
+      "units": 918,
+      "questions": 9180,
+      "response_fields": 9188,
+      "grouped_marks": 8,
+      "added_20261214_units": 2,
+      "added_20261214_questions": 20
+    },
+    "synonym": {
+      "units": 13,
+      "questions": 220,
+      "response_fields": 220,
+      "grouped_marks": 0,
+      "added_20261214_units": 0,
+      "added_20261214_questions": 0
+    }
+  },
+  "total": {
+    "units": 1503,
+    "questions": 17032,
+    "response_fields": 17046,
+    "grouped_marks": 14,
+    "added_20261214_units": 26,
+    "added_20261214_questions": 343
+  },
+  "parts": {
+    "听力 1": 224,
+    "听力 2": 209,
+    "听力 3": 203,
+    "听力 4": 282,
+    "阅读 1": 192,
+    "阅读 2": 185,
+    "阅读 3": 195
+  },
+  "materials": {
+    "阅读原文": 572,
+    "练习说明": 13,
+    "听力原文": 870,
+    "听力补充转写": 24,
+    "听力原文（图片）": 24
+  },
+  "audio_paths": 917,
+  "image_paths": 217
+}

@@ -1,0 +1,231 @@
+{
+  "id": "nineband-6-test-6-listening-4",
+  "title": "九分达人听力6 · Test 6 · Part 4 · Learner Persistence",
+  "titleCn": "九分达人听力6 · Test 6 · Part 4",
+  "subject": "listening",
+  "part": 4,
+  "duration": 578,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 6,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 6,
+    "part": 4
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    57,
+    58
+  ],
+  "sourcePrintedPages": [
+    41,
+    42
+  ],
+  "sourceAnswerPage": 207,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t6p4.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 457.945083,
+    "sizeBytes": 11004548,
+    "sha256": "38c60d700c010a29c3d7601244beaac171f433bc40edfd1c0992bbef98a233f1",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 457.945083,
+  "types": [
+    "单项选择题",
+    "表格填空题",
+    "笔记填空题"
+  ],
+  "groups": [
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单项选择题",
+      "instruction": "Questions 31–32\n\nChoose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "31",
+          "sourceSlot": 31,
+          "sourceSlotNumber": "31",
+          "prompt": "Participants in the learner persistence study were all drawn from the same",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "age."
+            },
+            {
+              "value": "B",
+              "text": "geographical area."
+            },
+            {
+              "value": "C",
+              "text": "socio-economic level."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "sourceNumber": "32",
+          "sourceSlot": 32,
+          "sourceSlotNumber": "32",
+          "prompt": "The study showed that when starting their course, older students were most worried about",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "effects on their home life."
+            },
+            {
+              "value": "B",
+              "text": "implications for their future career."
+            },
+            {
+              "value": "C",
+              "text": "financial constraints."
+            }
+          ]
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "text",
+      "sourceType": "table_fill",
+      "label": "表格填空题",
+      "instruction": "Questions 33–37\n\nComplete the table below.\n\nWrite ONE WORD ONLY for each answer.",
+      "questions": [
+        {
+          "id": 3,
+          "sourceNumber": "33",
+          "sourceSlot": 33,
+          "sourceSlotNumber": "33",
+          "prompt": "First level of importance · Enjoyment of a [33] ______",
+          "answers": [
+            "challenge"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 4,
+          "sourceNumber": "34",
+          "sourceSlot": 34,
+          "sourceSlotNumber": "34",
+          "prompt": "Second level of importance · Positive experiences at [34] ______",
+          "answers": [
+            "school"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 5,
+          "sourceNumber": "35",
+          "sourceSlot": 35,
+          "sourceSlotNumber": "35",
+          "prompt": "Second level of importance · Good [35] ______",
+          "answers": [
+            "health"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceNumber": "36",
+          "sourceSlot": 36,
+          "sourceSlotNumber": "36",
+          "prompt": "Second level of importance · Many [36] ______ in daily life",
+          "answers": [
+            "interests"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceNumber": "37",
+          "sourceSlot": 37,
+          "sourceSlotNumber": "37",
+          "prompt": "Third level of importance · Good interaction with the [37] ______",
+          "answers": [
+            "tutors"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        }
+      ],
+      "contextHtml": "<h3>Research findings</h3><table><tbody><tr><th></th><th>Social and Environmental Factors</th><th>Other Factors</th><th>Personal Characteristics</th></tr><tr><td>First level of importance</td><td>Effective support</td><td>Perceived success in study</td><td>Enjoyment of a [33] ______</td></tr><tr><td>Second level of importance</td><td>Positive experiences at [34] ______</td><td>Good [35] ______</td><td>Many [36] ______ in daily life</td></tr><tr><td>Third level of importance</td><td>Good interaction with the [37] ______</td><td>No family problems</td><td>Capacity for multi-tasking</td></tr></tbody></table>",
+      "id": "g2"
+    },
+    {
+      "type": "text",
+      "sourceType": "part4_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 38–40\n\nComplete the notes below.\n\nWrite ONE WORD ONLY for each answer.",
+      "questions": [
+        {
+          "id": 8,
+          "sourceNumber": "38",
+          "sourceSlot": 38,
+          "sourceSlotNumber": "38",
+          "prompt": "Ask new students to complete questionnaires to gauge their level of [38] ______.",
+          "answers": [
+            "maturity"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 9,
+          "sourceNumber": "39",
+          "sourceSlot": 39,
+          "sourceSlotNumber": "39",
+          "prompt": "Train the selected students to act as [39] ______.",
+          "answers": [
+            "advisors"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 10,
+          "sourceNumber": "40",
+          "sourceSlot": 40,
+          "sourceSlotNumber": "40",
+          "prompt": "Outside office hours, offer [40] ______ help.",
+          "answers": [
+            "online"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        }
+      ],
+      "contextHtml": "<h3>Recommendations</h3><p>Ask new students to complete questionnaires to gauge their level of [38] ______.</p><p>Train the selected students to act as [39] ______.</p><p>Outside office hours, offer [40] ______ help.</p><p>Follow up students who miss deadlines.</p>",
+      "id": "g3"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t6p4-01.webp\" alt=\"Test 6 Part 4 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t6p4-02.webp\" alt=\"Test 6 Part 4 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t6p4-03.webp\" alt=\"Test 6 Part 4 英文听力原文，第 3 页\"></p>",
+  "sourceTranscriptPages": [
+    195,
+    196,
+    197
+  ]
+}

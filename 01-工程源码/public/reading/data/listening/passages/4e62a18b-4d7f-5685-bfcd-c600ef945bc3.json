@@ -1,0 +1,175 @@
+{
+  "id": "4e62a18b-4d7f-5685-bfcd-c600ef945bc3",
+  "title": "九分达人听力7 · Test 6 · Part 3 · Archaeology Course",
+  "titleCn": "九分达人听力7 · Test 6 · Part 3",
+  "subject": "listening",
+  "part": 3,
+  "duration": 524,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 6,
+    "part": 3
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    47
+  ],
+  "sourcePrintedPages": [
+    38
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "text",
+      "label": "笔记填空题",
+      "instruction": "Questions 21–30\n\nComplete the notes below.\n\nWrite NO MORE THAN THREE WORDS for each answer.",
+      "contextHtml": "<h3>Archaeology Course</h3><p>Can be combined with any other subjects except [21] ______.</p><p>Has three [22] ______ modules in the first semester</p><h3></h3><h4>Module 1</h4><ul><li>Title: [23] ______</li><li>Lecturer: Dr Morris</li><li>Learning method: Lectures and practical sessions</li><li>Content: Based on processes<ul><li>recording</li><li>[24] ______</li><li>interpretation</li><li>display</li></ul></li><li>Assessment: By [25] ______</li></ul><h4>Module 2</h4><ul><li>Title: [26] ______</li><li>Lecturer: Prof. Elliot</li><li>Content: [27] ______ and development of built environments</li><li>Assessment: By [28] ______ examination</li></ul><h4>Module 3</h4><ul><li>Title: Method and Science</li><li>Lecturer: Dr Thompson</li><li>Content: Standard techniques in fieldwork and analysis</li><li>Learning method: 50% lab work, 50% [29] ______</li><li>Site survey at the end of the module (the [30] ______ is to be announced later)</li></ul>",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 21,
+          "sourceNumber": "21",
+          "sourceSlotNumber": "21",
+          "prompt": "Can be combined with any other subjects except [21] ______.",
+          "answers": [
+            "classical history"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 2,
+          "sourceSlot": 22,
+          "sourceNumber": "22",
+          "sourceSlotNumber": "22",
+          "prompt": "Has three [22] ______ modules in the first semester",
+          "answers": [
+            "compulsory"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 3,
+          "sourceSlot": 23,
+          "sourceNumber": "23",
+          "sourceSlotNumber": "23",
+          "prompt": "Module 1 — Title: [23] ______",
+          "answers": [
+            "Object Matters"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 4,
+          "sourceSlot": 24,
+          "sourceNumber": "24",
+          "sourceSlotNumber": "24",
+          "prompt": "Module 1 — Content: recording, [24] ______, interpretation, display",
+          "answers": [
+            "classification"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 5,
+          "sourceSlot": 25,
+          "sourceNumber": "25",
+          "sourceSlotNumber": "25",
+          "prompt": "Module 1 — Assessment: By [25] ______",
+          "answers": [
+            "coursework"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceSlot": 26,
+          "sourceNumber": "26",
+          "sourceSlotNumber": "26",
+          "prompt": "Module 2 — Title: [26] ______",
+          "answers": [
+            "Towns and Cities"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceSlot": 27,
+          "sourceNumber": "27",
+          "sourceSlotNumber": "27",
+          "prompt": "Module 2 — Content: [27] ______ and development of built environments",
+          "answers": [
+            "origins"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 8,
+          "sourceSlot": 28,
+          "sourceNumber": "28",
+          "sourceSlotNumber": "28",
+          "prompt": "Module 2 — Assessment: By [28] ______ examination",
+          "answers": [
+            "oral"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 9,
+          "sourceSlot": 29,
+          "sourceNumber": "29",
+          "sourceSlotNumber": "29",
+          "prompt": "Module 3 — Learning method: 50% lab work, 50% [29] ______",
+          "answers": [
+            "seminars"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        },
+        {
+          "id": 10,
+          "sourceSlot": 30,
+          "sourceNumber": "30",
+          "sourceSlotNumber": "30",
+          "prompt": "Site survey at the end of the module (the [30] ______ is to be announced later)",
+          "answers": [
+            "location"
+          ],
+          "maxWords": 3,
+          "allowNumber": false
+        }
+      ],
+      "id": "g1"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-6-part-3.mp3",
+    "durationSeconds": 403.591837,
+    "sizeBytes": 6457930,
+    "sha256": "92ef4ac1c084c0ac41b4370ae97dcd656d31086e3874ee3d142fa5801362bcc1",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 403.591837,
+  "types": [
+    "笔记填空题"
+  ]
+}

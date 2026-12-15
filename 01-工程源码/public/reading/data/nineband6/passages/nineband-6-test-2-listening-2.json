@@ -1,0 +1,373 @@
+{
+  "id": "nineband-6-test-2-listening-2",
+  "title": "九分达人听力6 · Test 2 · Part 2 · An Introduction to Community Centre",
+  "titleCn": "九分达人听力6 · Test 2 · Part 2",
+  "subject": "listening",
+  "part": 2,
+  "duration": 564,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 2,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 2,
+    "part": 2
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    26,
+    27
+  ],
+  "sourcePrintedPages": [
+    10,
+    11
+  ],
+  "sourceAnswerPage": 203,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t2p2.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 443.736,
+    "sizeBytes": 10660721,
+    "sha256": "cd66fc0c334cd074eb3e7346aee1065dafef2403962e6e7c3bbc81d23a37ba90",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 443.736,
+  "types": [
+    "多项选择题",
+    "地图题"
+  ],
+  "groups": [
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多项选择题",
+      "instruction": "Questions 11–12\n\nChoose TWO letters, A–E.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "11",
+          "sourceSlot": 11,
+          "sourceSlotNumber": "11",
+          "prompt": "Which TWO items will participants receive when they check in?",
+          "answers": [
+            "A",
+            "D"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "a class list"
+            },
+            {
+              "value": "B",
+              "text": "a face towel"
+            },
+            {
+              "value": "C",
+              "text": "a name tag"
+            },
+            {
+              "value": "D",
+              "text": "a shoe bag"
+            },
+            {
+              "value": "E",
+              "text": "a water bottle"
+            }
+          ],
+          "setId": "jfd6-t2-p2-q11-12",
+          "blockId": "jfd6-t2-p2-q11-12"
+        },
+        {
+          "id": 2,
+          "sourceNumber": "12",
+          "sourceSlot": 12,
+          "sourceSlotNumber": "12",
+          "prompt": "Which TWO items will participants receive when they check in?",
+          "answers": [
+            "A",
+            "D"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "a class list"
+            },
+            {
+              "value": "B",
+              "text": "a face towel"
+            },
+            {
+              "value": "C",
+              "text": "a name tag"
+            },
+            {
+              "value": "D",
+              "text": "a shoe bag"
+            },
+            {
+              "value": "E",
+              "text": "a water bottle"
+            }
+          ],
+          "setId": "jfd6-t2-p2-q11-12",
+          "blockId": "jfd6-t2-p2-q11-12"
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "a class list"
+        },
+        {
+          "value": "B",
+          "text": "a face towel"
+        },
+        {
+          "value": "C",
+          "text": "a name tag"
+        },
+        {
+          "value": "D",
+          "text": "a shoe bag"
+        },
+        {
+          "value": "E",
+          "text": "a water bottle"
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多项选择题",
+      "instruction": "Questions 13–14\n\nChoose TWO letters, A–E.",
+      "questions": [
+        {
+          "id": 3,
+          "sourceNumber": "13",
+          "sourceSlot": 13,
+          "sourceSlotNumber": "13",
+          "prompt": "Which TWO activities will be hosted in the first afternoon and evening?",
+          "answers": [
+            "C",
+            "D"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "costume making"
+            },
+            {
+              "value": "B",
+              "text": "a musical show"
+            },
+            {
+              "value": "C",
+              "text": "an informal dance"
+            },
+            {
+              "value": "D",
+              "text": "a talk on dance history"
+            },
+            {
+              "value": "E",
+              "text": "a dance test"
+            }
+          ],
+          "setId": "jfd6-t2-p2-q13-14",
+          "blockId": "jfd6-t2-p2-q13-14"
+        },
+        {
+          "id": 4,
+          "sourceNumber": "14",
+          "sourceSlot": 14,
+          "sourceSlotNumber": "14",
+          "prompt": "Which TWO activities will be hosted in the first afternoon and evening?",
+          "answers": [
+            "C",
+            "D"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "costume making"
+            },
+            {
+              "value": "B",
+              "text": "a musical show"
+            },
+            {
+              "value": "C",
+              "text": "an informal dance"
+            },
+            {
+              "value": "D",
+              "text": "a talk on dance history"
+            },
+            {
+              "value": "E",
+              "text": "a dance test"
+            }
+          ],
+          "setId": "jfd6-t2-p2-q13-14",
+          "blockId": "jfd6-t2-p2-q13-14"
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "costume making"
+        },
+        {
+          "value": "B",
+          "text": "a musical show"
+        },
+        {
+          "value": "C",
+          "text": "an informal dance"
+        },
+        {
+          "value": "D",
+          "text": "a talk on dance history"
+        },
+        {
+          "value": "E",
+          "text": "a dance test"
+        }
+      ],
+      "id": "g2"
+    },
+    {
+      "type": "matching",
+      "sourceType": "map",
+      "label": "地图题",
+      "instruction": "Questions 15–20\n\nLabel the map below.\n\nWrite the correct letter, A–J, next to Questions 15–20.",
+      "questions": [
+        {
+          "id": 5,
+          "sourceNumber": "15",
+          "sourceSlot": 15,
+          "sourceSlotNumber": "15",
+          "prompt": "shower room",
+          "answers": [
+            "C"
+          ]
+        },
+        {
+          "id": 6,
+          "sourceNumber": "16",
+          "sourceSlot": 16,
+          "sourceSlotNumber": "16",
+          "prompt": "bunkroom",
+          "answers": [
+            "E"
+          ]
+        },
+        {
+          "id": 7,
+          "sourceNumber": "17",
+          "sourceSlot": 17,
+          "sourceSlotNumber": "17",
+          "prompt": "games room",
+          "answers": [
+            "I"
+          ]
+        },
+        {
+          "id": 8,
+          "sourceNumber": "18",
+          "sourceSlot": 18,
+          "sourceSlotNumber": "18",
+          "prompt": "reception",
+          "answers": [
+            "F"
+          ]
+        },
+        {
+          "id": 9,
+          "sourceNumber": "19",
+          "sourceSlot": 19,
+          "sourceSlotNumber": "19",
+          "prompt": "medical centre",
+          "answers": [
+            "D"
+          ]
+        },
+        {
+          "id": 10,
+          "sourceNumber": "20",
+          "sourceSlot": 20,
+          "sourceSlotNumber": "20",
+          "prompt": "store",
+          "answers": [
+            "B"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "A"
+        },
+        {
+          "value": "B",
+          "text": "B"
+        },
+        {
+          "value": "C",
+          "text": "C"
+        },
+        {
+          "value": "D",
+          "text": "D"
+        },
+        {
+          "value": "E",
+          "text": "E"
+        },
+        {
+          "value": "F",
+          "text": "F"
+        },
+        {
+          "value": "G",
+          "text": "G"
+        },
+        {
+          "value": "H",
+          "text": "H"
+        },
+        {
+          "value": "I",
+          "text": "I"
+        },
+        {
+          "value": "J",
+          "text": "J"
+        }
+      ],
+      "heading": "Plan of Community Centre",
+      "image": "assets/nineband6/community-centre.png",
+      "paperMap": "map",
+      "id": "g3"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t2p2-01.webp\" alt=\"Test 2 Part 2 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t2p2-02.webp\" alt=\"Test 2 Part 2 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t2p2-03.webp\" alt=\"Test 2 Part 2 英文听力原文，第 3 页\"></p>",
+  "sourceTranscriptPages": [
+    89,
+    90,
+    91
+  ]
+}

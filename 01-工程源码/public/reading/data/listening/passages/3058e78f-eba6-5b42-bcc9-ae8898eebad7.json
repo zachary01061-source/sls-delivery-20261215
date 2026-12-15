@@ -1,0 +1,176 @@
+{
+  "id": "3058e78f-eba6-5b42-bcc9-ae8898eebad7",
+  "title": "九分达人听力7 · Test 1 · Part 1 · Lifeguard Application",
+  "titleCn": "九分达人听力7 · Test 1 · Part 1",
+  "subject": "listening",
+  "part": 1,
+  "duration": 606,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 1,
+    "part": 1
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    12
+  ],
+  "sourcePrintedPages": [
+    1
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part1_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 1–10\n\nComplete the notes below.\n\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+      "contextHtml": "<h3>Lifeguard Application</h3><h4>Personal information</h4><ul><li>Name: Peter Smith</li><li>Address: 130 South Main Street, Lake [1] ______</li><li>Contact number: [2] ______ (cellphone)</li></ul><h4>Work experience</h4><ul><li>Has a part-time job as a [3] ______</li><li>Is studying PE now</li><li>Hope to work in a high school as a [4] ______ coach</li><li>Other relevant work experience: worked at the [5] ______ as a lifeguard</li></ul><h4>Qualification for water safety</h4><ul><li>Good level of concentration</li><li>Good vision</li><li>Other relevant skills: [6] ______</li><li>Need a certificate: it expires in [7] ______</li></ul><h4>Other information</h4><ul><li>Preferred working time: [8] ______ mornings</li><li>He can start to work at [9] ______ o’clock</li><li>Source of information: [10] ______</li></ul>",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 1,
+          "sourceNumber": "1",
+          "sourceSlotNumber": "1",
+          "prompt": "Address: 130 South Main Street, Lake [1] ______",
+          "answers": [
+            "Elsinore"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 2,
+          "sourceSlot": 2,
+          "sourceNumber": "2",
+          "sourceSlotNumber": "2",
+          "prompt": "Contact number: [2] ______ (cellphone)",
+          "answers": [
+            "077896245"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 3,
+          "sourceSlot": 3,
+          "sourceNumber": "3",
+          "sourceSlotNumber": "3",
+          "prompt": "Has a part-time job as a [3] ______",
+          "answers": [
+            "waiter"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 4,
+          "sourceSlot": 4,
+          "sourceNumber": "4",
+          "sourceSlotNumber": "4",
+          "prompt": "Hope to work in a high school as a [4] ______ coach",
+          "answers": [
+            "baseball"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 5,
+          "sourceSlot": 5,
+          "sourceNumber": "5",
+          "sourceSlotNumber": "5",
+          "prompt": "Other relevant work experience: worked at the [5] ______ as a lifeguard",
+          "answers": [
+            "beach"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 6,
+          "sourceSlot": 6,
+          "sourceNumber": "6",
+          "sourceSlotNumber": "6",
+          "prompt": "Other relevant skills: [6] ______",
+          "answers": [
+            "diving"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 7,
+          "sourceSlot": 7,
+          "sourceNumber": "7",
+          "sourceSlotNumber": "7",
+          "prompt": "Need a certificate: it expires in [7] ______",
+          "answers": [
+            "October"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 8,
+          "sourceSlot": 8,
+          "sourceNumber": "8",
+          "sourceSlotNumber": "8",
+          "prompt": "Preferred working time: [8] ______ mornings",
+          "answers": [
+            "Saturday"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 9,
+          "sourceSlot": 9,
+          "sourceNumber": "9",
+          "sourceSlotNumber": "9",
+          "prompt": "He can start to work at [9] ______ o’clock",
+          "answers": [
+            "6",
+            "six"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 10,
+          "sourceSlot": 10,
+          "sourceNumber": "10",
+          "sourceSlotNumber": "10",
+          "prompt": "Source of information: [10] ______",
+          "answers": [
+            "radio"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        }
+      ],
+      "id": "g1"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-1-part-1.mp3",
+    "durationSeconds": 485.982041,
+    "sizeBytes": 7776173,
+    "sha256": "9c5beb7510159999acf33463bad8bab4c59fcc301379ef30c6b8c91ae4c135cb",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 485.982041,
+  "types": [
+    "笔记填空题"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "dc0a5242-dd2e-5d08-8513-bdafd0d2b6a6",
+  "title": "九分达人听力7 · Test 5 · Part 1 · Employment Agency: Possible Jobs",
+  "titleCn": "九分达人听力7 · Test 5 · Part 1",
+  "subject": "listening",
+  "part": 1,
+  "duration": 591,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 5,
+    "part": 1
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    37,
+    38
+  ],
+  "sourcePrintedPages": [
+    27,
+    28
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part1_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 1–6\n\nComplete the notes below.\n\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+      "contextHtml": "<h3>Employment Agency: Possible Jobs</h3><h4>First Job</h4><ul><li>Job title: [1] ______</li><li>Type of magazine: weekly [2] ______ magazine</li><li>Hours per week: [3] ______ hours</li><li>Starting salary: £[4] ______ a month</li></ul><h4>Second Job</h4><ul><li>Job title: [5] ______</li><li>Hours per week: 45 hours</li><li>Starting salary: £7200 a month</li><li>Source of information: [6] ______</li></ul>",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 1,
+          "sourceNumber": "1",
+          "sourceSlotNumber": "1",
+          "prompt": "First job — Job title: [1] ______",
+          "answers": [
+            "reporter"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 2,
+          "sourceSlot": 2,
+          "sourceNumber": "2",
+          "sourceSlotNumber": "2",
+          "prompt": "First job — Type of magazine: weekly [2] ______ magazine",
+          "answers": [
+            "housing"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 3,
+          "sourceSlot": 3,
+          "sourceNumber": "3",
+          "sourceSlotNumber": "3",
+          "prompt": "First job — Hours per week: [3] ______ hours",
+          "answers": [
+            "40",
+            "forty"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 4,
+          "sourceSlot": 4,
+          "sourceNumber": "4",
+          "sourceSlotNumber": "4",
+          "prompt": "First job — Starting salary: £[4] ______ a month",
+          "answers": [
+            "7000"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 5,
+          "sourceSlot": 5,
+          "sourceNumber": "5",
+          "sourceSlotNumber": "5",
+          "prompt": "Second job — Job title: [5] ______",
+          "answers": [
+            "researcher"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 6,
+          "sourceSlot": 6,
+          "sourceNumber": "6",
+          "sourceSlotNumber": "6",
+          "prompt": "Second job — Source of information: [6] ______",
+          "answers": [
+            "website"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "matching",
+      "sourceType": "matching",
+      "label": "匹配题",
+      "instruction": "Questions 7–10\n\nWhat is the man’s attitude towards the position of writer in the following different fields?\n\nWrite the correct letter, A, B or C, next to Questions 7–10.",
+      "heading": "Fields",
+      "options": [
+        {
+          "value": "A",
+          "text": "very interested in"
+        },
+        {
+          "value": "B",
+          "text": "slightly interested in"
+        },
+        {
+          "value": "C",
+          "text": "not interested in"
+        }
+      ],
+      "questions": [
+        {
+          "id": 7,
+          "sourceSlot": 7,
+          "sourceNumber": "7",
+          "sourceSlotNumber": "7",
+          "prompt": "Sports",
+          "answers": [
+            "C"
+          ]
+        },
+        {
+          "id": 8,
+          "sourceSlot": 8,
+          "sourceNumber": "8",
+          "sourceSlotNumber": "8",
+          "prompt": "Entertainment",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "id": 9,
+          "sourceSlot": 9,
+          "sourceNumber": "9",
+          "sourceSlotNumber": "9",
+          "prompt": "Soap drama",
+          "answers": [
+            "A"
+          ]
+        },
+        {
+          "id": 10,
+          "sourceSlot": 10,
+          "sourceNumber": "10",
+          "sourceSlotNumber": "10",
+          "prompt": "Business Economy magazine",
+          "answers": [
+            "B"
+          ]
+        }
+      ],
+      "id": "g2"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-5-part-1.mp3",
+    "durationSeconds": 470.93551,
+    "sizeBytes": 7535429,
+    "sha256": "6c058574ba32b387038926a1348747f3da5a5bbf11951d91d9edeff526b3f807",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 470.93551,
+  "types": [
+    "笔记填空题",
+    "匹配题"
+  ]
+}

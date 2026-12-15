@@ -1,0 +1,177 @@
+{
+  "id": "4373c129-c2c0-57dd-96a5-cea637fc0d48",
+  "title": "九分达人听力7 · Test 4 · Part 1 · Student Accommodation",
+  "titleCn": "九分达人听力7 · Test 4 · Part 1",
+  "subject": "listening",
+  "part": 1,
+  "duration": 580,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 4,
+    "part": 1
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    31
+  ],
+  "sourcePrintedPages": [
+    21
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "table_fill",
+      "label": "表格填空题",
+      "instruction": "Questions 1–10\n\nComplete the table below.\n\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "heading": "Student Accommodation",
+      "contextHtml": "<table><thead><tr><th>Type</th><th>Cost</th><th>Contract</th></tr></thead><tbody><tr><td>College: Single room</td><td>Standard: £3276 per year<br>en suite: £[1] ______ per year<br>(meals are not included)</td><td>36 weeks<br>(Rooms are not available during the [2] ______)</td></tr><tr><td>[3] ______:<br>Room with a family</td><td>£150 per week — all inclusive</td><td>Arrangements are [4] ______</td></tr><tr><td>Private renting:<br>Room in a shared house or a [5] ______</td><td>From £275 to £490 per month<br>Additional costs (for this year)<ul><li>gas and electricity: approximately £[6] ______ per month</li><li>[7] ______: £9</li><li>[8] ______</li></ul></td><td>6 months<br>Need<ul><li>[9] ______</li><li>two [10] ______</li></ul></td></tr></tbody></table>",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 1,
+          "sourceNumber": "1",
+          "sourceSlotNumber": "1",
+          "prompt": "College single room — en suite: £[1] ______ per year",
+          "answers": [
+            "3834"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 2,
+          "sourceSlot": 2,
+          "sourceNumber": "2",
+          "sourceSlotNumber": "2",
+          "prompt": "College rooms are not available during the [2] ______",
+          "answers": [
+            "holidays",
+            "holiday"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 3,
+          "sourceSlot": 3,
+          "sourceNumber": "3",
+          "sourceSlotNumber": "3",
+          "prompt": "[3] ______: Room with a family",
+          "answers": [
+            "Home Welcome"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 4,
+          "sourceSlot": 4,
+          "sourceNumber": "4",
+          "sourceSlotNumber": "4",
+          "prompt": "Room with a family — Arrangements are [4] ______",
+          "answers": [
+            "flexible"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 5,
+          "sourceSlot": 5,
+          "sourceNumber": "5",
+          "sourceSlotNumber": "5",
+          "prompt": "Private renting — Room in a shared house or a [5] ______",
+          "answers": [
+            "studio"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 6,
+          "sourceSlot": 6,
+          "sourceNumber": "6",
+          "sourceSlotNumber": "6",
+          "prompt": "Gas and electricity: approximately £[6] ______ per month",
+          "answers": [
+            "48"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 7,
+          "sourceSlot": 7,
+          "sourceNumber": "7",
+          "sourceSlotNumber": "7",
+          "prompt": "Additional costs: [7] ______: £9",
+          "answers": [
+            "water"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 8,
+          "sourceSlot": 8,
+          "sourceNumber": "8",
+          "sourceSlotNumber": "8",
+          "prompt": "Additional costs: [8] ______",
+          "answers": [
+            "transportation"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 9,
+          "sourceSlot": 9,
+          "sourceNumber": "9",
+          "sourceSlotNumber": "9",
+          "prompt": "Private renting — Need [9] ______",
+          "answers": [
+            "deposit"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 10,
+          "sourceSlot": 10,
+          "sourceNumber": "10",
+          "sourceSlotNumber": "10",
+          "prompt": "Private renting — Need two [10] ______",
+          "answers": [
+            "references"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        }
+      ],
+      "id": "g1"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-4-part-1.mp3",
+    "durationSeconds": 459.572245,
+    "sizeBytes": 7353616,
+    "sha256": "29eddb7edce1fbebc98ab687431ea0e6edde67e76d0aab9712212a51259999c3",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 459.572245,
+  "types": [
+    "表格填空题"
+  ]
+}

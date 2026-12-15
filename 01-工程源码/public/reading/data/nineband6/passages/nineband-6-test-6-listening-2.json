@@ -1,0 +1,367 @@
+{
+  "id": "nineband-6-test-6-listening-2",
+  "title": "九分达人听力6 · Test 6 · Part 2 · An Introduction to a Tour to Southern Scotland",
+  "titleCn": "九分达人听力6 · Test 6 · Part 2",
+  "subject": "listening",
+  "part": 2,
+  "duration": 539,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 6,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 6,
+    "part": 2
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    54,
+    55
+  ],
+  "sourcePrintedPages": [
+    38,
+    39
+  ],
+  "sourceAnswerPage": 207,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t6p2.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 418.44,
+    "sizeBytes": 10056528,
+    "sha256": "92eb8e70208760a8bb5811bd3c2dd7db1ff3016258718a41b4a05dccd1d3feb8",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 418.44,
+  "types": [
+    "匹配题",
+    "多项选择题"
+  ],
+  "groups": [
+    {
+      "type": "matching",
+      "sourceType": "matching",
+      "label": "匹配题",
+      "instruction": "Questions 11–16\n\nWhat tourist attraction does each of the following locations have?\n\nChoose SIX answers from the box and write the correct letter, A–I, next to Questions 11–16.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "11",
+          "sourceSlot": 11,
+          "sourceSlotNumber": "11",
+          "prompt": "Sheepfoul",
+          "answers": [
+            "I"
+          ]
+        },
+        {
+          "id": 2,
+          "sourceNumber": "12",
+          "sourceSlot": 12,
+          "sourceSlotNumber": "12",
+          "prompt": "Brown Mare",
+          "answers": [
+            "H"
+          ]
+        },
+        {
+          "id": 3,
+          "sourceNumber": "13",
+          "sourceSlot": 13,
+          "sourceSlotNumber": "13",
+          "prompt": "Doris",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "id": 4,
+          "sourceNumber": "14",
+          "sourceSlot": 14,
+          "sourceSlotNumber": "14",
+          "prompt": "Lodge Estate",
+          "answers": [
+            "E"
+          ]
+        },
+        {
+          "id": 5,
+          "sourceNumber": "15",
+          "sourceSlot": 15,
+          "sourceSlotNumber": "15",
+          "prompt": "Aurden",
+          "answers": [
+            "D"
+          ]
+        },
+        {
+          "id": 6,
+          "sourceNumber": "16",
+          "sourceSlot": 16,
+          "sourceSlotNumber": "16",
+          "prompt": "Eastlake",
+          "answers": [
+            "F"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "farming life in the past"
+        },
+        {
+          "value": "B",
+          "text": "nature reserve"
+        },
+        {
+          "value": "C",
+          "text": "canoes"
+        },
+        {
+          "value": "D",
+          "text": "old ruins"
+        },
+        {
+          "value": "E",
+          "text": "newly born deer"
+        },
+        {
+          "value": "F",
+          "text": "birds"
+        },
+        {
+          "value": "G",
+          "text": "waterfalls"
+        },
+        {
+          "value": "H",
+          "text": "wild flowers"
+        },
+        {
+          "value": "I",
+          "text": "hills"
+        }
+      ],
+      "heading": "Tourist Attractions · Locations",
+      "id": "g1"
+    },
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多项选择题",
+      "instruction": "Questions 17–18\n\nChoose TWO letters, A–E.",
+      "questions": [
+        {
+          "id": 7,
+          "sourceNumber": "17",
+          "sourceSlot": 17,
+          "sourceSlotNumber": "17",
+          "prompt": "Which TWO types of accommodation are available on a weekly basis?",
+          "answers": [
+            "B",
+            "D"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "lighthouse"
+            },
+            {
+              "value": "B",
+              "text": "hostel"
+            },
+            {
+              "value": "C",
+              "text": "castles"
+            },
+            {
+              "value": "D",
+              "text": "cottages"
+            },
+            {
+              "value": "E",
+              "text": "bed and breakfast"
+            }
+          ],
+          "setId": "jfd6-t6-p2-q17-18",
+          "blockId": "jfd6-t6-p2-q17-18"
+        },
+        {
+          "id": 8,
+          "sourceNumber": "18",
+          "sourceSlot": 18,
+          "sourceSlotNumber": "18",
+          "prompt": "Which TWO types of accommodation are available on a weekly basis?",
+          "answers": [
+            "B",
+            "D"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "lighthouse"
+            },
+            {
+              "value": "B",
+              "text": "hostel"
+            },
+            {
+              "value": "C",
+              "text": "castles"
+            },
+            {
+              "value": "D",
+              "text": "cottages"
+            },
+            {
+              "value": "E",
+              "text": "bed and breakfast"
+            }
+          ],
+          "setId": "jfd6-t6-p2-q17-18",
+          "blockId": "jfd6-t6-p2-q17-18"
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "lighthouse"
+        },
+        {
+          "value": "B",
+          "text": "hostel"
+        },
+        {
+          "value": "C",
+          "text": "castles"
+        },
+        {
+          "value": "D",
+          "text": "cottages"
+        },
+        {
+          "value": "E",
+          "text": "bed and breakfast"
+        }
+      ],
+      "id": "g2"
+    },
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多项选择题",
+      "instruction": "Questions 19–20\n\nChoose TWO letters, A–E.",
+      "questions": [
+        {
+          "id": 9,
+          "sourceNumber": "19",
+          "sourceSlot": 19,
+          "sourceSlotNumber": "19",
+          "prompt": "Which TWO benefits can all the members get?",
+          "answers": [
+            "B",
+            "D"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "free entry to some castles"
+            },
+            {
+              "value": "B",
+              "text": "subscription of Scottish magazines"
+            },
+            {
+              "value": "C",
+              "text": "discount of apartment rent"
+            },
+            {
+              "value": "D",
+              "text": "free visitor guide"
+            },
+            {
+              "value": "E",
+              "text": "free parking"
+            }
+          ],
+          "setId": "jfd6-t6-p2-q19-20",
+          "blockId": "jfd6-t6-p2-q19-20"
+        },
+        {
+          "id": 10,
+          "sourceNumber": "20",
+          "sourceSlot": 20,
+          "sourceSlotNumber": "20",
+          "prompt": "Which TWO benefits can all the members get?",
+          "answers": [
+            "B",
+            "D"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "free entry to some castles"
+            },
+            {
+              "value": "B",
+              "text": "subscription of Scottish magazines"
+            },
+            {
+              "value": "C",
+              "text": "discount of apartment rent"
+            },
+            {
+              "value": "D",
+              "text": "free visitor guide"
+            },
+            {
+              "value": "E",
+              "text": "free parking"
+            }
+          ],
+          "setId": "jfd6-t6-p2-q19-20",
+          "blockId": "jfd6-t6-p2-q19-20"
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "free entry to some castles"
+        },
+        {
+          "value": "B",
+          "text": "subscription of Scottish magazines"
+        },
+        {
+          "value": "C",
+          "text": "discount of apartment rent"
+        },
+        {
+          "value": "D",
+          "text": "free visitor guide"
+        },
+        {
+          "value": "E",
+          "text": "free parking"
+        }
+      ],
+      "id": "g3"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t6p2-01.webp\" alt=\"Test 6 Part 2 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t6p2-02.webp\" alt=\"Test 6 Part 2 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t6p2-03.webp\" alt=\"Test 6 Part 2 英文听力原文，第 3 页\"></p>",
+  "sourceTranscriptPages": [
+    184,
+    185,
+    186
+  ]
+}

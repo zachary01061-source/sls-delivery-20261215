@@ -1,0 +1,213 @@
+{
+  "id": "054b4be8-7d0d-5d57-96b8-ce0a86c13b76",
+  "title": "九分达人听力7 · Test 3 · Part 2 · Spring Festival",
+  "titleCn": "九分达人听力7 · Test 3 · Part 2",
+  "subject": "listening",
+  "part": 2,
+  "duration": 542,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 3,
+    "part": 2
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    25,
+    26
+  ],
+  "sourcePrintedPages": [
+    14,
+    15
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "table_fill",
+      "label": "表格填空题",
+      "instruction": "Questions 11–18\n\nComplete the table below.\n\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "heading": "Spring Festival",
+      "contextHtml": "<table><thead><tr><th>Event</th><th>Location</th><th>Date and Time</th><th>Other Information</th></tr></thead><tbody><tr><td>Firework display</td><td>Near the [11] ______</td><td>4 September 9 p.m.</td><td>Pack a [12] ______ and blanket</td></tr><tr><td>Display of [13] ______</td><td>Central Park</td><td>daily</td><td>Buses run from the town centre every [14] ______ minutes</td></tr><tr><td>The [15] ______ Show</td><td>Exhibition Centre</td><td>10–15 September 9 a.m.–10 p.m.</td><td></td></tr><tr><td>“Grow Your Imagination”</td><td>in the [16] ______</td><td>11–19 September</td><td></td></tr><tr><td>“Swing in Spring”</td><td>in the [17] ______</td><td>17 &amp; 18 September</td><td>Saturday matinee performance at [18] ______</td></tr></tbody></table>",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 11,
+          "sourceNumber": "11",
+          "sourceSlotNumber": "11",
+          "prompt": "Firework display — Location: near the [11] ______",
+          "answers": [
+            "lake"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 2,
+          "sourceSlot": 12,
+          "sourceNumber": "12",
+          "sourceSlotNumber": "12",
+          "prompt": "Firework display — Pack a [12] ______ and blanket",
+          "answers": [
+            "picnic"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 3,
+          "sourceSlot": 13,
+          "sourceNumber": "13",
+          "sourceSlotNumber": "13",
+          "prompt": "Display of [13] ______",
+          "answers": [
+            "flowers"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 4,
+          "sourceSlot": 14,
+          "sourceNumber": "14",
+          "sourceSlotNumber": "14",
+          "prompt": "Buses run from the town centre every [14] ______ minutes",
+          "answers": [
+            "20"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 5,
+          "sourceSlot": 15,
+          "sourceNumber": "15",
+          "sourceSlotNumber": "15",
+          "prompt": "The [15] ______ Show",
+          "answers": [
+            "Motor"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 6,
+          "sourceSlot": 16,
+          "sourceNumber": "16",
+          "sourceSlotNumber": "16",
+          "prompt": "“Grow Your Imagination” — in the [16] ______",
+          "answers": [
+            "art gallery"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 7,
+          "sourceSlot": 17,
+          "sourceNumber": "17",
+          "sourceSlotNumber": "17",
+          "prompt": "“Swing in Spring” — in the [17] ______",
+          "answers": [
+            "concert hall"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        },
+        {
+          "id": 8,
+          "sourceSlot": 18,
+          "sourceNumber": "18",
+          "sourceSlotNumber": "18",
+          "prompt": "“Swing in Spring” — Saturday matinee performance at [18] ______",
+          "answers": [
+            "2.30",
+            "2:30"
+          ],
+          "maxWords": 2,
+          "allowNumber": true
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单选题",
+      "instruction": "Questions 19–20\n\nChoose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "id": 9,
+          "sourceSlot": 19,
+          "sourceNumber": "19",
+          "sourceSlotNumber": "19",
+          "prompt": "In the Spring Festival competition, you can win",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "a family pass to “Balloons Down Under”."
+            },
+            {
+              "value": "B",
+              "text": "a cheque for $200."
+            },
+            {
+              "value": "C",
+              "text": "a flight in a hot air balloon."
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "sourceSlot": 20,
+          "sourceNumber": "20",
+          "sourceSlotNumber": "20",
+          "prompt": "You can get an entry form for the competition from",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "the radio station."
+            },
+            {
+              "value": "B",
+              "text": "the newspaper."
+            },
+            {
+              "value": "C",
+              "text": "the festival’s website."
+            }
+          ]
+        }
+      ],
+      "id": "g2"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-3-part-2.mp3",
+    "durationSeconds": 421.146122,
+    "sizeBytes": 6738798,
+    "sha256": "e3693d12dfbfa71486c271b17ecac92f35a04dd1d7b451b24ea4c4b75ce32ad2",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 421.146122,
+  "types": [
+    "表格填空题",
+    "单选题"
+  ]
+}

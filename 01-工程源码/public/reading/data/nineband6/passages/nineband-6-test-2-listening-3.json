@@ -1,0 +1,355 @@
+{
+  "id": "nineband-6-test-2-listening-3",
+  "title": "九分达人听力6 · Test 2 · Part 3 · Discussion of Student Assignment",
+  "titleCn": "九分达人听力6 · Test 2 · Part 3",
+  "subject": "listening",
+  "part": 3,
+  "duration": 526,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 2,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 2,
+    "part": 3
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    28,
+    29
+  ],
+  "sourcePrintedPages": [
+    12,
+    13
+  ],
+  "sourceAnswerPage": 203,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t2p3.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 405.282833,
+    "sizeBytes": 9739286,
+    "sha256": "f612940ef1fa4917e993f5c7e11f66054eea1715ef0bb6829eada8d59bbe123f",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 405.282833,
+  "types": [
+    "笔记填空题",
+    "简答题",
+    "多项选择题"
+  ],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "text",
+      "label": "笔记填空题",
+      "instruction": "Questions 21–22\n\nComplete the notes below.\n\nWrite ONE WORD ONLY for each answer.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "21",
+          "sourceSlot": 21,
+          "sourceSlotNumber": "21",
+          "prompt": "check accuracy of the [21] ______ in the last section",
+          "answers": [
+            "references"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 2,
+          "sourceNumber": "22",
+          "sourceSlot": 22,
+          "sourceSlotNumber": "22",
+          "prompt": "give more [22] ______",
+          "answers": [
+            "examples"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        }
+      ],
+      "contextHtml": "<h3>Assignment Feedback</h3><h4>Things that need to be done</h4><p>hand in book reports with the next assignment</p><p>check accuracy of the [21] ______ in the last section</p><p>give more [22] ______</p><p>expand ideas to improve the grade</p>",
+      "id": "g1"
+    },
+    {
+      "type": "text",
+      "sourceType": "short_answer",
+      "label": "简答题",
+      "instruction": "Questions 23–27\n\nAnswer the questions below.\n\nWrite NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+      "questions": [
+        {
+          "id": 3,
+          "sourceNumber": "23",
+          "sourceSlot": 23,
+          "sourceSlotNumber": "23",
+          "prompt": "When will Karen give her presentation? [23] ______",
+          "answers": [
+            "next seminar"
+          ],
+          "maxWords": 3,
+          "allowNumber": true
+        },
+        {
+          "id": 4,
+          "sourceNumber": "24",
+          "sourceSlot": 24,
+          "sourceSlotNumber": "24",
+          "prompt": "What must she do during the presentation? [24] ______",
+          "answers": [
+            "explain the experiment",
+            "explain experiment"
+          ],
+          "maxWords": 3,
+          "allowNumber": true
+        },
+        {
+          "id": 5,
+          "sourceNumber": "25",
+          "sourceSlot": 25,
+          "sourceSlotNumber": "25",
+          "prompt": "By which date does she have to submit an abstract? [25] ______",
+          "answers": [
+            "26 November",
+            "26th November",
+            "November 26",
+            "November 26th"
+          ],
+          "maxWords": 3,
+          "allowNumber": true
+        },
+        {
+          "id": 6,
+          "sourceNumber": "26",
+          "sourceSlot": 26,
+          "sourceSlotNumber": "26",
+          "prompt": "Where will the presentation take place? [26] ______",
+          "answers": [
+            "the chemistry lab",
+            "chemistry lab"
+          ],
+          "maxWords": 3,
+          "allowNumber": true
+        },
+        {
+          "id": 7,
+          "sourceNumber": "27",
+          "sourceSlot": 27,
+          "sourceSlotNumber": "27",
+          "prompt": "Who will grade her presentation? [27] ______",
+          "answers": [
+            "the professor",
+            "professor"
+          ],
+          "maxWords": 3,
+          "allowNumber": true
+        }
+      ],
+      "contextHtml": "<p>When will Karen give her presentation? [23] ______</p><p>What must she do during the presentation? [24] ______</p><p>By which date does she have to submit an abstract? [25] ______</p><p>Where will the presentation take place? [26] ______</p><p>Who will grade her presentation? [27] ______</p>",
+      "id": "g2"
+    },
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多项选择题",
+      "instruction": "Questions 28–30\n\nChoose THREE letters, A–H.",
+      "questions": [
+        {
+          "id": 8,
+          "sourceNumber": "28",
+          "sourceSlot": 28,
+          "sourceSlotNumber": "28",
+          "prompt": "Which THREE modules will Karen study next year?",
+          "answers": [
+            "A",
+            "C",
+            "F"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "Communication Skills"
+            },
+            {
+              "value": "B",
+              "text": "Data Collection"
+            },
+            {
+              "value": "C",
+              "text": "Discourse Analysis"
+            },
+            {
+              "value": "D",
+              "text": "Language and Society"
+            },
+            {
+              "value": "E",
+              "text": "Phonology"
+            },
+            {
+              "value": "F",
+              "text": "Psycholinguistics"
+            },
+            {
+              "value": "G",
+              "text": "Research Methodology"
+            },
+            {
+              "value": "H",
+              "text": "Social Interaction"
+            }
+          ],
+          "setId": "jfd6-t2-p3-q28-30",
+          "blockId": "jfd6-t2-p3-q28-30"
+        },
+        {
+          "id": 9,
+          "sourceNumber": "29",
+          "sourceSlot": 29,
+          "sourceSlotNumber": "29",
+          "prompt": "Which THREE modules will Karen study next year?",
+          "answers": [
+            "A",
+            "C",
+            "F"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "Communication Skills"
+            },
+            {
+              "value": "B",
+              "text": "Data Collection"
+            },
+            {
+              "value": "C",
+              "text": "Discourse Analysis"
+            },
+            {
+              "value": "D",
+              "text": "Language and Society"
+            },
+            {
+              "value": "E",
+              "text": "Phonology"
+            },
+            {
+              "value": "F",
+              "text": "Psycholinguistics"
+            },
+            {
+              "value": "G",
+              "text": "Research Methodology"
+            },
+            {
+              "value": "H",
+              "text": "Social Interaction"
+            }
+          ],
+          "setId": "jfd6-t2-p3-q28-30",
+          "blockId": "jfd6-t2-p3-q28-30"
+        },
+        {
+          "id": 10,
+          "sourceNumber": "30",
+          "sourceSlot": 30,
+          "sourceSlotNumber": "30",
+          "prompt": "Which THREE modules will Karen study next year?",
+          "answers": [
+            "A",
+            "C",
+            "F"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "Communication Skills"
+            },
+            {
+              "value": "B",
+              "text": "Data Collection"
+            },
+            {
+              "value": "C",
+              "text": "Discourse Analysis"
+            },
+            {
+              "value": "D",
+              "text": "Language and Society"
+            },
+            {
+              "value": "E",
+              "text": "Phonology"
+            },
+            {
+              "value": "F",
+              "text": "Psycholinguistics"
+            },
+            {
+              "value": "G",
+              "text": "Research Methodology"
+            },
+            {
+              "value": "H",
+              "text": "Social Interaction"
+            }
+          ],
+          "setId": "jfd6-t2-p3-q28-30",
+          "blockId": "jfd6-t2-p3-q28-30"
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "Communication Skills"
+        },
+        {
+          "value": "B",
+          "text": "Data Collection"
+        },
+        {
+          "value": "C",
+          "text": "Discourse Analysis"
+        },
+        {
+          "value": "D",
+          "text": "Language and Society"
+        },
+        {
+          "value": "E",
+          "text": "Phonology"
+        },
+        {
+          "value": "F",
+          "text": "Psycholinguistics"
+        },
+        {
+          "value": "G",
+          "text": "Research Methodology"
+        },
+        {
+          "value": "H",
+          "text": "Social Interaction"
+        }
+      ],
+      "id": "g3"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t2p3-01.webp\" alt=\"Test 2 Part 3 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t2p3-02.webp\" alt=\"Test 2 Part 3 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t2p3-03.webp\" alt=\"Test 2 Part 3 英文听力原文，第 3 页\"></p>",
+  "sourceTranscriptPages": [
+    94,
+    95,
+    96
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": "nineband-6-test-5-listening-4",
+  "title": "九分达人听力6 · Test 5 · Part 4 · Cube Houses in Rotterdam",
+  "titleCn": "九分达人听力6 · Test 5 · Part 4",
+  "subject": "listening",
+  "part": 4,
+  "duration": 615,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 5,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 5,
+    "part": 4
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    51
+  ],
+  "sourcePrintedPages": [
+    35
+  ],
+  "sourceAnswerPage": 206,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t5p4.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 494.232,
+    "sizeBytes": 11873018,
+    "sha256": "94aa6f724cfc1653aa782f8a7b84b842d56363cfd3d14458367563f97db7730f",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 494.232,
+  "types": [
+    "笔记填空题"
+  ],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part4_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 31–40\n\nComplete the notes below.\n\nWrite ONE WORD ONLY for each answer.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "31",
+          "sourceSlot": 31,
+          "sourceSlotNumber": "31",
+          "prompt": "Altogether, the Cube Houses can function as a [31] ______.",
+          "answers": [
+            "village"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 2,
+          "sourceNumber": "32",
+          "sourceSlot": 32,
+          "sourceSlotNumber": "32",
+          "prompt": "Each cube building is in the shape of a [32] ______.",
+          "answers": [
+            "tree"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 3,
+          "sourceNumber": "33",
+          "sourceSlot": 33,
+          "sourceSlotNumber": "33",
+          "prompt": "The Cube Houses sit on top of a [33] ______ for pedestrians to the central city.",
+          "answers": [
+            "bridge"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 4,
+          "sourceNumber": "34",
+          "sourceSlot": 34,
+          "sourceSlotNumber": "34",
+          "prompt": "During construction, the work was temporarily discontinued because the designer faced the problem of [34] ______.",
+          "answers": [
+            "finance"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 5,
+          "sourceNumber": "35",
+          "sourceSlot": 35,
+          "sourceSlotNumber": "35",
+          "prompt": "Underneath the houses, there are three pillars made of [35] ______.",
+          "answers": [
+            "concrete"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceNumber": "36",
+          "sourceSlot": 36,
+          "sourceSlotNumber": "36",
+          "prompt": "A new building is situated between a warehouse and a [36] ______ of architecture.",
+          "answers": [
+            "school"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceNumber": "37",
+          "sourceSlot": 37,
+          "sourceSlotNumber": "37",
+          "prompt": "Both the lower level and the top level of each house are in the shape of a [37] ______.",
+          "answers": [
+            "triangle"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 8,
+          "sourceNumber": "38",
+          "sourceSlot": 38,
+          "sourceSlotNumber": "38",
+          "prompt": "The top floor is sometimes used as a small [38] ______.",
+          "answers": [
+            "garden"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 9,
+          "sourceNumber": "39",
+          "sourceSlot": 39,
+          "sourceSlotNumber": "39",
+          "prompt": "There is a nearby market [39] ______ across the square from the Cube Houses.",
+          "answers": [
+            "hall"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 10,
+          "sourceNumber": "40",
+          "sourceSlot": 40,
+          "sourceSlotNumber": "40",
+          "prompt": "For guests, two advantages of the house are its convenient [40] ______ and reasonable price.",
+          "answers": [
+            "location"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        }
+      ],
+      "contextHtml": "<h3>Cube Houses</h3><h4>Background Information</h4><p>After World War II, local urban planners wanted to redevelop and revive the city.</p><p>Altogether, the Cube Houses can function as a [31] ______.</p><p>Each cube building is in the shape of a [32] ______.</p><p>The Cube Houses sit on top of a [33] ______ for pedestrians to the central city.</p><p>During construction, the work was temporarily discontinued because the designer faced the problem of [34] ______.</p><h4>Design Features of the Cube Houses</h4><p>Underneath the houses, there are three pillars made of [35] ______.</p><p>A new building is situated between a warehouse and a [36] ______ of architecture.</p><p>It is a three-storey building:</p><p>The ground floor is an entrance.</p><p>Both the lower level and the top level of each house are in the shape of a [37] ______.</p><p>The first floor has a living room and an open kitchen.</p><p>The medium level has a bathroom and two bedrooms.</p><p>The top floor is sometimes used as a small [38] ______.</p><h4>Living in the Cube Houses</h4><p>There is a nearby market [39] ______ across the square from the Cube Houses.</p><p>For guests, two advantages of the house are its convenient [40] ______ and reasonable price.</p>",
+      "id": "g1"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t5p4-01.webp\" alt=\"Test 5 Part 4 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t5p4-02.webp\" alt=\"Test 5 Part 4 英文听力原文，第 2 页\"></p>",
+  "sourceTranscriptPages": [
+    172,
+    173
+  ]
+}

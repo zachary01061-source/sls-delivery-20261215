@@ -1,0 +1,267 @@
+{
+  "id": "f4de4a2a-0258-582c-95ea-ba2a8c47e4cd",
+  "title": "九分达人听力7 · Test 1 · Part 3 · Presentation on Volcanoes",
+  "titleCn": "九分达人听力7 · Test 1 · Part 3",
+  "subject": "listening",
+  "part": 3,
+  "duration": 638,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 1,
+    "part": 3
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    15,
+    16
+  ],
+  "sourcePrintedPages": [
+    4,
+    5
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "matching",
+      "sourceType": "matching",
+      "label": "匹配题",
+      "instruction": "Questions 21–25\n\nWhat did the students say about each of the following volcanoes for their presentation?\n\nChoose FIVE answers from the box and write the correct letter, A–G, next to Questions 21–25.",
+      "heading": "Type of volcanoes",
+      "options": [
+        {
+          "value": "A",
+          "text": "need more photos to support"
+        },
+        {
+          "value": "B",
+          "text": "repeat other people’s studies"
+        },
+        {
+          "value": "C",
+          "text": "inaccurate information"
+        },
+        {
+          "value": "D",
+          "text": "need first-hand material"
+        },
+        {
+          "value": "E",
+          "text": "need more details"
+        },
+        {
+          "value": "F",
+          "text": "no need to talk about it"
+        },
+        {
+          "value": "G",
+          "text": "check again"
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 21,
+          "sourceNumber": "21",
+          "sourceSlotNumber": "21",
+          "prompt": "shield volcanoes",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "id": 2,
+          "sourceSlot": 22,
+          "sourceNumber": "22",
+          "sourceSlotNumber": "22",
+          "prompt": "stratovolcanoes",
+          "answers": [
+            "E"
+          ]
+        },
+        {
+          "id": 3,
+          "sourceSlot": 23,
+          "sourceNumber": "23",
+          "sourceSlotNumber": "23",
+          "prompt": "rhyolite caldera complexes",
+          "answers": [
+            "C"
+          ]
+        },
+        {
+          "id": 4,
+          "sourceSlot": 24,
+          "sourceNumber": "24",
+          "sourceSlotNumber": "24",
+          "prompt": "monogenetic fields",
+          "answers": [
+            "G"
+          ]
+        },
+        {
+          "id": 5,
+          "sourceSlot": 25,
+          "sourceNumber": "25",
+          "sourceSlotNumber": "25",
+          "prompt": "cinder cones",
+          "answers": [
+            "F"
+          ]
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单选题",
+      "instruction": "Questions 26–30\n\nChoose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "id": 6,
+          "sourceSlot": 26,
+          "sourceNumber": "26",
+          "sourceSlotNumber": "26",
+          "prompt": "In Erica’s view, what is wrong with Ian’s last presentation?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "He did not read loud enough."
+            },
+            {
+              "value": "B",
+              "text": "He did not understand the main reason."
+            },
+            {
+              "value": "C",
+              "text": "He did not provide enough evidence."
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "sourceSlot": 27,
+          "sourceNumber": "27",
+          "sourceSlotNumber": "27",
+          "prompt": "What materials do the students agree to add to their presentation?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "a complete documentary"
+            },
+            {
+              "value": "B",
+              "text": "photographs included in the handouts"
+            },
+            {
+              "value": "C",
+              "text": "Internet video clips"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "sourceSlot": 28,
+          "sourceNumber": "28",
+          "sourceSlotNumber": "28",
+          "prompt": "By using extinct and dormant volcanoes, the students try to",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "distinguish between scientific and popular terms."
+            },
+            {
+              "value": "B",
+              "text": "distinguish between two different types of volcanoes."
+            },
+            {
+              "value": "C",
+              "text": "distinguish whether an eruption is about to happen."
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "sourceSlot": 29,
+          "sourceNumber": "29",
+          "sourceSlotNumber": "29",
+          "prompt": "What did the professor say about Erica’s last presentation?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "She carried out an in-depth discussion with other students."
+            },
+            {
+              "value": "B",
+              "text": "She did not provide sufficient data."
+            },
+            {
+              "value": "C",
+              "text": "She did not fully develop a personal point."
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "sourceSlot": 30,
+          "sourceNumber": "30",
+          "sourceSlotNumber": "30",
+          "prompt": "The students both agree that volcanoes",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "haven’t caused disastrous outcomes."
+            },
+            {
+              "value": "B",
+              "text": "cannot help to reshape the landscape."
+            },
+            {
+              "value": "C",
+              "text": "are not fully recognised for their values."
+            }
+          ]
+        }
+      ],
+      "id": "g2"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-1-part-3.mp3",
+    "durationSeconds": 517.929796,
+    "sizeBytes": 8287337,
+    "sha256": "7b40a351e80148df7d3df53cd3919816a49e588c183289ee0711f0cf9a2bc4e0",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 517.929796,
+  "types": [
+    "匹配题",
+    "单选题"
+  ]
+}

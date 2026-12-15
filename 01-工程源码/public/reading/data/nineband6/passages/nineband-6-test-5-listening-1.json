@@ -1,0 +1,200 @@
+{
+  "id": "nineband-6-test-5-listening-1",
+  "title": "九分达人听力6 · Test 5 · Part 1 · Enquiring About the Sports Photography Course",
+  "titleCn": "九分达人听力6 · Test 5 · Part 1",
+  "subject": "listening",
+  "part": 1,
+  "duration": 536,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 5,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 5,
+    "part": 1
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    45,
+    46
+  ],
+  "sourcePrintedPages": [
+    29,
+    30
+  ],
+  "sourceAnswerPage": 206,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t5p1.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 415.664,
+    "sizeBytes": 9987636,
+    "sha256": "93d653aafe6de0e7052e62c8069810d2056a2efbe60a75d0bcb9b5e5adaf15c7",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 415.664,
+  "types": [
+    "笔记填空题",
+    "表格填空题"
+  ],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part1_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 1–6\n\nComplete the notes below.\n\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "1",
+          "sourceSlot": 1,
+          "sourceSlotNumber": "1",
+          "prompt": "The level of the selected course: suitable for [1] ______",
+          "answers": [
+            "beginners"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 2,
+          "sourceNumber": "2",
+          "sourceSlot": 2,
+          "sourceSlotNumber": "2",
+          "prompt": "How to register: no need for an [2] ______",
+          "answers": [
+            "interview"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 3,
+          "sourceNumber": "3",
+          "sourceSlot": 3,
+          "sourceSlotNumber": "3",
+          "prompt": "Cost: $[3] ______",
+          "answers": [
+            "38"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 4,
+          "sourceNumber": "4",
+          "sourceSlot": 4,
+          "sourceSlotNumber": "4",
+          "prompt": "Date available: next course, beginning [4] ______",
+          "answers": [
+            "April 17",
+            "April 17th",
+            "17 April",
+            "17th April"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 5,
+          "sourceNumber": "5",
+          "sourceSlot": 5,
+          "sourceSlotNumber": "5",
+          "prompt": "Telephone number: [5] ______",
+          "answers": [
+            "0713 9587 302",
+            "07139587302"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 6,
+          "sourceNumber": "6",
+          "sourceSlot": 6,
+          "sourceSlotNumber": "6",
+          "prompt": "Requirement: bring two photos of different [6] ______",
+          "answers": [
+            "weather"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        }
+      ],
+      "contextHtml": "<h3>Sports Photography Course Registration</h3><p>Caller’s name: Chris Johnson</p><p>The level of the selected course: suitable for [1] ______</p><p>How to register: no need for an [2] ______</p><p>Cost: $[3] ______</p><p>Date available: next course, beginning [4] ______</p><p>Telephone number: [5] ______</p><p>Requirement: bring two photos of different [6] ______</p>",
+      "id": "g1"
+    },
+    {
+      "type": "text",
+      "sourceType": "table_fill",
+      "label": "表格填空题",
+      "instruction": "Questions 7–10\n\nComplete the table below.\n\nWrite ONE WORD ONLY for each answer.",
+      "questions": [
+        {
+          "id": 7,
+          "sourceNumber": "7",
+          "sourceSlot": 7,
+          "sourceSlotNumber": "7",
+          "prompt": "Saturday · Introduction by the instructor; How to choose the appropriate [7] ______",
+          "answers": [
+            "equipment"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 8,
+          "sourceNumber": "8",
+          "sourceSlot": 8,
+          "sourceSlotNumber": "8",
+          "prompt": "Saturday · Discuss the [8] ______ to take photos",
+          "answers": [
+            "position"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 9,
+          "sourceNumber": "9",
+          "sourceSlot": 9,
+          "sourceSlotNumber": "9",
+          "prompt": "Sunday · Workshop of how to [9] ______ pictures; Advice on how to [10] ______ pictures",
+          "answers": [
+            "edit"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 10,
+          "sourceNumber": "10",
+          "sourceSlot": 10,
+          "sourceSlotNumber": "10",
+          "prompt": "Sunday · Workshop of how to [9] ______ pictures; Advice on how to [10] ______ pictures",
+          "answers": [
+            "sell"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        }
+      ],
+      "contextHtml": "<h3>Curriculum</h3><table><tbody><tr><th>Day</th><th>Time</th><th>Curriculum</th></tr><tr><td>Saturday</td><td>Morning</td><td>Introduction by the instructor; How to choose the appropriate [7] ______</td></tr><tr><td>Saturday</td><td>Afternoon</td><td>Discuss the [8] ______ to take photos</td></tr><tr><td>Sunday</td><td></td><td>Workshop of how to [9] ______ pictures; Advice on how to [10] ______ pictures</td></tr></tbody></table>",
+      "id": "g2"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t5p1-01.webp\" alt=\"Test 5 Part 1 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t5p1-02.webp\" alt=\"Test 5 Part 1 英文听力原文，第 2 页\"></p>",
+  "sourceTranscriptPages": [
+    155,
+    156
+  ]
+}

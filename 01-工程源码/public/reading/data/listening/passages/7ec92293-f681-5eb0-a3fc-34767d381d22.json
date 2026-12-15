@@ -1,0 +1,175 @@
+{
+  "id": "7ec92293-f681-5eb0-a3fc-34767d381d22",
+  "title": "九分达人听力7 · Test 3 · Part 1 · Enquiries on Hot Air Balloon Trip",
+  "titleCn": "九分达人听力7 · Test 3 · Part 1",
+  "subject": "listening",
+  "part": 1,
+  "duration": 595,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 3,
+    "part": 1
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    24
+  ],
+  "sourcePrintedPages": [
+    13
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part1_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 1–10\n\nComplete the notes below.\n\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+      "contextHtml": "<h3>Enquiries on Hot Air Balloon Trip</h3><h4></h4><ul><li>The lowest price: £[1] ______ per person</li><li>Each participant will be given a free [2] ______ at the end of the flight</li><li>The exact date can only be booked [3] ______</li><li>The balloon can fly a maximum height of [4] ______ metres</li><li>There are no flights at [5] ______</li><li>The best time of year to go is in [6] ______</li><li>Flights may be cancelled because of bad weather, e.g., [7] ______</li><li>It is advised to wear a jacket and a [8] ______</li><li>There is no [9] ______ restriction for adults</li><li>Participants must be able to [10] ______ throughout the flight</li></ul>",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 1,
+          "sourceNumber": "1",
+          "sourceSlotNumber": "1",
+          "prompt": "The lowest price: £[1] ______ per person",
+          "answers": [
+            "125"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 2,
+          "sourceSlot": 2,
+          "sourceNumber": "2",
+          "sourceSlotNumber": "2",
+          "prompt": "Each participant will be given a free [2] ______ at the end of the flight",
+          "answers": [
+            "certificate"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 3,
+          "sourceSlot": 3,
+          "sourceNumber": "3",
+          "sourceSlotNumber": "3",
+          "prompt": "The exact date can only be booked [3] ______",
+          "answers": [
+            "online"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 4,
+          "sourceSlot": 4,
+          "sourceNumber": "4",
+          "sourceSlotNumber": "4",
+          "prompt": "The balloon can fly a maximum height of [4] ______ metres",
+          "answers": [
+            "1800"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 5,
+          "sourceSlot": 5,
+          "sourceNumber": "5",
+          "sourceSlotNumber": "5",
+          "prompt": "There are no flights at [5] ______",
+          "answers": [
+            "night"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 6,
+          "sourceSlot": 6,
+          "sourceNumber": "6",
+          "sourceSlotNumber": "6",
+          "prompt": "The best time of year to go is in [6] ______",
+          "answers": [
+            "autumn"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 7,
+          "sourceSlot": 7,
+          "sourceNumber": "7",
+          "sourceSlotNumber": "7",
+          "prompt": "Flights may be cancelled because of bad weather, e.g., [7] ______",
+          "answers": [
+            "thunderstorm"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 8,
+          "sourceSlot": 8,
+          "sourceNumber": "8",
+          "sourceSlotNumber": "8",
+          "prompt": "It is advised to wear a jacket and a [8] ______",
+          "answers": [
+            "helmet"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 9,
+          "sourceSlot": 9,
+          "sourceNumber": "9",
+          "sourceSlotNumber": "9",
+          "prompt": "There is no [9] ______ restriction for adults",
+          "answers": [
+            "age"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        },
+        {
+          "id": 10,
+          "sourceSlot": 10,
+          "sourceNumber": "10",
+          "sourceSlotNumber": "10",
+          "prompt": "Participants must be able to [10] ______ throughout the flight",
+          "answers": [
+            "stand"
+          ],
+          "maxWords": 1,
+          "allowNumber": true
+        }
+      ],
+      "id": "g1"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-3-part-1.mp3",
+    "durationSeconds": 474.618776,
+    "sizeBytes": 7594361,
+    "sha256": "27704000bcd4a37bcde6dc53ee6a36ab2bbac52a0f1af4e26b3a7081b7fbf407",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 474.618776,
+  "types": [
+    "笔记填空题"
+  ]
+}

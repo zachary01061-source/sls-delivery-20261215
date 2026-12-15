@@ -1,0 +1,431 @@
+{
+  "id": "665a9e6f-8762-5b15-9b63-06159cf5889f",
+  "title": "九分达人听力7 · Test 3 · Part 3 · A Survey on Students Specialising in Music",
+  "titleCn": "九分达人听力7 · Test 3 · Part 3",
+  "subject": "listening",
+  "part": 3,
+  "duration": 649,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 3,
+    "part": 3
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    27,
+    28
+  ],
+  "sourcePrintedPages": [
+    16,
+    17
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多选题",
+      "instruction": "Questions 21 and 22\n\nChoose TWO letters, A–E.",
+      "options": [
+        {
+          "value": "A",
+          "text": "they had composed songs"
+        },
+        {
+          "value": "B",
+          "text": "they had relevant music qualifications"
+        },
+        {
+          "value": "C",
+          "text": "they played more than one instrument"
+        },
+        {
+          "value": "D",
+          "text": "they had played in public"
+        },
+        {
+          "value": "E",
+          "text": "they had piano lessons"
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 21,
+          "sourceNumber": "21",
+          "sourceSlotNumber": "21",
+          "prompt": "Which TWO points do the students most frequently make about their music background before entering music schools?",
+          "answers": [
+            "C",
+            "D"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "they had composed songs"
+            },
+            {
+              "value": "B",
+              "text": "they had relevant music qualifications"
+            },
+            {
+              "value": "C",
+              "text": "they played more than one instrument"
+            },
+            {
+              "value": "D",
+              "text": "they had played in public"
+            },
+            {
+              "value": "E",
+              "text": "they had piano lessons"
+            }
+          ],
+          "setId": "jfd7-t3-p3-q21-22",
+          "blockId": "jfd7-t3-p3-q21-22"
+        },
+        {
+          "id": 2,
+          "sourceSlot": 22,
+          "sourceNumber": "22",
+          "sourceSlotNumber": "22",
+          "prompt": "Which TWO points do the students most frequently make about their music background before entering music schools?",
+          "answers": [
+            "C",
+            "D"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "they had composed songs"
+            },
+            {
+              "value": "B",
+              "text": "they had relevant music qualifications"
+            },
+            {
+              "value": "C",
+              "text": "they played more than one instrument"
+            },
+            {
+              "value": "D",
+              "text": "they had played in public"
+            },
+            {
+              "value": "E",
+              "text": "they had piano lessons"
+            }
+          ],
+          "setId": "jfd7-t3-p3-q21-22",
+          "blockId": "jfd7-t3-p3-q21-22"
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多选题",
+      "instruction": "Questions 23 and 24\n\nChoose TWO letters, A–E.",
+      "options": [
+        {
+          "value": "A",
+          "text": "they practised alone"
+        },
+        {
+          "value": "B",
+          "text": "they practised every day"
+        },
+        {
+          "value": "C",
+          "text": "they were motivated by fear"
+        },
+        {
+          "value": "D",
+          "text": "they did not have enough practice"
+        },
+        {
+          "value": "E",
+          "text": "they enjoyed the challenge of playing complex pieces"
+        }
+      ],
+      "questions": [
+        {
+          "id": 3,
+          "sourceSlot": 23,
+          "sourceNumber": "23",
+          "sourceSlotNumber": "23",
+          "prompt": "Which TWO points do the students most frequently make about their music practice?",
+          "answers": [
+            "C",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "they practised alone"
+            },
+            {
+              "value": "B",
+              "text": "they practised every day"
+            },
+            {
+              "value": "C",
+              "text": "they were motivated by fear"
+            },
+            {
+              "value": "D",
+              "text": "they did not have enough practice"
+            },
+            {
+              "value": "E",
+              "text": "they enjoyed the challenge of playing complex pieces"
+            }
+          ],
+          "setId": "jfd7-t3-p3-q23-24",
+          "blockId": "jfd7-t3-p3-q23-24"
+        },
+        {
+          "id": 4,
+          "sourceSlot": 24,
+          "sourceNumber": "24",
+          "sourceSlotNumber": "24",
+          "prompt": "Which TWO points do the students most frequently make about their music practice?",
+          "answers": [
+            "C",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "they practised alone"
+            },
+            {
+              "value": "B",
+              "text": "they practised every day"
+            },
+            {
+              "value": "C",
+              "text": "they were motivated by fear"
+            },
+            {
+              "value": "D",
+              "text": "they did not have enough practice"
+            },
+            {
+              "value": "E",
+              "text": "they enjoyed the challenge of playing complex pieces"
+            }
+          ],
+          "setId": "jfd7-t3-p3-q23-24",
+          "blockId": "jfd7-t3-p3-q23-24"
+        }
+      ],
+      "id": "g2"
+    },
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多选题",
+      "instruction": "Questions 25 and 26\n\nChoose TWO letters, A–E.",
+      "options": [
+        {
+          "value": "A",
+          "text": "they liked to hear others playing the same piece"
+        },
+        {
+          "value": "B",
+          "text": "they wanted to play unknown pieces"
+        },
+        {
+          "value": "C",
+          "text": "they played a piece by memory"
+        },
+        {
+          "value": "D",
+          "text": "they played a piece selected by the tutor"
+        },
+        {
+          "value": "E",
+          "text": "they played technical pieces"
+        }
+      ],
+      "questions": [
+        {
+          "id": 5,
+          "sourceSlot": 25,
+          "sourceNumber": "25",
+          "sourceSlotNumber": "25",
+          "prompt": "Which TWO points do the students most frequently make about playing pieces that would be assessed?",
+          "answers": [
+            "A",
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "they liked to hear others playing the same piece"
+            },
+            {
+              "value": "B",
+              "text": "they wanted to play unknown pieces"
+            },
+            {
+              "value": "C",
+              "text": "they played a piece by memory"
+            },
+            {
+              "value": "D",
+              "text": "they played a piece selected by the tutor"
+            },
+            {
+              "value": "E",
+              "text": "they played technical pieces"
+            }
+          ],
+          "setId": "jfd7-t3-p3-q25-26",
+          "blockId": "jfd7-t3-p3-q25-26"
+        },
+        {
+          "id": 6,
+          "sourceSlot": 26,
+          "sourceNumber": "26",
+          "sourceSlotNumber": "26",
+          "prompt": "Which TWO points do the students most frequently make about playing pieces that would be assessed?",
+          "answers": [
+            "A",
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "they liked to hear others playing the same piece"
+            },
+            {
+              "value": "B",
+              "text": "they wanted to play unknown pieces"
+            },
+            {
+              "value": "C",
+              "text": "they played a piece by memory"
+            },
+            {
+              "value": "D",
+              "text": "they played a piece selected by the tutor"
+            },
+            {
+              "value": "E",
+              "text": "they played technical pieces"
+            }
+          ],
+          "setId": "jfd7-t3-p3-q25-26",
+          "blockId": "jfd7-t3-p3-q25-26"
+        }
+      ],
+      "id": "g3"
+    },
+    {
+      "type": "matching",
+      "sourceType": "matching",
+      "label": "匹配题",
+      "instruction": "Questions 27–30\n\nWhat comment do the students make about the following practice?\n\nChoose FOUR answers from the box and write the correct letter, A–G, next to Questions 27–30.",
+      "heading": "Practice",
+      "options": [
+        {
+          "value": "A",
+          "text": "it is beneficial"
+        },
+        {
+          "value": "B",
+          "text": "it is challenging but also enjoyable"
+        },
+        {
+          "value": "C",
+          "text": "it helps to boost confidence"
+        },
+        {
+          "value": "D",
+          "text": "it is pleasant to hear"
+        },
+        {
+          "value": "E",
+          "text": "it is time-consuming"
+        },
+        {
+          "value": "F",
+          "text": "need to work effectively with others"
+        },
+        {
+          "value": "G",
+          "text": "it happens infrequently"
+        }
+      ],
+      "questions": [
+        {
+          "id": 7,
+          "sourceSlot": 27,
+          "sourceNumber": "27",
+          "sourceSlotNumber": "27",
+          "prompt": "Play solo",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "id": 8,
+          "sourceSlot": 28,
+          "sourceNumber": "28",
+          "sourceSlotNumber": "28",
+          "prompt": "Choose a piece to play",
+          "answers": [
+            "E"
+          ]
+        },
+        {
+          "id": 9,
+          "sourceSlot": 29,
+          "sourceNumber": "29",
+          "sourceSlotNumber": "29",
+          "prompt": "Play different musical genres",
+          "answers": [
+            "G"
+          ]
+        },
+        {
+          "id": 10,
+          "sourceSlot": 30,
+          "sourceNumber": "30",
+          "sourceSlotNumber": "30",
+          "prompt": "Play duet",
+          "answers": [
+            "A"
+          ]
+        }
+      ],
+      "id": "g4"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-3-part-3.mp3",
+    "durationSeconds": 528.143673,
+    "sizeBytes": 8450759,
+    "sha256": "e99a5317646d18dcd27354ccc1e8adab73af8833588d1ec945e75a54aed9c71d",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 528.143673,
+  "types": [
+    "多选题",
+    "匹配题"
+  ]
+}

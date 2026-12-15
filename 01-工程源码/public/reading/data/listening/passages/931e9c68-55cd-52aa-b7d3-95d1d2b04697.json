@@ -1,0 +1,278 @@
+{
+  "id": "931e9c68-55cd-52aa-b7d3-95d1d2b04697",
+  "title": "九分达人听力7 · Test 2 · Part 3 · Project on Sports Shoes",
+  "titleCn": "九分达人听力7 · Test 2 · Part 3",
+  "subject": "listening",
+  "part": 3,
+  "duration": 563,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 2,
+    "part": 3
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    21,
+    22
+  ],
+  "sourcePrintedPages": [
+    10,
+    11
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单选题",
+      "instruction": "Questions 21–26\n\nChoose the correct letter, A, B or C.",
+      "heading": "Project on Sports Shoes",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 21,
+          "sourceNumber": "21",
+          "sourceSlotNumber": "21",
+          "prompt": "What did the students get from the website?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "advice from others"
+            },
+            {
+              "value": "B",
+              "text": "ideas to fulfil the project requirements"
+            },
+            {
+              "value": "C",
+              "text": "relevant information about the case"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "sourceSlot": 22,
+          "sourceNumber": "22",
+          "sourceSlotNumber": "22",
+          "prompt": "What did Martin use as an example of the research?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "He downloaded a diagram from the internet."
+            },
+            {
+              "value": "B",
+              "text": "He took apart his old shoes."
+            },
+            {
+              "value": "C",
+              "text": "He borrowed a sample from the tutor."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "sourceSlot": 23,
+          "sourceNumber": "23",
+          "sourceSlotNumber": "23",
+          "prompt": "According to Martin, what other factors should be considered while designing shoes?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "foot shape"
+            },
+            {
+              "value": "B",
+              "text": "foot movement"
+            },
+            {
+              "value": "C",
+              "text": "raw materials"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "sourceSlot": 24,
+          "sourceNumber": "24",
+          "sourceSlotNumber": "24",
+          "prompt": "What proportion of the essay does Martin suggest Rosie do?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "half"
+            },
+            {
+              "value": "B",
+              "text": "almost all"
+            },
+            {
+              "value": "C",
+              "text": "every part"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "sourceSlot": 25,
+          "sourceNumber": "25",
+          "sourceSlotNumber": "25",
+          "prompt": "What will Martin and Rosie do this weekend?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "carry out a plan"
+            },
+            {
+              "value": "B",
+              "text": "do some face-to-face interviews"
+            },
+            {
+              "value": "C",
+              "text": "answer the questions"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "sourceSlot": 26,
+          "sourceNumber": "26",
+          "sourceSlotNumber": "26",
+          "prompt": "What help can the students get from the tutor?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "borrow equipment"
+            },
+            {
+              "value": "B",
+              "text": "get some advice"
+            },
+            {
+              "value": "C",
+              "text": "have a tutorial"
+            }
+          ]
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "matching",
+      "sourceType": "matching",
+      "label": "匹配题",
+      "instruction": "Questions 27–30\n\nWhat decision do the students make about each of the following parts of their essay?\n\nChoose FOUR answers from the box and write the correct letter, A–F, next to Questions 27–30.",
+      "heading": "Parts of the essay",
+      "options": [
+        {
+          "value": "A",
+          "text": "change the layout"
+        },
+        {
+          "value": "B",
+          "text": "write it longer"
+        },
+        {
+          "value": "C",
+          "text": "give a detailed example"
+        },
+        {
+          "value": "D",
+          "text": "change to another part"
+        },
+        {
+          "value": "E",
+          "text": "use simple language"
+        },
+        {
+          "value": "F",
+          "text": "write in the last part"
+        }
+      ],
+      "questions": [
+        {
+          "id": 7,
+          "sourceSlot": 27,
+          "sourceNumber": "27",
+          "sourceSlotNumber": "27",
+          "prompt": "Summary",
+          "answers": [
+            "F"
+          ]
+        },
+        {
+          "id": 8,
+          "sourceSlot": 28,
+          "sourceNumber": "28",
+          "sourceSlotNumber": "28",
+          "prompt": "Result",
+          "answers": [
+            "D"
+          ]
+        },
+        {
+          "id": 9,
+          "sourceSlot": 29,
+          "sourceNumber": "29",
+          "sourceSlotNumber": "29",
+          "prompt": "Conclusion",
+          "answers": [
+            "E"
+          ]
+        },
+        {
+          "id": 10,
+          "sourceSlot": 30,
+          "sourceNumber": "30",
+          "sourceSlotNumber": "30",
+          "prompt": "Discussion",
+          "answers": [
+            "A"
+          ]
+        }
+      ],
+      "id": "g2"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-2-part-3.mp3",
+    "durationSeconds": 442.566531,
+    "sizeBytes": 7081525,
+    "sha256": "fda409c5af29e8771d82789352b2ac732b1348195469edba8c5c1a276d93ae5d",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 442.566531,
+  "types": [
+    "单选题",
+    "匹配题"
+  ]
+}

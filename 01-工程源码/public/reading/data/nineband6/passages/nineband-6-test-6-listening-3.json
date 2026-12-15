@@ -1,0 +1,184 @@
+{
+  "id": "nineband-6-test-6-listening-3",
+  "title": "九分达人听力6 · Test 6 · Part 3 · Talking About Research Findings on SUVs",
+  "titleCn": "九分达人听力6 · Test 6 · Part 3",
+  "subject": "listening",
+  "part": 3,
+  "duration": 508,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 6,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 6,
+    "part": 3
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    56
+  ],
+  "sourcePrintedPages": [
+    40
+  ],
+  "sourceAnswerPage": 207,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t6p3.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 387.456,
+    "sizeBytes": 9307501,
+    "sha256": "1ad3185b8b1a2d5edb1243aa562c22d7a765c0116c010e6124ea803eeaed78e4",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 387.456,
+  "types": [
+    "笔记填空题"
+  ],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "text",
+      "label": "笔记填空题",
+      "instruction": "Questions 21–30\n\nComplete the notes below.\n\nWrite NO MORE THAN TWO WORDS for each answer.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "21",
+          "sourceSlot": 21,
+          "sourceSlotNumber": "21",
+          "prompt": "now often found in [21] ______",
+          "answers": [
+            "cities"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 2,
+          "sourceNumber": "22",
+          "sourceSlot": 22,
+          "sourceSlotNumber": "22",
+          "prompt": "available for [22] ______ purpose",
+          "answers": [
+            "commercial"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 3,
+          "sourceNumber": "23",
+          "sourceSlot": 23,
+          "sourceSlotNumber": "23",
+          "prompt": "larger [23] ______ capacity",
+          "answers": [
+            "engine"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 4,
+          "sourceNumber": "24",
+          "sourceSlot": 24,
+          "sourceSlotNumber": "24",
+          "prompt": "seen as [24] ______ by mothers",
+          "answers": [
+            "safe"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 5,
+          "sourceNumber": "25",
+          "sourceSlot": 25,
+          "sourceSlotNumber": "25",
+          "prompt": "drivers like their [25] ______",
+          "answers": [
+            "higher seats"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceNumber": "26",
+          "sourceSlot": 26,
+          "sourceSlotNumber": "26",
+          "prompt": "SUVs can be [26] ______ in urban centres because of their [27] ______.",
+          "answers": [
+            "harmful"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceNumber": "27",
+          "sourceSlot": 27,
+          "sourceSlotNumber": "27",
+          "prompt": "SUVs can be [26] ______ in urban centres because of their [27] ______.",
+          "answers": [
+            "weight"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 8,
+          "sourceNumber": "28",
+          "sourceSlot": 28,
+          "sourceSlotNumber": "28",
+          "prompt": "they are liable to [28] ______",
+          "answers": [
+            "roll over"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 9,
+          "sourceNumber": "29",
+          "sourceSlot": 29,
+          "sourceSlotNumber": "29",
+          "prompt": "limit use to those people who need them (e.g. [29] ______)",
+          "answers": [
+            "farmers"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 10,
+          "sourceNumber": "30",
+          "sourceSlot": 30,
+          "sourceSlotNumber": "30",
+          "prompt": "raise cost of [30] ______ for drivers",
+          "answers": [
+            "insurance"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        }
+      ],
+      "contextHtml": "<h3>SUVs (Sports Utility Vehicles)</h3><h4>Purposes</h4><p>initially made for off-road driving in remote areas</p><p>now often found in [21] ______</p><h4>Advantages</h4><p>available for [22] ______ purpose</p><p>larger [23] ______ capacity</p><p>can haul heavy cargo</p><h4>Reasons for popularity</h4><p>due to their image</p><p>seen as [24] ______ by mothers</p><p>greater seating capacity</p><p>drivers like their [25] ______</p><h4>Disadvantages</h4><p>SUVs can be [26] ______ in urban centres because of their [27] ______.</p><p>the bodywork won’t deform in the collision to absorb impact energy</p><p>they are liable to [28] ______</p><h4>How to limit the use of SUVs</h4><p>limit use to those people who need them (e.g. [29] ______)</p><p>raise cost of [30] ______ for drivers</p>",
+      "id": "g1"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t6p3-01.webp\" alt=\"Test 6 Part 3 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t6p3-02.webp\" alt=\"Test 6 Part 3 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t6p3-03.webp\" alt=\"Test 6 Part 3 英文听力原文，第 3 页\"></p>",
+  "sourceTranscriptPages": [
+    189,
+    190,
+    191
+  ]
+}

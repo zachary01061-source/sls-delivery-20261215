@@ -1,0 +1,583 @@
+{
+  "listening/restored-listening/014fe6bf-5ced-4d15-9f99-9c42a79b1a67.mp3": {
+    "bytes": 2630252,
+    "mime": "audio/mpeg",
+    "sha256": "25b6208ac64c37eaee17c86e6054709b96a1471b75f08be5d0b9d0388d75ff12",
+    "source": "/reading/assets/restored-listening/014fe6bf-5ced-4d15-9f99-9c42a79b1a67.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/1499ac37-07bd-4374-aea5-0ab4d11ba9cf.mp3": {
+    "bytes": 2572687,
+    "mime": "audio/mpeg",
+    "sha256": "042f5d4aa9cf8df2e4d3325ae528fd0fb6f3b727bc8cc7ede5f056fa731adadb",
+    "source": "/reading/assets/restored-listening/1499ac37-07bd-4374-aea5-0ab4d11ba9cf.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/2010f8f4-a481-4341-83ca-5a47745a836f.mp3": {
+    "bytes": 2600300,
+    "mime": "audio/mpeg",
+    "sha256": "5c85df1f1a9da006778811e12d7df7814430da16d9a964c342592aa27ae5fe19",
+    "source": "/reading/assets/restored-listening/2010f8f4-a481-4341-83ca-5a47745a836f.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/278a82c6-a32e-4d59-aa6d-45c26eac7ece.mp3": {
+    "bytes": 2720492,
+    "mime": "audio/mpeg",
+    "sha256": "da70f2b7580cd9ee10ca137fbd00ffac22b29754300ebd0bdb6310a22912796b",
+    "source": "/reading/assets/restored-listening/278a82c6-a32e-4d59-aa6d-45c26eac7ece.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/28abad6e-1256-40ff-9505-0d740502023a.mp3": {
+    "bytes": 2713580,
+    "mime": "audio/mpeg",
+    "sha256": "1f1ecb1dd7b4782ec4c8f40af7943b59d15e5b7e8f8a2a2bee61fbec82de403a",
+    "source": "/reading/assets/restored-listening/28abad6e-1256-40ff-9505-0d740502023a.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/2962dcc6-f6f4-4fc7-9767-1b93ee5c235b.mp3": {
+    "bytes": 2692268,
+    "mime": "audio/mpeg",
+    "sha256": "d88d7260a719fb1bbc41a883f38bff62520ed1251d6fc321854ff8df5d74209e",
+    "source": "/reading/assets/restored-listening/2962dcc6-f6f4-4fc7-9767-1b93ee5c235b.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/29d6abc1-be03-452b-832b-f673f2b06948.mp3": {
+    "bytes": 3505724,
+    "mime": "audio/mpeg",
+    "sha256": "41c0df4de9eb8481933f2b1c3f32e4d134d70a5b06f11415c20cf27bbe2a212f",
+    "source": "/reading/assets/restored-listening/29d6abc1-be03-452b-832b-f673f2b06948.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/2b77f4a1-95c6-4797-83fe-9d152488f9e7.mp3": {
+    "bytes": 2788460,
+    "mime": "audio/mpeg",
+    "sha256": "fe9f7e5187a4a5cf2af2cee66640cf76dd44e8ed5aa31e89c8db221762d1c56e",
+    "source": "/reading/assets/restored-listening/2b77f4a1-95c6-4797-83fe-9d152488f9e7.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/3101c89d-8a4e-4144-944f-fe30467b14ae.mp3": {
+    "bytes": 2589548,
+    "mime": "audio/mpeg",
+    "sha256": "95436090cc1cf360b016d3d4e52c68781357f8471e46541a82beee7dc07c2903",
+    "source": "/reading/assets/restored-listening/3101c89d-8a4e-4144-944f-fe30467b14ae.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/3db74533-e944-4074-b82b-8621c386401e.mp3": {
+    "bytes": 2387948,
+    "mime": "audio/mpeg",
+    "sha256": "7f7b406d2ad5039ddad0ea29a144525d25af4a87ecf37daa5798036d4f42a62a",
+    "source": "/reading/assets/restored-listening/3db74533-e944-4074-b82b-8621c386401e.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/4237b51a-6a19-42e3-b75c-3d9b878b0fba.mp3": {
+    "bytes": 2130860,
+    "mime": "audio/mpeg",
+    "sha256": "19a052c6d618f4b01672ba4ec2ed9a52c3dcbb1fb28078bfe3eb0cc3dad2d8c7",
+    "source": "/reading/assets/restored-listening/4237b51a-6a19-42e3-b75c-3d9b878b0fba.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/4975f9ba-60cb-4c78-a46d-c4b83656e8d6.mp3": {
+    "bytes": 2537132,
+    "mime": "audio/mpeg",
+    "sha256": "a7a622f2f9fc934e26bbaf0c174406fa549a2fae3fffabd56422a60c89a38744",
+    "source": "/reading/assets/restored-listening/4975f9ba-60cb-4c78-a46d-c4b83656e8d6.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/4a3d6bb2-357b-4e9c-af61-49f20c5fe909.mp3": {
+    "bytes": 2622188,
+    "mime": "audio/mpeg",
+    "sha256": "4fe231ca04f66b6aaf8b9509640db9cc9f0007a1d7467beef5cc14b6f1450fd6",
+    "source": "/reading/assets/restored-listening/4a3d6bb2-357b-4e9c-af61-49f20c5fe909.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/4c705e4d-0960-4c2d-bc4f-a00a10fe1527.mp3": {
+    "bytes": 3004460,
+    "mime": "audio/mpeg",
+    "sha256": "257b64f9b20030ee62005c4f637359b22a038ac65dc28d5334f58e00f1066559",
+    "source": "/reading/assets/restored-listening/4c705e4d-0960-4c2d-bc4f-a00a10fe1527.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/4d21b877-a9d1-46e0-a821-724cf0c2e0ec.mp3": {
+    "bytes": 3073388,
+    "mime": "audio/mpeg",
+    "sha256": "8139a513087fa97bcd596d7e39b3dba2a17c20a1bbf42bc0bc6fd2a8ae1033ad",
+    "source": "/reading/assets/restored-listening/4d21b877-a9d1-46e0-a821-724cf0c2e0ec.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/51b777e1-3ae3-437d-8b98-a6f232af2e84.mp3": {
+    "bytes": 4557884,
+    "mime": "audio/mpeg",
+    "sha256": "2d145768db281f4f0afb7d97ddee4a62480a62e06ad4273a2f4dcd16193a7f71",
+    "source": "/reading/assets/restored-listening/51b777e1-3ae3-437d-8b98-a6f232af2e84.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/61207c62-40e2-4914-8e3f-f862ef593c89.mp3": {
+    "bytes": 2206124,
+    "mime": "audio/mpeg",
+    "sha256": "d650c5519848652a55516a565af88938b4c127332eda61cfdf062c90d676b7c5",
+    "source": "/reading/assets/restored-listening/61207c62-40e2-4914-8e3f-f862ef593c89.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/62cd9514-5928-4cb5-b254-3412acef5541.mp3": {
+    "bytes": 4009840,
+    "mime": "audio/mpeg",
+    "sha256": "3c837185f9e909fa7db949b1132873703f4951b02da29dd926400291c2caa5db",
+    "source": "/reading/assets/restored-listening/62cd9514-5928-4cb5-b254-3412acef5541.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/67645a43-b07a-4152-b3d0-63e20a7139a8.mp3": {
+    "bytes": 2702636,
+    "mime": "audio/mpeg",
+    "sha256": "8ec3dd938a4e10b2a13cd2571b31b197fe8790f706db4c8ae46ede54038809b1",
+    "source": "/reading/assets/restored-listening/67645a43-b07a-4152-b3d0-63e20a7139a8.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/692e9a84-76f3-4e4c-9aa1-1dc74104c39e.mp3": {
+    "bytes": 1304876,
+    "mime": "audio/mpeg",
+    "sha256": "95c8c8ed9b93ec303ecca485c642c131a4989b2bde7b3c0e82aa4a49c705c3a3",
+    "source": "/reading/assets/restored-listening/692e9a84-76f3-4e4c-9aa1-1dc74104c39e.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/6b35d7e5-dfda-480c-ab3c-560ab48a5d19.mp3": {
+    "bytes": 1877612,
+    "mime": "audio/mpeg",
+    "sha256": "52c5811a204fbcb845272a4acda6f614a8eef324a4ee53dea1f6b7eaa287e25a",
+    "source": "/reading/assets/restored-listening/6b35d7e5-dfda-480c-ab3c-560ab48a5d19.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/80289832-50f4-40e8-91e7-1f5c7f83e185.mp3": {
+    "bytes": 2751596,
+    "mime": "audio/mpeg",
+    "sha256": "ae52e8c65a95f1c47ef3239c35e9cc6b97df698c1ed131a17c80ee9bdc5958ac",
+    "source": "/reading/assets/restored-listening/80289832-50f4-40e8-91e7-1f5c7f83e185.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/9e4c7aa5-c51f-4c92-8af3-93535b902fe0.mp3": {
+    "bytes": 2099180,
+    "mime": "audio/mpeg",
+    "sha256": "1838a9507a41f0efc07ce837d2995236f22f8aaab5e42462bfddfe9cf1a810ca",
+    "source": "/reading/assets/restored-listening/9e4c7aa5-c51f-4c92-8af3-93535b902fe0.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/a352163a-314c-4e32-9787-a5922cd9dca1.mp3": {
+    "bytes": 2365484,
+    "mime": "audio/mpeg",
+    "sha256": "aae50799dbfcdd1d4dbc0c356225f2033b7a77b79aaa0d65b93c4e46da4fb576",
+    "source": "/reading/assets/restored-listening/a352163a-314c-4e32-9787-a5922cd9dca1.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/ab8479b6-7fcc-4cef-a3bb-8239977ddfb6.mp3": {
+    "bytes": 1871276,
+    "mime": "audio/mpeg",
+    "sha256": "d31f7e91e21ecfcc2c746365d1a240ab929101a2375153fe91d2520b2f349d8e",
+    "source": "/reading/assets/restored-listening/ab8479b6-7fcc-4cef-a3bb-8239977ddfb6.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/b0b67744-2ad3-4483-86e0-34064bcbf42f.mp3": {
+    "bytes": 2949164,
+    "mime": "audio/mpeg",
+    "sha256": "4eda3b1f69cfb8fd6414185cc092a6cc37fff05ee9d5d4d26fd151172232e920",
+    "source": "/reading/assets/restored-listening/b0b67744-2ad3-4483-86e0-34064bcbf42f.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/b6752c6f-fa54-472d-9ff0-25b623843454.mp3": {
+    "bytes": 2144492,
+    "mime": "audio/mpeg",
+    "sha256": "9a01f316ed52eae46e1cee8cb952e5cc63386268aa30f0470e1fe88852fb6e63",
+    "source": "/reading/assets/restored-listening/b6752c6f-fa54-472d-9ff0-25b623843454.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/bcf31587-c7f9-4ce9-80fb-d123a5aa8dbd.mp3": {
+    "bytes": 3517244,
+    "mime": "audio/mpeg",
+    "sha256": "91fae45b97727ca90cc30e121493f89a56687502cf221e56dc357ff95c678a7a",
+    "source": "/reading/assets/restored-listening/bcf31587-c7f9-4ce9-80fb-d123a5aa8dbd.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/c1d51826-c1b6-4dac-ae17-3da5a81db76e.mp3": {
+    "bytes": 3250844,
+    "mime": "audio/mpeg",
+    "sha256": "34c80b8d69f2dd40fe2de52adb6eff96dabf039ac235ec92ad83feadb25f87d8",
+    "source": "/reading/assets/restored-listening/c1d51826-c1b6-4dac-ae17-3da5a81db76e.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/ca20d730-abb0-4b9b-8941-afd73b698320.mp3": {
+    "bytes": 2585900,
+    "mime": "audio/mpeg",
+    "sha256": "7716e43dacdcd60616be4ed48873fbc7a35497fc0bcd97ba14181a3318274b8e",
+    "source": "/reading/assets/restored-listening/ca20d730-abb0-4b9b-8941-afd73b698320.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/ce061102-1086-4b44-a097-199ac000039e.mp3": {
+    "bytes": 2416364,
+    "mime": "audio/mpeg",
+    "sha256": "a32e10f0574f1ae86148f31a868c79f5ae5aa4d3fc402dcdcbea6f4a4e827e03",
+    "source": "/reading/assets/restored-listening/ce061102-1086-4b44-a097-199ac000039e.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/d10c6a2f-f7b7-4fbe-ae83-9decb99d12ed.mp3": {
+    "bytes": 2246444,
+    "mime": "audio/mpeg",
+    "sha256": "7bef116bc1c91049cd1652f51a7d1e55ce5ba490cff00654705fb99f82178dd6",
+    "source": "/reading/assets/restored-listening/d10c6a2f-f7b7-4fbe-ae83-9decb99d12ed.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/d9cad743-1da2-4b0c-9127-cbd20eae1bbe.mp3": {
+    "bytes": 2919596,
+    "mime": "audio/mpeg",
+    "sha256": "90b341494b43b94717fd8631d829f411dcda2ac06504527ce0d692db64c0b687",
+    "source": "/reading/assets/restored-listening/d9cad743-1da2-4b0c-9127-cbd20eae1bbe.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/dd2b7767-9889-4e15-ab45-a114a4d109e9.mp3": {
+    "bytes": 2628716,
+    "mime": "audio/mpeg",
+    "sha256": "b06500caa92fbcc345a2694d458c09feb435b9900603804dbabb2512b5c9487b",
+    "source": "/reading/assets/restored-listening/dd2b7767-9889-4e15-ab45-a114a4d109e9.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/e1f1455f-fa90-4181-844c-acd21fa18345.mp3": {
+    "bytes": 2573612,
+    "mime": "audio/mpeg",
+    "sha256": "98b816ac5179f75b95c39e6855da86776ac3d5817a6b00dcbd5ee6e2ac2f497c",
+    "source": "/reading/assets/restored-listening/e1f1455f-fa90-4181-844c-acd21fa18345.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/e3a63459-0213-4b2e-9350-3b1298177734.mp3": {
+    "bytes": 2706476,
+    "mime": "audio/mpeg",
+    "sha256": "8a3400a22ae6f46d201005461b0f653518360101df23f9643b4b656e51cc98ad",
+    "source": "/reading/assets/restored-listening/e3a63459-0213-4b2e-9350-3b1298177734.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/e5e27584-7786-49a8-bc32-4da02686ae02.mp3": {
+    "bytes": 2446700,
+    "mime": "audio/mpeg",
+    "sha256": "99b40435e225baf562dcc1032931889b59caaf69cef72797f2bf91c425528fed",
+    "source": "/reading/assets/restored-listening/e5e27584-7786-49a8-bc32-4da02686ae02.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/ec016e18-a4f3-4c82-9b6c-eea617397c5d.mp3": {
+    "bytes": 1900124,
+    "mime": "audio/mpeg",
+    "sha256": "e29af70bbcaaf18ce15d79072d76695b1498ee26f90655fa62e1e7f2cfeca7f8",
+    "source": "/reading/assets/restored-listening/ec016e18-a4f3-4c82-9b6c-eea617397c5d.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/eceecc0c-d78c-4ecc-950c-cf8020f8d5d2.mp3": {
+    "bytes": 1569452,
+    "mime": "audio/mpeg",
+    "sha256": "759b34ce7239448bb2b8898b68479833cfeaf3c601fbb458d42dbd9e2169f6fa",
+    "source": "/reading/assets/restored-listening/eceecc0c-d78c-4ecc-950c-cf8020f8d5d2.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/efe00f7d-d09f-450d-b922-c46d6c73fed1.mp3": {
+    "bytes": 1917639,
+    "mime": "audio/mpeg",
+    "sha256": "c2582162e19798a58311f19760f10aa1b3bda4c8385c358d02b13fad07a43a3a",
+    "source": "/reading/assets/restored-listening/efe00f7d-d09f-450d-b922-c46d6c73fed1.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/f38174bd-4a59-48f0-a538-bc18d2230b2a.mp3": {
+    "bytes": 1491500,
+    "mime": "audio/mpeg",
+    "sha256": "9aa1bd9801b10ff9fcd3ea3452fe7199c7abdf68c05e37aa3a1aaccc3c9cae4a",
+    "source": "/reading/assets/restored-listening/f38174bd-4a59-48f0-a538-bc18d2230b2a.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/f5a1add6-64c1-4d0a-ad4a-535423075ed8.mp3": {
+    "bytes": 2297900,
+    "mime": "audio/mpeg",
+    "sha256": "822f37c54ed7b2dd5a3cacb83ce57fa979f3c68c51c38ebad004009499ac8c10",
+    "source": "/reading/assets/restored-listening/f5a1add6-64c1-4d0a-ad4a-535423075ed8.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/f5a6d28b-910c-4bde-8d98-7f095c21f3ce.mp3": {
+    "bytes": 2276588,
+    "mime": "audio/mpeg",
+    "sha256": "f2b51decd5f78864863356eff3d3e840f887227fedcad97d8a837a2fcad3951d",
+    "source": "/reading/assets/restored-listening/f5a6d28b-910c-4bde-8d98-7f095c21f3ce.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/fa2e46eb-2a39-48a6-b057-72204f08d0e7.mp3": {
+    "bytes": 2067116,
+    "mime": "audio/mpeg",
+    "sha256": "81f98dfe51a0e7a86dd3861dd50a4f67f6f5739ab4df375e9cf00104f76f8eb5",
+    "source": "/reading/assets/restored-listening/fa2e46eb-2a39-48a6-b057-72204f08d0e7.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/fc0d828b-8c7a-4f3b-9593-99cb9244ff30.mp3": {
+    "bytes": 2467244,
+    "mime": "audio/mpeg",
+    "sha256": "e3213b072d46785bfd7c1150d2dccec685b3fd766431ce297078d4a6f55fa40c",
+    "source": "/reading/assets/restored-listening/fc0d828b-8c7a-4f3b-9593-99cb9244ff30.mp3",
+    "access": "classroom"
+  },
+  "listening/restored-listening/fe3ae6e5-f27f-4d79-a5ed-1ce8cf6429f4.mp3": {
+    "bytes": 2663084,
+    "mime": "audio/mpeg",
+    "sha256": "80b49c34b30c1450b2cee4fced0f6e4255d97563a5ac33a834dbccb22ba302fa",
+    "source": "/reading/assets/restored-listening/fe3ae6e5-f27f-4d79-a5ed-1ce8cf6429f4.mp3",
+    "access": "classroom"
+  },
+  "listening/balanced-listening/019d2ed8-270e-4329-ab13-9ad709b49c8a.mp3": {
+    "bytes": 1205049,
+    "mime": "audio/mpeg",
+    "sha256": "d33f000eba19839efd59f1af3652258f13ba16f67b5e3bdc10dcf88a000e16eb",
+    "source": "https://sls-reading-zac.b-cdn.net/media/listening/019d2ed8-270e-4329-ab13-9ad709b49c8a.mp3",
+    "access": "classroom"
+  },
+  "listening/balanced-listening/31db7fec-e8fe-462d-b92d-a9ca97082fb4.mp3": {
+    "bytes": 4573485,
+    "mime": "audio/mpeg",
+    "sha256": "251a68169e5b6ec3c5a21f0dc56bcf2184f2417d02bc6ce7917c64fef2574974",
+    "source": "https://sls-reading-zac.b-cdn.net/media/listening/31db7fec-e8fe-462d-b92d-a9ca97082fb4.mp3",
+    "access": "classroom"
+  },
+  "listening/balanced-listening/34629aa8-d61d-41f6-9ce3-6e6c072abfca.mp3": {
+    "bytes": 9241996,
+    "mime": "audio/mpeg",
+    "sha256": "4a20433f2af34f1e0dde575bfcdaa0cf4dd487b08a1feebc4b3dd3747771aedf",
+    "source": "https://sls-reading-zac.b-cdn.net/media/listening/34629aa8-d61d-41f6-9ce3-6e6c072abfca.mp3",
+    "access": "classroom"
+  },
+  "listening/balanced-listening/4c1e99e6-91e6-4264-bfd7-fc195311c836.mp3": {
+    "bytes": 1397145,
+    "mime": "audio/mpeg",
+    "sha256": "a8d391d9812f95b6b2e0e70f9276b91a85825201b8bf2ad0d7028b8ed3f6ec02",
+    "source": "https://sls-reading-zac.b-cdn.net/media/listening/4c1e99e6-91e6-4264-bfd7-fc195311c836.mp3",
+    "access": "classroom"
+  },
+  "listening/balanced-listening/6d90a294-f1f9-4de7-b594-a409538fc557.mp3": {
+    "bytes": 1576867,
+    "mime": "audio/mpeg",
+    "sha256": "df45d96a70ffd70825386efea58bc343a9b28e9c7a3ef58a47a03f9ed5b822b9",
+    "source": "https://sls-reading-zac.b-cdn.net/media/listening/6d90a294-f1f9-4de7-b594-a409538fc557.mp3",
+    "access": "classroom"
+  },
+  "listening/balanced-listening/93bc8536-9cd3-4ea3-8bce-b7059ab391bf.mp3": {
+    "bytes": 1757155,
+    "mime": "audio/mpeg",
+    "sha256": "6cfba2a9967d2c4c907fd48ef9192304a7c294a08a734b649002fa8a8a06dde3",
+    "source": "https://sls-reading-zac.b-cdn.net/media/listening/93bc8536-9cd3-4ea3-8bce-b7059ab391bf.mp3",
+    "access": "classroom"
+  },
+  "listening/balanced-listening/a82e2e27-34a5-4df2-ab03-ba5557664751.mp3": {
+    "bytes": 1587811,
+    "mime": "audio/mpeg",
+    "sha256": "ef4a035117fcfdb018f3c13b0d55d122241625e119e58b3b7dc3bc712d2a5afc",
+    "source": "https://sls-reading-zac.b-cdn.net/media/listening/a82e2e27-34a5-4df2-ab03-ba5557664751.mp3",
+    "access": "classroom"
+  },
+  "listening/balanced-listening/ab6f45ab-3982-4532-b80f-618f5ddd22c9.mp3": {
+    "bytes": 1538107,
+    "mime": "audio/mpeg",
+    "sha256": "9d54425c95c724b7425f8215be13481c7bfd0e79a58f92fc9b61295a07377b5b",
+    "source": "https://sls-reading-zac.b-cdn.net/media/listening/ab6f45ab-3982-4532-b80f-618f5ddd22c9.mp3",
+    "access": "classroom"
+  },
+  "listening/balanced-listening/d3575024-02e0-4c5f-879e-3923a0354ccb.mp3": {
+    "bytes": 1275033,
+    "mime": "audio/mpeg",
+    "sha256": "e47d5b5642c515eb76b2ae93f4c9ea1186a2c4628afe39eef2ca368d96816d50",
+    "source": "https://sls-reading-zac.b-cdn.net/media/listening/d3575024-02e0-4c5f-879e-3923a0354ccb.mp3",
+    "access": "classroom"
+  },
+  "listening/balanced-listening/db76503d-0b68-4090-bd74-b4a30b300ac1.mp3": {
+    "bytes": 1260908,
+    "mime": "audio/mpeg",
+    "sha256": "943bc06ed4eed80cd88bd746a91acc4eaf334ac3d128f1dc26375087a4b3092d",
+    "source": "https://sls-reading-zac.b-cdn.net/media/listening/db76503d-0b68-4090-bd74-b4a30b300ac1.mp3",
+    "access": "classroom"
+  },
+  "listening/balanced-listening/e27b709a-83f9-4c7f-bed1-e2ee5e934fc9.mp3": {
+    "bytes": 3679129,
+    "mime": "audio/mpeg",
+    "sha256": "02fbbd7c15a6cf33bd0f2c16d44307852f790ca56cf7fc4bb1f2977551b6b35d",
+    "source": "https://sls-reading-zac.b-cdn.net/media/listening/e27b709a-83f9-4c7f-bed1-e2ee5e934fc9.mp3",
+    "access": "classroom"
+  },
+  "listening/balanced-listening/f4bbc445-bc08-4f65-9dfd-dac9dfdddb87.mp3": {
+    "bytes": 4574355,
+    "mime": "audio/mpeg",
+    "sha256": "c8cbff2b3f39db10ea59a164056c8818744bc228f545304deb88c06dd98d4905",
+    "source": "https://sls-reading-zac.b-cdn.net/media/listening/f4bbc445-bc08-4f65-9dfd-dac9dfdddb87.mp3",
+    "access": "classroom"
+  },
+  "listening/balanced-listening/f832c1a3-9e32-4e01-bf18-db8ae2e0d39a.mp3": {
+    "bytes": 1723449,
+    "mime": "audio/mpeg",
+    "sha256": "307d0c0b8fdfb335bad35d3f1a3db268b686109e2eb768b80d385c94bfd6ac62",
+    "source": "https://sls-reading-zac.b-cdn.net/media/listening/f832c1a3-9e32-4e01-bf18-db8ae2e0d39a.mp3",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-1-part-1.mp3": {
+    "bytes": 7776173,
+    "mime": "audio/mpeg",
+    "sha256": "9c5beb7510159999acf33463bad8bab4c59fcc301379ef30c6b8c91ae4c135cb",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/9c5beb7510159999acf33463bad8bab4c59fcc301379ef30c6b8c91ae4c135cb",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-1-part-2.mp3": {
+    "bytes": 7132934,
+    "mime": "audio/mpeg",
+    "sha256": "ae8acb2e949a407c589e7702c7f7199f731fd05d4acc50db18dee5cf7b6b4266",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/ae8acb2e949a407c589e7702c7f7199f731fd05d4acc50db18dee5cf7b6b4266",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-1-part-3.mp3": {
+    "bytes": 8287337,
+    "mime": "audio/mpeg",
+    "sha256": "7b40a351e80148df7d3df53cd3919816a49e588c183289ee0711f0cf9a2bc4e0",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/7b40a351e80148df7d3df53cd3919816a49e588c183289ee0711f0cf9a2bc4e0",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-1-part-4.mp3": {
+    "bytes": 8476255,
+    "mime": "audio/mpeg",
+    "sha256": "c0822ad43f3168fe48a1e428c756cf116bac33a31d54710290ddedcde0ea8485",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/c0822ad43f3168fe48a1e428c756cf116bac33a31d54710290ddedcde0ea8485",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-2-part-1.mp3": {
+    "bytes": 7359468,
+    "mime": "audio/mpeg",
+    "sha256": "9ba1d9bf4408cd8cb96c90043eb0234c79040154b240dae65bedbcc28a9cef62",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/9ba1d9bf4408cd8cb96c90043eb0234c79040154b240dae65bedbcc28a9cef62",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-2-part-2.mp3": {
+    "bytes": 6955719,
+    "mime": "audio/mpeg",
+    "sha256": "e14334ac3b0693e1c0b45b0970cd5b5d1bcb06036a44f907125b539acabd83fb",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/e14334ac3b0693e1c0b45b0970cd5b5d1bcb06036a44f907125b539acabd83fb",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-2-part-3.mp3": {
+    "bytes": 7081525,
+    "mime": "audio/mpeg",
+    "sha256": "fda409c5af29e8771d82789352b2ac732b1348195469edba8c5c1a276d93ae5d",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/fda409c5af29e8771d82789352b2ac732b1348195469edba8c5c1a276d93ae5d",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-2-part-4.mp3": {
+    "bytes": 7574299,
+    "mime": "audio/mpeg",
+    "sha256": "844d34c2b26bf29fc24ae8b80ef413f316bc934482693700b4ade615c7717e9d",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/844d34c2b26bf29fc24ae8b80ef413f316bc934482693700b4ade615c7717e9d",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-3-part-1.mp3": {
+    "bytes": 7594361,
+    "mime": "audio/mpeg",
+    "sha256": "27704000bcd4a37bcde6dc53ee6a36ab2bbac52a0f1af4e26b3a7081b7fbf407",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/27704000bcd4a37bcde6dc53ee6a36ab2bbac52a0f1af4e26b3a7081b7fbf407",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-3-part-2.mp3": {
+    "bytes": 6738798,
+    "mime": "audio/mpeg",
+    "sha256": "e3693d12dfbfa71486c271b17ecac92f35a04dd1d7b451b24ea4c4b75ce32ad2",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/e3693d12dfbfa71486c271b17ecac92f35a04dd1d7b451b24ea4c4b75ce32ad2",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-3-part-3.mp3": {
+    "bytes": 8450759,
+    "mime": "audio/mpeg",
+    "sha256": "e99a5317646d18dcd27354ccc1e8adab73af8833588d1ec945e75a54aed9c71d",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/e99a5317646d18dcd27354ccc1e8adab73af8833588d1ec945e75a54aed9c71d",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-3-part-4.mp3": {
+    "bytes": 8118900,
+    "mime": "audio/mpeg",
+    "sha256": "6e48f756e12853be35313927cc2f7e6e30b4f81dec27e0415d1d637088db56fb",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/6e48f756e12853be35313927cc2f7e6e30b4f81dec27e0415d1d637088db56fb",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-4-part-1.mp3": {
+    "bytes": 7353616,
+    "mime": "audio/mpeg",
+    "sha256": "29eddb7edce1fbebc98ab687431ea0e6edde67e76d0aab9712212a51259999c3",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/29eddb7edce1fbebc98ab687431ea0e6edde67e76d0aab9712212a51259999c3",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-4-part-2.mp3": {
+    "bytes": 7305133,
+    "mime": "audio/mpeg",
+    "sha256": "c4c6ddca801896f3e816d79dcbac0e24cfc2c97d2e53679372dce1d08deaae63",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/c4c6ddca801896f3e816d79dcbac0e24cfc2c97d2e53679372dce1d08deaae63",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-4-part-3.mp3": {
+    "bytes": 8120990,
+    "mime": "audio/mpeg",
+    "sha256": "195b30348f76c043b8364c833acded6cd2240107ce5ef9381b3c1e3c1266e8ab",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/195b30348f76c043b8364c833acded6cd2240107ce5ef9381b3c1e3c1266e8ab",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-4-part-4.mp3": {
+    "bytes": 8265185,
+    "mime": "audio/mpeg",
+    "sha256": "8bffad9ad89cf2e28e2c5a4bb4076d81863da2fd6ff2a5f9b2a3b2448a3d6a09",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/8bffad9ad89cf2e28e2c5a4bb4076d81863da2fd6ff2a5f9b2a3b2448a3d6a09",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-5-part-1.mp3": {
+    "bytes": 7535429,
+    "mime": "audio/mpeg",
+    "sha256": "6c058574ba32b387038926a1348747f3da5a5bbf11951d91d9edeff526b3f807",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/6c058574ba32b387038926a1348747f3da5a5bbf11951d91d9edeff526b3f807",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-5-part-2.mp3": {
+    "bytes": 7140875,
+    "mime": "audio/mpeg",
+    "sha256": "5a1793012475017e64114917924fe344312b510cf9a4547d0426fc4f35b3e410",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/5a1793012475017e64114917924fe344312b510cf9a4547d0426fc4f35b3e410",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-5-part-3.mp3": {
+    "bytes": 6796059,
+    "mime": "audio/mpeg",
+    "sha256": "13d09acbabb6241b6f01538715b13290bf11d8ac5188b501f9a68149f8d97589",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/13d09acbabb6241b6f01538715b13290bf11d8ac5188b501f9a68149f8d97589",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-5-part-4.mp3": {
+    "bytes": 7866034,
+    "mime": "audio/mpeg",
+    "sha256": "985d896080ff290c27bdd46e7b45d0a0713a1c1505cde2d7ff648a44117d1ed7",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/985d896080ff290c27bdd46e7b45d0a0713a1c1505cde2d7ff648a44117d1ed7",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-6-part-1.mp3": {
+    "bytes": 7499902,
+    "mime": "audio/mpeg",
+    "sha256": "07f1307e550939dd9f5c789ecff006e805fae16a92bd34de7599d010c0c86f57",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/07f1307e550939dd9f5c789ecff006e805fae16a92bd34de7599d010c0c86f57",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-6-part-2.mp3": {
+    "bytes": 7880245,
+    "mime": "audio/mpeg",
+    "sha256": "cd040211411891c63e68758a1436200b0f27d90d031817c8d6e89b9d3de680ce",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/cd040211411891c63e68758a1436200b0f27d90d031817c8d6e89b9d3de680ce",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-6-part-3.mp3": {
+    "bytes": 6457930,
+    "mime": "audio/mpeg",
+    "sha256": "92ef4ac1c084c0ac41b4370ae97dcd656d31086e3874ee3d142fa5801362bcc1",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/92ef4ac1c084c0ac41b4370ae97dcd656d31086e3874ee3d142fa5801362bcc1",
+    "access": "classroom"
+  },
+  "listening/jiufendaren7/jfd7-test-6-part-4.mp3": {
+    "bytes": 7757783,
+    "mime": "audio/mpeg",
+    "sha256": "635857ee9e850ac0f4f7efff66d39d6dd160989e7d212b4c5f817f450442be0a",
+    "source": "https://sls-reading-zac.b-cdn.net/api/guest/jfd-media/635857ee9e850ac0f4f7efff66d39d6dd160989e7d212b4c5f817f450442be0a",
+    "access": "classroom"
+  }
+}

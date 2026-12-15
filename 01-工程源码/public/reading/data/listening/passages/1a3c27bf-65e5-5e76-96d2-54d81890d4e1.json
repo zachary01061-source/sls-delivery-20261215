@@ -1,0 +1,175 @@
+{
+  "id": "1a3c27bf-65e5-5e76-96d2-54d81890d4e1",
+  "title": "九分达人听力7 · Test 2 · Part 4 · African Clawed Frog",
+  "titleCn": "九分达人听力7 · Test 2 · Part 4",
+  "subject": "listening",
+  "part": 4,
+  "duration": 594,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 2,
+    "part": 4
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    23
+  ],
+  "sourcePrintedPages": [
+    12
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "text",
+      "sourceType": "part4_fill",
+      "label": "笔记填空题",
+      "instruction": "Questions 31–40\n\nComplete the notes below.\n\nWrite ONE WORD ONLY for each answer.",
+      "contextHtml": "<h3>African Clawed Frog (Xenopus Laevis)</h3><h4>Description</h4><ul><li>They have no tongue or external ears.</li><li>Their skin is [31] ______.</li><li>The mucus on their skin is for [32] ______.</li><li>Male frogs are [33] ______ the size of female frogs.</li></ul><h4>Habitats</h4><ul><li>They prefer [34] ______ water.</li><li>They live in oases or glacier-covered lakes.</li><li>They live in a condition with a high level of [35] ______.</li><li>In the condition of drought, they can survive in [36] ______ for a long period of time.</li></ul><h4>Diet</h4><ul><li>They use the sense of [37] ______ to capture food.</li><li>They use their claws to tear apart ample food.</li><li>They use their front feet and a unique [38] ______ system when feeding.</li></ul><h4>Other information</h4><ul><li>People in some states of the USA regard them as [39] ______.</li><li>The mucus on their skin has [40] ______ properties.</li></ul>",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 31,
+          "sourceNumber": "31",
+          "sourceSlotNumber": "31",
+          "prompt": "Their skin is [31] ______.",
+          "answers": [
+            "smooth"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 2,
+          "sourceSlot": 32,
+          "sourceNumber": "32",
+          "sourceSlotNumber": "32",
+          "prompt": "The mucus on their skin is for [32] ______.",
+          "answers": [
+            "protection"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 3,
+          "sourceSlot": 33,
+          "sourceNumber": "33",
+          "sourceSlotNumber": "33",
+          "prompt": "Male frogs are [33] ______ the size of female frogs.",
+          "answers": [
+            "half"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 4,
+          "sourceSlot": 34,
+          "sourceNumber": "34",
+          "sourceSlotNumber": "34",
+          "prompt": "They prefer [34] ______ water.",
+          "answers": [
+            "still"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 5,
+          "sourceSlot": 35,
+          "sourceNumber": "35",
+          "sourceSlotNumber": "35",
+          "prompt": "They live in a condition with a high level of [35] ______.",
+          "answers": [
+            "salt"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceSlot": 36,
+          "sourceNumber": "36",
+          "sourceSlotNumber": "36",
+          "prompt": "In the condition of drought, they can survive in [36] ______ for a long period of time.",
+          "answers": [
+            "mud"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceSlot": 37,
+          "sourceNumber": "37",
+          "sourceSlotNumber": "37",
+          "prompt": "They use the sense of [37] ______ to capture food.",
+          "answers": [
+            "smell"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 8,
+          "sourceSlot": 38,
+          "sourceNumber": "38",
+          "sourceSlotNumber": "38",
+          "prompt": "They use their front feet and a unique [38] ______ system when feeding.",
+          "answers": [
+            "pump"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 9,
+          "sourceSlot": 39,
+          "sourceNumber": "39",
+          "sourceSlotNumber": "39",
+          "prompt": "People in some states of the USA regard them as [39] ______.",
+          "answers": [
+            "pest"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        },
+        {
+          "id": 10,
+          "sourceSlot": 40,
+          "sourceNumber": "40",
+          "sourceSlotNumber": "40",
+          "prompt": "The mucus on their skin has [40] ______ properties.",
+          "answers": [
+            "antibiotic"
+          ],
+          "maxWords": 1,
+          "allowNumber": false
+        }
+      ],
+      "id": "g1"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-2-part-4.mp3",
+    "durationSeconds": 473.364898,
+    "sizeBytes": 7574299,
+    "sha256": "844d34c2b26bf29fc24ae8b80ef413f316bc934482693700b4ade615c7717e9d",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 473.364898,
+  "types": [
+    "笔记填空题"
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": "3fe78091-80c9-5b91-9870-6932646f0236",
+  "title": "九分达人听力7 · Test 3 · Part 4 · Architect Introduction",
+  "titleCn": "九分达人听力7 · Test 3 · Part 4",
+  "subject": "listening",
+  "part": 4,
+  "duration": 628,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 3,
+    "part": 4
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    29,
+    30
+  ],
+  "sourcePrintedPages": [
+    18,
+    19
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单选题",
+      "instruction": "Questions 31–34\n\nChoose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 31,
+          "sourceNumber": "31",
+          "sourceSlotNumber": "31",
+          "prompt": "The speaker initially chose to do her research project on Dodds because she had",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "wondered why interest in him was reviving."
+            },
+            {
+              "value": "B",
+              "text": "been intrigued by a local building."
+            },
+            {
+              "value": "C",
+              "text": "found his life extremely interesting."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "sourceSlot": 32,
+          "sourceNumber": "32",
+          "sourceSlotNumber": "32",
+          "prompt": "Dodds became an architect because",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "he wanted to follow his father’s profession."
+            },
+            {
+              "value": "B",
+              "text": "he wanted to depart from tradition."
+            },
+            {
+              "value": "C",
+              "text": "he failed in his first choice of work."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "sourceSlot": 33,
+          "sourceNumber": "33",
+          "sourceSlotNumber": "33",
+          "prompt": "The reason for Dodds returning to northeast England was that",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "he wanted to introduce a new style there."
+            },
+            {
+              "value": "B",
+              "text": "there were more business opportunities there."
+            },
+            {
+              "value": "C",
+              "text": "architects had a higher status there."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "sourceSlot": 34,
+          "sourceNumber": "34",
+          "sourceSlotNumber": "34",
+          "prompt": "Dodds became well-known nationally when he",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "won an important architectural award."
+            },
+            {
+              "value": "B",
+              "text": "was commissioned by the royal family."
+            },
+            {
+              "value": "C",
+              "text": "became head of a professional association."
+            }
+          ]
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "text",
+      "sourceType": "table_fill",
+      "label": "表格填空题",
+      "instruction": "Questions 35–40\n\nComplete the table below.\n\nWrite NO MORE THAN TWO WORDS for each answer.",
+      "contextHtml": "<table><thead><tr><th>Building and date</th><th>Description</th><th>Problem with design</th><th>Present use of the site</th></tr></thead><tbody><tr><td>Mitten Hall<br>1824–1826</td><td>Had a dome made of glass</td><td>Windows tended to [35] ______</td><td>as a [36] ______</td></tr><tr><td>Royal Arcade<br>1832</td><td>Shopping centre acclaimed for its large [37] ______</td><td>Difficult to make deliveries</td><td>as a [38] ______ (for modern stores)</td></tr><tr><td>Morton Gaol<br>1839</td><td>Had towers based on medieval castle design</td><td>No room for prisoners to do [39] ______</td><td>as a [40] ______</td></tr></tbody></table>",
+      "questions": [
+        {
+          "id": 5,
+          "sourceSlot": 35,
+          "sourceNumber": "35",
+          "sourceSlotNumber": "35",
+          "prompt": "Mitten Hall — Windows tended to [35] ______",
+          "answers": [
+            "leak"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 6,
+          "sourceSlot": 36,
+          "sourceNumber": "36",
+          "sourceSlotNumber": "36",
+          "prompt": "Mitten Hall — Present use: as a [36] ______",
+          "answers": [
+            "conference centre",
+            "conference center"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceSlot": 37,
+          "sourceNumber": "37",
+          "sourceSlotNumber": "37",
+          "prompt": "Royal Arcade — Shopping centre acclaimed for its large [37] ______",
+          "answers": [
+            "balcony"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 8,
+          "sourceSlot": 38,
+          "sourceNumber": "38",
+          "sourceSlotNumber": "38",
+          "prompt": "Royal Arcade — Present use: as a [38] ______ (for modern stores)",
+          "answers": [
+            "car park"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 9,
+          "sourceSlot": 39,
+          "sourceNumber": "39",
+          "sourceSlotNumber": "39",
+          "prompt": "Morton Gaol — No room for prisoners to do [39] ______",
+          "answers": [
+            "exercise"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 10,
+          "sourceSlot": 40,
+          "sourceNumber": "40",
+          "sourceSlotNumber": "40",
+          "prompt": "Morton Gaol — Present use: as a [40] ______",
+          "answers": [
+            "Transport Museum"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        }
+      ],
+      "id": "g2"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-3-part-4.mp3",
+    "durationSeconds": 507.402449,
+    "sizeBytes": 8118900,
+    "sha256": "6e48f756e12853be35313927cc2f7e6e30b4f81dec27e0415d1d637088db56fb",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 507.402449,
+  "types": [
+    "单选题",
+    "表格填空题"
+  ]
+}

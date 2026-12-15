@@ -1,0 +1,256 @@
+{
+  "id": "nineband-6-test-1-listening-2",
+  "title": "九分达人听力6 · Test 1 · Part 2 · How to Improve Photography Skills",
+  "titleCn": "九分达人听力6 · Test 1 · Part 2",
+  "subject": "listening",
+  "part": 2,
+  "duration": 526,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 1,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 1,
+    "part": 2
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    19,
+    20
+  ],
+  "sourcePrintedPages": [
+    3,
+    4
+  ],
+  "sourceAnswerPage": 202,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t1p2.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 405.648,
+    "sizeBytes": 9742959,
+    "sha256": "8ef6997f7b747cc2c6f087ad2e3af2943819387ad19ba6a6409baeae63a08456",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 405.648,
+  "types": [
+    "单项选择题",
+    "句子填空题"
+  ],
+  "groups": [
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单项选择题",
+      "instruction": "Questions 11–15\n\nChoose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "11",
+          "sourceSlot": 11,
+          "sourceSlotNumber": "11",
+          "prompt": "What does Darren now think about the Latin name of the red squirrel?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "It is suitable for this species."
+            },
+            {
+              "value": "B",
+              "text": "It is meaningless."
+            },
+            {
+              "value": "C",
+              "text": "It is an amusing description."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "sourceNumber": "12",
+          "sourceSlot": 12,
+          "sourceSlotNumber": "12",
+          "prompt": "The number of red squirrels is reduced due to",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "the invasion of an exotic species."
+            },
+            {
+              "value": "B",
+              "text": "a disease brought by the exotic species."
+            },
+            {
+              "value": "C",
+              "text": "the declining food supply."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "sourceNumber": "13",
+          "sourceSlot": 13,
+          "sourceSlotNumber": "13",
+          "prompt": "Darren differentiates red squirrels from rats by",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "their food category."
+            },
+            {
+              "value": "B",
+              "text": "how the food was eaten."
+            },
+            {
+              "value": "C",
+              "text": "the way they stored food."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "sourceNumber": "14",
+          "sourceSlot": 14,
+          "sourceSlotNumber": "14",
+          "prompt": "What was the restriction for Darren's photography?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "He could only take photos of one species at a time."
+            },
+            {
+              "value": "B",
+              "text": "He could only use one camera."
+            },
+            {
+              "value": "C",
+              "text": "He could only take photographs in a certain location."
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "sourceNumber": "15",
+          "sourceSlot": 15,
+          "sourceSlotNumber": "15",
+          "prompt": "Why is Darren confident about his photographs?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "He practiced a lot."
+            },
+            {
+              "value": "B",
+              "text": "His teacher prepared him well."
+            },
+            {
+              "value": "C",
+              "text": "He had high-quality equipment."
+            }
+          ]
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "text",
+      "sourceType": "sentence_fill",
+      "label": "句子填空题",
+      "instruction": "Questions 16–20\n\nComplete the sentences below.\n\nWrite NO MORE THAN TWO WORDS for each answer.",
+      "questions": [
+        {
+          "id": 6,
+          "sourceNumber": "16",
+          "sourceSlot": 16,
+          "sourceSlotNumber": "16",
+          "prompt": "The photos will be exhibited in a [16] ______.",
+          "answers": [
+            "local museum"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 7,
+          "sourceNumber": "17",
+          "sourceSlot": 17,
+          "sourceSlotNumber": "17",
+          "prompt": "Darren’s photos once won a competition held by a [17] ______.",
+          "answers": [
+            "national newspaper"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 8,
+          "sourceNumber": "18",
+          "sourceSlot": 18,
+          "sourceSlotNumber": "18",
+          "prompt": "Some pictures need a so-called ‘[18] ______’ in the scene.",
+          "answers": [
+            "Secondary Object"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 9,
+          "sourceNumber": "19",
+          "sourceSlot": 19,
+          "sourceSlotNumber": "19",
+          "prompt": "Darren thinks the lighting is best late in the [19] ______.",
+          "answers": [
+            "afternoon"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        },
+        {
+          "id": 10,
+          "sourceNumber": "20",
+          "sourceSlot": 20,
+          "sourceSlotNumber": "20",
+          "prompt": "To take better photos, photographers should make [20] ______.",
+          "answers": [
+            "detailed notes"
+          ],
+          "maxWords": 2,
+          "allowNumber": false
+        }
+      ],
+      "contextHtml": "<p>The photos will be exhibited in a [16] ______.</p><p>Darren’s photos once won a competition held by a [17] ______.</p><h4>Ways to improve photography skills</h4><p>Some pictures need a so-called ‘[18] ______’ in the scene.</p><p>Darren thinks the lighting is best late in the [19] ______.</p><p>To take better photos, photographers should make [20] ______.</p>",
+      "id": "g2"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t1p2-01.webp\" alt=\"Test 1 Part 2 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t1p2-02.webp\" alt=\"Test 1 Part 2 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t1p2-03.webp\" alt=\"Test 1 Part 2 英文听力原文，第 3 页\"></p>",
+  "sourceTranscriptPages": [
+    64,
+    65,
+    66
+  ]
+}

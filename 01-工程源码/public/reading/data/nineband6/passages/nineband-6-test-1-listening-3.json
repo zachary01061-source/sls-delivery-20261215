@@ -1,0 +1,340 @@
+{
+  "id": "nineband-6-test-1-listening-3",
+  "title": "九分达人听力6 · Test 1 · Part 3 · Research on Water Hyacinth",
+  "titleCn": "九分达人听力6 · Test 1 · Part 3",
+  "subject": "listening",
+  "part": 3,
+  "duration": 572,
+  "source": "用户提供《9分达人雅思听力真题还原及解析6》原题与配套录音",
+  "collection": "jiufendaren6",
+  "test": 1,
+  "book": 6,
+  "jfd6": {
+    "volume": 6,
+    "test": 1,
+    "part": 3
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    21,
+    22
+  ],
+  "sourcePrintedPages": [
+    5,
+    6
+  ],
+  "sourceAnswerPage": 202,
+  "sourcePdfSha256": "068a75d45a6df9a81103b6b43dddf8fe006772a82acfdcd72675c382cb8e5759",
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": true,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/nineband6/t1p3.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 451.896,
+    "sizeBytes": 10851628,
+    "sha256": "1135b83b980317b6d42c181621694f61b23466728d9d6de238ec82c1ef2f7f77",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 451.896,
+  "types": [
+    "多项选择题",
+    "单项选择题",
+    "匹配题"
+  ],
+  "groups": [
+    {
+      "type": "multi",
+      "sourceType": "multiple_choice",
+      "label": "多项选择题",
+      "instruction": "Questions 21–22\n\nChoose TWO letters, A–E.",
+      "questions": [
+        {
+          "id": 1,
+          "sourceNumber": "21",
+          "sourceSlot": 21,
+          "sourceSlotNumber": "21",
+          "prompt": "Which TWO problems are caused by water hyacinth?",
+          "answers": [
+            "B",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "Plants and fish are poisoned."
+            },
+            {
+              "value": "B",
+              "text": "Farmers cannot fish."
+            },
+            {
+              "value": "C",
+              "text": "The dam’s structure is damaged."
+            },
+            {
+              "value": "D",
+              "text": "Local people are poisoned."
+            },
+            {
+              "value": "E",
+              "text": "Electricity production is affected."
+            }
+          ],
+          "setId": "jfd6-t1-p3-q21-22",
+          "blockId": "jfd6-t1-p3-q21-22"
+        },
+        {
+          "id": 2,
+          "sourceNumber": "22",
+          "sourceSlot": 22,
+          "sourceSlotNumber": "22",
+          "prompt": "Which TWO problems are caused by water hyacinth?",
+          "answers": [
+            "B",
+            "E"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "Plants and fish are poisoned."
+            },
+            {
+              "value": "B",
+              "text": "Farmers cannot fish."
+            },
+            {
+              "value": "C",
+              "text": "The dam’s structure is damaged."
+            },
+            {
+              "value": "D",
+              "text": "Local people are poisoned."
+            },
+            {
+              "value": "E",
+              "text": "Electricity production is affected."
+            }
+          ],
+          "setId": "jfd6-t1-p3-q21-22",
+          "blockId": "jfd6-t1-p3-q21-22"
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "Plants and fish are poisoned."
+        },
+        {
+          "value": "B",
+          "text": "Farmers cannot fish."
+        },
+        {
+          "value": "C",
+          "text": "The dam’s structure is damaged."
+        },
+        {
+          "value": "D",
+          "text": "Local people are poisoned."
+        },
+        {
+          "value": "E",
+          "text": "Electricity production is affected."
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单项选择题",
+      "instruction": "Questions 23–26\n\nChoose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "id": 3,
+          "sourceNumber": "23",
+          "sourceSlot": 23,
+          "sourceSlotNumber": "23",
+          "prompt": "Where was water hyacinth originally from?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "Latin America"
+            },
+            {
+              "value": "B",
+              "text": "Africa"
+            },
+            {
+              "value": "C",
+              "text": "Europe"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "sourceNumber": "24",
+          "sourceSlot": 24,
+          "sourceSlotNumber": "24",
+          "prompt": "What is the primary cause of the decrease in nutrients from the soil?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "soil erosion"
+            },
+            {
+              "value": "B",
+              "text": "a change of rainfall"
+            },
+            {
+              "value": "C",
+              "text": "loss of trees"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "sourceNumber": "25",
+          "sourceSlot": 25,
+          "sourceSlotNumber": "25",
+          "prompt": "When will the biological solution bring risks to the environment?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "immediately"
+            },
+            {
+              "value": "B",
+              "text": "6 months later"
+            },
+            {
+              "value": "C",
+              "text": "many years later"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "sourceNumber": "26",
+          "sourceSlot": 26,
+          "sourceSlotNumber": "26",
+          "prompt": "What does John say about the mechanical solution?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "ineffective"
+            },
+            {
+              "value": "B",
+              "text": "dangerous"
+            },
+            {
+              "value": "C",
+              "text": "expensive"
+            }
+          ]
+        }
+      ],
+      "id": "g2"
+    },
+    {
+      "type": "matching",
+      "sourceType": "matching",
+      "label": "匹配题",
+      "instruction": "Questions 27–30\n\nWhat is the benefit of the cut-down water hyacinth to each of the following aspects?\n\nChoose FOUR answers from the box and write the correct letter, A–F, next to Questions 27–30.",
+      "questions": [
+        {
+          "id": 7,
+          "sourceNumber": "27",
+          "sourceSlot": 27,
+          "sourceSlotNumber": "27",
+          "prompt": "dried water hyacinth",
+          "answers": [
+            "D"
+          ]
+        },
+        {
+          "id": 8,
+          "sourceNumber": "28",
+          "sourceSlot": 28,
+          "sourceSlotNumber": "28",
+          "prompt": "mushroom farmers",
+          "answers": [
+            "C"
+          ]
+        },
+        {
+          "id": 9,
+          "sourceNumber": "29",
+          "sourceSlot": 29,
+          "sourceSlotNumber": "29",
+          "prompt": "oyster and straw mushrooms",
+          "answers": [
+            "E"
+          ]
+        },
+        {
+          "id": 10,
+          "sourceNumber": "30",
+          "sourceSlot": 30,
+          "sourceSlotNumber": "30",
+          "prompt": "cows",
+          "answers": [
+            "B"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "value": "A",
+          "text": "can reduce the effect of global warming"
+        },
+        {
+          "value": "B",
+          "text": "can be used as an alternative energy resource"
+        },
+        {
+          "value": "C",
+          "text": "can make quick profits"
+        },
+        {
+          "value": "D",
+          "text": "can produce materials for plants to grow in"
+        },
+        {
+          "value": "E",
+          "text": "can be good for human health"
+        },
+        {
+          "value": "F",
+          "text": "can produce fertiliser"
+        }
+      ],
+      "heading": "Benefits of the cut-down water hyacinth",
+      "id": "g3"
+    }
+  ],
+  "paragraphs": [],
+  "transcriptHtml": "<p><img src=\"assets/nineband6/transcript-t1p3-01.webp\" alt=\"Test 1 Part 3 英文听力原文，第 1 页\"></p><p><img src=\"assets/nineband6/transcript-t1p3-02.webp\" alt=\"Test 1 Part 3 英文听力原文，第 2 页\"></p><p><img src=\"assets/nineband6/transcript-t1p3-03.webp\" alt=\"Test 1 Part 3 英文听力原文，第 3 页\"></p>",
+  "sourceTranscriptPages": [
+    70,
+    71,
+    72
+  ]
+}

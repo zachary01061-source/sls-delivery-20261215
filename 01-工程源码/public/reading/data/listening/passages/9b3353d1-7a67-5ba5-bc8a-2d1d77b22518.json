@@ -1,0 +1,264 @@
+{
+  "id": "9b3353d1-7a67-5ba5-bc8a-2d1d77b22518",
+  "title": "九分达人听力7 · Test 2 · Part 2 · An Electronic Toy Company",
+  "titleCn": "九分达人听力7 · Test 2 · Part 2",
+  "subject": "listening",
+  "part": 2,
+  "duration": 555,
+  "source": "用户提供《9分达人雅思听力真题还原及解析7》原题与配套录音",
+  "collection": "jiufendaren7",
+  "jfd7": {
+    "volume": 7,
+    "test": 2,
+    "part": 2
+  },
+  "preserveSourceNumbers": true,
+  "sourceQuestionPages": [
+    19,
+    20
+  ],
+  "sourcePrintedPages": [
+    8,
+    9
+  ],
+  "sourcePdfSha256": "872f64f6c09fae657653853e18acb0783375d11a8d8274d8f143971c28363b59",
+  "paragraphs": [],
+  "groups": [
+    {
+      "type": "choice",
+      "sourceType": "single_choice",
+      "label": "单选题",
+      "instruction": "Questions 11–15\n\nChoose the correct letter, A, B or C.",
+      "heading": "An Electronic Toy Company",
+      "questions": [
+        {
+          "id": 1,
+          "sourceSlot": 11,
+          "sourceNumber": "11",
+          "sourceSlotNumber": "11",
+          "prompt": "What point is made about the history of the company?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "It was quickly established."
+            },
+            {
+              "value": "B",
+              "text": "It took a long time to establish."
+            },
+            {
+              "value": "C",
+              "text": "It was set up by a relative."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "sourceSlot": 12,
+          "sourceNumber": "12",
+          "sourceSlotNumber": "12",
+          "prompt": "Why should the company recruit more temporary staff?",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "It plans to develop new products."
+            },
+            {
+              "value": "B",
+              "text": "The old staff are having an illness."
+            },
+            {
+              "value": "C",
+              "text": "It aims to meet the new demands of customers."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "sourceSlot": 13,
+          "sourceNumber": "13",
+          "sourceSlotNumber": "13",
+          "prompt": "How long will the employees work in the company?",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "a few weeks"
+            },
+            {
+              "value": "B",
+              "text": "half a year"
+            },
+            {
+              "value": "C",
+              "text": "indefinitely"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "sourceSlot": 14,
+          "sourceNumber": "14",
+          "sourceSlotNumber": "14",
+          "prompt": "The largest number of positions are in the department of",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "administration."
+            },
+            {
+              "value": "B",
+              "text": "production."
+            },
+            {
+              "value": "C",
+              "text": "package delivery."
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "sourceSlot": 15,
+          "sourceNumber": "15",
+          "sourceSlotNumber": "15",
+          "prompt": "What’s the current problem with the company?",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            {
+              "value": "A",
+              "text": "outdated machines"
+            },
+            {
+              "value": "B",
+              "text": "inadequate skills"
+            },
+            {
+              "value": "C",
+              "text": "late payment"
+            }
+          ]
+        }
+      ],
+      "id": "g1"
+    },
+    {
+      "type": "matching",
+      "sourceType": "matching",
+      "label": "匹配题",
+      "instruction": "Questions 16–20\n\nWhat’s the responsibility of each temporary staff member?\n\nChoose FIVE answers from the box and write the correct letter, A–F, next to Questions 16–20.",
+      "heading": "Staff",
+      "options": [
+        {
+          "value": "A",
+          "text": "computer"
+        },
+        {
+          "value": "B",
+          "text": "wage"
+        },
+        {
+          "value": "C",
+          "text": "production"
+        },
+        {
+          "value": "D",
+          "text": "maintenance"
+        },
+        {
+          "value": "E",
+          "text": "research and development"
+        },
+        {
+          "value": "F",
+          "text": "maintaining customer relationship"
+        }
+      ],
+      "questions": [
+        {
+          "id": 6,
+          "sourceSlot": 16,
+          "sourceNumber": "16",
+          "sourceSlotNumber": "16",
+          "prompt": "1st person",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "id": 7,
+          "sourceSlot": 17,
+          "sourceNumber": "17",
+          "sourceSlotNumber": "17",
+          "prompt": "2nd person",
+          "answers": [
+            "C"
+          ]
+        },
+        {
+          "id": 8,
+          "sourceSlot": 18,
+          "sourceNumber": "18",
+          "sourceSlotNumber": "18",
+          "prompt": "3rd person",
+          "answers": [
+            "D"
+          ]
+        },
+        {
+          "id": 9,
+          "sourceSlot": 19,
+          "sourceNumber": "19",
+          "sourceSlotNumber": "19",
+          "prompt": "4th person",
+          "answers": [
+            "A"
+          ]
+        },
+        {
+          "id": 10,
+          "sourceSlot": 20,
+          "sourceNumber": "20",
+          "sourceSlotNumber": "20",
+          "prompt": "5th person",
+          "answers": [
+            "F"
+          ]
+        }
+      ],
+      "id": "g2"
+    }
+  ],
+  "questionCount": 10,
+  "status": "ready",
+  "transcriptAvailable": false,
+  "audio": {
+    "status": "ready",
+    "src": "/api/media/listening/jiufendaren7/jfd7-test-2-part-2.mp3",
+    "durationSeconds": 434.703673,
+    "sizeBytes": 6955719,
+    "sha256": "e14334ac3b0693e1c0b45b0970cd5b5d1bcb06036a44f907125b539acabd83fb",
+    "mimeType": "audio/mpeg",
+    "storage": "r2"
+  },
+  "audioMissing": false,
+  "audioStatus": "ready",
+  "audioAvailable": true,
+  "audioDurationSeconds": 434.703673,
+  "types": [
+    "单选题",
+    "匹配题"
+  ]
+}
